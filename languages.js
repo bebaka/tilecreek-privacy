@@ -54,31 +54,31 @@ const copy={
  "en-US": [
   "Player support",
   "Privacy policy",
-  "Have a question or a problem? Email us with your device model, system and game versions, the level and what happened. A screenshot can help. Please hide personal details.",
+  "Have a question or need help? Email us. If something went wrong, tell us what happened and which level you were on. Include your device model and the versions of your operating system and game. You can attach a screenshot. Please hide any personal details before sending it.",
   "Play without an account. Progress and settings stay on your device until you delete the game or its data. Manage system backups separately. Language and local time help set up the game and daily challenge.",
   "With consent, we use IP addresses, device and installation IDs, sessions and game events to improve levels and measure which ads lead to installs and completion of level 3. Yandex Direct may receive these conversions. Unity keeps raw events for 13 months. Separate error reports may help diagnose crashes.",
   "Ad partners may use IP addresses, approximate location, device and advertising IDs, impressions, clicks and diagnostics to show and measure ads, prevent fraud and personalize ads where allowed. Partners must provide equivalent protection and apply their own retention periods.",
   "Linking data across companies for advertising and access to IDFA require your permission. You can change it under Settings → Privacy & Security → Tracking. Ads may still appear if you decline.",
   "We use your email address and message to help you and keep them only as long as needed for support and legal obligations.",
-  "Withdraw analytics consent and review available ad choices in the game’s privacy settings. Email us to access, correct or delete your data."
+  "In the game’s privacy settings, you can withdraw your consent to analytics and review your ad choices. Email us to request access to your data, a correction, or deletion."
  ],
  "ru": [
   "Поддержка игроков",
   "Политика конфиденциальности",
-  "Есть вопрос или что-то пошло не так? Напиши нам, на каком уровне это случилось и что ты делал перед этим. Укажи модель устройства, версии системы и игры. Можно приложить скриншот, скрыв личные данные.",
-  "Для игры не нужен аккаунт. Прогресс и настройки хранятся на устройстве до удаления игры или её данных. Системные резервные копии удаляются отдельно. По языку устройства мы предлагаем язык игры, по местному времени определяем ежедневное испытание.",
-  "С твоего согласия мы используем IP-адрес, идентификаторы устройства и установки, данные о сеансах и событиях игры, чтобы улучшать уровни и узнавать, какая реклама привела к установке и прохождению 3-го уровня. Яндекс Директ может получать сведения об этих конверсиях. Unity хранит исходные события 13 месяцев. Отдельные отчёты об ошибках помогают искать причины сбоев.",
-  "Рекламные партнёры могут использовать IP-адрес, примерный регион, идентификаторы устройства и рекламы, показы, нажатия и диагностику для показа и оценки рекламы, защиты от мошенничества и, где разрешено, персонализации. Партнёры обязаны обеспечивать равноценную защиту данных и применяют свои сроки хранения.",
-  "Для отслеживания действий в приложениях и на сайтах разных компаний в рекламных целях и доступа к IDFA требуется твоё разрешение. Его можно изменить в разделе «Настройки → Конфиденциальность и безопасность → Отслеживание». При отказе реклама всё равно может появляться.",
-  "Мы используем адрес почты и текст письма, чтобы помочь тебе. Храним их, пока это нужно для ответа и выполнения требований закона.",
-  "Отозвать согласие на аналитику и проверить доступные параметры рекламы можно в настройках конфиденциальности игры. Для доступа к данным, их исправления или удаления напиши нам."
+  "Есть вопрос или нужна помощь? Напиши нам по электронной почте. Если возникла проблема, расскажи, что произошло и на каком уровне. Укажи модель устройства, версии операционной системы и игры. Можно приложить скриншот. Перед отправкой скрой на нём личные данные.",
+  "В TileCreek можно играть без аккаунта. Прогресс и настройки хранятся на устройстве до удаления игры или её данных. Системными резервными копиями можно управлять отдельно. По языку устройства мы предлагаем язык игры, а по местному времени определяем ежедневное задание.",
+  "С твоего согласия мы используем IP-адрес, идентификаторы устройства и установки, сведения о сеансах и событиях в игре. Это помогает улучшать уровни и оценивать, какая реклама приводит к установке игры и прохождению третьего уровня. Яндекс Директ может получать сведения об этих конверсиях. Unity хранит исходные события 13 месяцев. Отдельные отчёты об ошибках могут помочь выяснить причины сбоев.",
+  "Рекламные партнёры могут использовать IP-адрес, примерное местоположение, идентификаторы устройства и рекламы, данные о показах и нажатиях, а также диагностические сведения. Это нужно для показа и оценки эффективности рекламы, предотвращения мошенничества и, где это разрешено, персонализации рекламы. Партнёры обязаны обеспечивать равноценную защиту данных. У каждого партнёра свои сроки хранения.",
+  "Чтобы связывать данные о твоих действиях в приложениях и на сайтах разных компаний в рекламных целях и получать доступ к рекламному идентификатору IDFA, нужно твоё разрешение. Его можно изменить в разделе «Настройки → Конфиденциальность и безопасность → Отслеживание». Даже если ты откажешься, реклама может показываться.",
+  "Мы используем адрес твоей электронной почты и текст письма, чтобы помочь тебе. Мы храним их лишь столько, сколько нужно для работы с обращением и выполнения требований закона.",
+  "В настройках конфиденциальности игры можно отозвать согласие на аналитику и посмотреть доступные параметры рекламы. Чтобы запросить доступ к своим данным, их исправление или удаление, напиши нам по электронной почте."
  ],
  "de-DE": [
   "Spieler-Support",
   "Datenschutzerklärung",
-  "Fragen oder Probleme? Schreib uns, was in welchem Level passiert ist. Nenne Gerätemodell, System- und Spielversion. Blende persönliche Daten auf Screenshots aus.",
-  "Du brauchst kein Konto. Fortschritt und Einstellungen bleiben bis zum Löschen des Spiels oder der Daten auf dem Gerät. Systembackups verwaltest du getrennt. Gerätesprache und Ortszeit bestimmen Sprachvorschlag und Tagesaufgabe.",
-  "Mit Einwilligung nutzen wir IP-Adresse, Geräte- und Installationskennungen, Sitzungen und Spielereignisse zur Verbesserung der Level und zur Zuordnung von Installationen und Abschlüssen von Level 3 zu Anzeigen. Yandex Direct kann diese Conversions erhalten. Unity speichert Rohdaten zu Ereignissen 13 Monate. Separate Fehlerberichte können bei der Diagnose helfen.",
+  "Fragen oder Probleme? Schreib uns per E-Mail, was in welchem Level passiert ist. Nenne dein Gerätemodell sowie die System- und Spielversion. Ein Screenshot kann helfen. Blende darin bitte persönliche Angaben aus.",
+  "Du brauchst kein Konto. Dein Fortschritt und deine Einstellungen bleiben auf dem Gerät, bis du das Spiel oder seine Daten löschst. Systembackups verwaltest du getrennt. Gerätesprache und Ortszeit helfen bei der Einrichtung des Spiels und der Tagesaufgabe.",
+  "Mit deiner Einwilligung nutzen wir IP-Adressen, Geräte- und Installationskennungen, Sitzungsdaten und Spielereignisse zur Verbesserung der Level. Damit messen wir auch, welche Anzeigen zu Installationen und zum Abschluss von Level 3 führen. Yandex Direct kann Daten zu diesen Conversions erhalten. Unity speichert unverarbeitete Ereignisdaten 13 Monate. Separate Fehlerberichte können bei der Diagnose von Abstürzen helfen.",
   "Werbepartner können IP-Adresse, ungefähren Standort, Geräte- und Werbe-IDs, Einblendungen, Klicks und Diagnosedaten für Werbung, Messung, Betrugsprävention und zulässige Personalisierung nutzen. Sie müssen gleichwertigen Schutz bieten und haben eigene Speicherfristen.",
   "Firmenübergreifendes Werbetracking und der Zugriff auf die IDFA erfordern deine Erlaubnis. Ändere sie unter Einstellungen → Datenschutz & Sicherheit → Tracking. Auch bei Ablehnung kann Werbung erscheinen.",
   "Wir verwenden E-Mail-Adresse und Nachricht zur Bearbeitung deiner Anfrage und speichern sie nur so lange, wie dies dafür oder gesetzlich nötig ist.",
@@ -87,10 +87,10 @@ const copy={
  "fr-FR": [
   "Assistance aux joueurs",
   "Politique de confidentialité",
-  "Une question ou un problème ? Précisez le niveau, ce qui s’est passé, le modèle de l’appareil et les versions du système et du jeu. Masquez vos données personnelles sur les captures d’écran.",
+  "Une question ou un problème ? Écrivez-nous par e-mail en indiquant le modèle de votre appareil, les versions du système et du jeu, le niveau et ce qui s’est passé. Une capture d’écran peut nous aider. Pensez à y masquer vos données personnelles.",
   "Aucun compte requis. La progression et les réglages restent sur l’appareil jusqu’à la suppression du jeu ou des données. Gérez les sauvegardes système séparément. La langue et l’heure locale servent à régler la langue du jeu et le défi du jour.",
-  "Avec votre accord, nous utilisons l’adresse IP, les identifiants de l’appareil et de l’installation, les sessions et les événements de jeu pour améliorer les niveaux et relier les installations et la réussite du niveau 3 aux publicités. Yandex Direct peut recevoir ces conversions. Unity conserve les événements bruts 13 mois. Des rapports d’erreur distincts peuvent aider au diagnostic.",
-  "Les partenaires publicitaires peuvent traiter l’adresse IP, la position approximative, les identifiants d’appareil et de publicité, les impressions, les clics et les diagnostics pour diffuser et mesurer les annonces, lutter contre la fraude et personnaliser les annonces si autorisé. Ils doivent assurer une protection équivalente et appliquent leurs propres durées de conservation.",
+  "Avec votre accord, nous utilisons les adresses IP, les identifiants d’appareil et d’installation, les données de session et les événements de jeu pour améliorer les niveaux et mesurer quelles publicités conduisent à l’installation du jeu et à la réussite du niveau 3. Yandex Direct peut recevoir ces conversions. Unity conserve les événements bruts pendant 13 mois. Des rapports d’erreur distincts peuvent aider à diagnostiquer les plantages.",
+  "Les partenaires publicitaires peuvent utiliser l’adresse IP, la position approximative, les identifiants de l’appareil et de publicité, les impressions, les clics et les données de diagnostic pour diffuser et mesurer les annonces, prévenir la fraude et personnaliser les annonces lorsque cela est autorisé. Ils doivent assurer une protection équivalente et appliquent leurs propres durées de conservation.",
   "Le suivi publicitaire entre entreprises et l’accès à l’IDFA exigent votre autorisation. Modifiez-la dans Réglages → Confidentialité et sécurité → Suivi. Des annonces peuvent apparaître même en cas de refus.",
   "Nous utilisons votre adresse électronique et votre message pour vous répondre et les conservons le temps nécessaire au traitement et au respect de nos obligations légales.",
   "Vous pouvez retirer votre consentement aux analyses et consulter les options publicitaires dans les réglages de confidentialité du jeu. Écrivez-nous pour accéder à vos données, les rectifier ou les supprimer."
@@ -98,32 +98,43 @@ const copy={
  "es-ES": [
   "Ayuda para jugadores",
   "Política de privacidad",
-  "¿Tienes dudas o problemas? Cuéntanos qué pasó y en qué nivel. Indica el modelo del dispositivo y las versiones del sistema y del juego. Oculta los datos personales de las capturas.",
+  "¿Tienes alguna duda o problema? Escríbenos por correo electrónico. Indica el modelo del dispositivo, las versiones del sistema y del juego, el nivel y qué ocurrió. Una captura de pantalla puede ayudar. Oculta los datos personales que aparezcan en ella.",
   "No necesitas una cuenta. El progreso y los ajustes se guardan en el dispositivo hasta que elimines el juego o sus datos. Las copias del sistema se gestionan aparte. El idioma y la hora local se usan para sugerir el idioma y elegir el reto diario.",
-  "Con tu permiso usamos la IP, identificadores del dispositivo y de instalación, sesiones y eventos para mejorar niveles y atribuir instalaciones y la superación del nivel 3 a anuncios. Yandex Direct puede recibir estas conversiones. Unity conserva los eventos sin procesar 13 meses. Los informes de errores independientes pueden ayudar a diagnosticar fallos.",
+  "Con tu consentimiento, usamos direcciones IP, identificadores del dispositivo y de la instalación, datos de sesión y eventos del juego para mejorar los niveles y medir qué anuncios llevan a instalar el juego y a completar el nivel 3. Yandex Direct puede recibir esas conversiones. Unity conserva los eventos sin procesar durante 13 meses. Los informes de errores independientes pueden ayudar a diagnosticar cierres inesperados.",
   "Los socios publicitarios pueden usar la IP, ubicación aproximada, identificadores del dispositivo y de publicidad, impresiones, clics y diagnósticos para mostrar y medir anuncios, evitar fraude y personalizarlos cuando se permita. Deben ofrecer protección equivalente y aplican sus propios plazos de conservación.",
   "El rastreo publicitario entre empresas y el acceso al IDFA requieren permiso. Puedes cambiarlo en Ajustes → Privacidad y seguridad → Rastreo. Aunque lo rechaces, puedes seguir viendo anuncios.",
-  "Usamos tu correo y tu mensaje para atenderte y los conservamos solo el tiempo necesario para resolver la consulta y cumplir la ley.",
+  "Usamos tu dirección de correo electrónico y tu mensaje para atenderte. Los conservamos solo el tiempo necesario para resolver la consulta y cumplir nuestras obligaciones legales.",
   "Retira el consentimiento para el análisis y consulta las opciones de publicidad en los ajustes de privacidad del juego. Escríbenos para acceder a tus datos, corregirlos o eliminarlos."
+ ],
+ "es-MX": [
+  "Ayuda para jugadores",
+  "Política de privacidad",
+  "¿Tienes alguna duda o problema? Envíanos un correo electrónico con el modelo del dispositivo, las versiones del sistema y del juego, el nivel y lo que pasó. Una captura de pantalla puede ayudar. Oculta los datos personales que aparezcan en ella.",
+  "No necesitas una cuenta. El progreso y la configuración se guardan en el dispositivo hasta que elimines el juego o sus datos. Las copias del sistema se gestionan aparte. El idioma y la hora local se usan para sugerir el idioma y elegir el desafío diario.",
+  "Con tu consentimiento usamos direcciones IP, identificadores del dispositivo y de la instalación, datos de sesión y eventos del juego para mejorar los niveles y medir qué anuncios llevan a instalar el juego y a completar el nivel 3. Yandex Direct puede recibir esas conversiones. Unity conserva los eventos sin procesar durante 13 meses. Los informes de errores independientes pueden ayudar a diagnosticar cierres inesperados.",
+  "Los socios publicitarios pueden usar la IP, ubicación aproximada, identificadores del dispositivo y de publicidad, impresiones, clics y diagnósticos para mostrar y medir anuncios, evitar fraude y personalizarlos cuando se permita. Deben ofrecer protección equivalente y aplican sus propios plazos de conservación.",
+  "El rastreo publicitario entre empresas y el acceso al IDFA requieren permiso. Puedes cambiarlo en Configuración → Privacidad y seguridad → Rastreo. Aunque lo rechaces, puedes seguir viendo anuncios.",
+  "Usamos tu dirección de correo electrónico y tu mensaje para atenderte. Los conservamos solo el tiempo necesario para atender tu solicitud y cumplir nuestras obligaciones legales.",
+  "Retira el consentimiento para el análisis y consulta las opciones de publicidad en la configuración de privacidad del juego. Escríbenos para acceder a tus datos, corregirlos o eliminarlos."
  ],
  "pt-BR": [
   "Suporte ao jogador",
   "Política de privacidade",
-  "Dúvidas ou problemas? Conte o que aconteceu e em qual fase. Informe o modelo do aparelho e as versões do sistema e do jogo. Oculte dados pessoais nas capturas de tela.",
+  "Tem alguma dúvida ou encontrou um problema? Envie um e-mail com o modelo do aparelho, as versões do sistema e do jogo, a fase e o que aconteceu. Uma captura de tela pode ajudar. Oculte os dados pessoais que aparecerem nela.",
   "Não é preciso criar uma conta. O progresso e as configurações ficam no aparelho até a exclusão do jogo ou dos dados. Gerencie os backups do sistema separadamente. O idioma e a hora local orientam a escolha do idioma e o desafio diário.",
-  "Com seu consentimento, usamos IP, identificadores do aparelho e da instalação, sessões e eventos para melhorar fases e associar instalações e conclusões da fase 3 aos anúncios. O Yandex Direct pode receber essas conversões. A Unity guarda eventos brutos por 13 meses. Relatórios de erros separados podem ajudar no diagnóstico.",
+  "Com seu consentimento, usamos endereços IP, identificadores do aparelho e da instalação, dados de sessão e eventos do jogo para melhorar as fases e medir quais anúncios levam à instalação do jogo e à conclusão da fase 3. O Yandex Direct pode receber essas conversões. A Unity mantém os eventos brutos por 13 meses. Relatórios de erros separados podem ajudar a diagnosticar falhas.",
   "Parceiros de publicidade podem usar IP, localização aproximada, IDs de aparelho e publicidade, impressões, cliques e diagnósticos para exibir e medir anúncios, evitar fraudes e personalizar anúncios quando permitido. Devem oferecer proteção equivalente e aplicam seus próprios prazos de retenção.",
-  "O rastreamento entre empresas para publicidade e o acesso ao IDFA exigem permissão. Altere em Ajustes → Privacidade e Segurança → Rastreamento. Mesmo se recusar, você poderá ver anúncios.",
+  "Vincular dados de empresas diferentes para fins de publicidade e acessar o IDFA requerem sua permissão. Você pode alterá-la em Ajustes → Privacidade e Segurança → Rastreamento. Mesmo que você recuse, os anúncios ainda podem aparecer.",
   "Usamos seu e-mail e sua mensagem para responder e os guardamos apenas pelo tempo necessário para o atendimento e o cumprimento da lei.",
   "Retire o consentimento para análise e consulte as opções de anúncios nas configurações de privacidade do jogo. Escreva para acessar, corrigir ou excluir seus dados."
  ],
  "pl": [
   "Pomoc dla graczy",
   "Polityka prywatności",
-  "Opisz problem i podaj poziom, model urządzenia oraz wersje systemu i gry. Ukryj dane osobowe na zrzutach ekranu.",
+  "Masz pytanie lub problem? Wyślij nam e-mail. Opisz, co się stało i na którym poziomie, podaj model urządzenia oraz wersje systemu i gry. Pomocny może być zrzut ekranu. Ukryj na nim dane osobowe.",
   "Konto nie jest wymagane. Postępy i ustawienia pozostają na urządzeniu do usunięcia gry lub danych. Kopiami systemowymi zarządzasz osobno. Język i czas lokalny służą do wyboru języka i wyzwania dnia.",
-  "Za zgodą używamy adresu IP, identyfikatorów urządzenia i instalacji, sesji i zdarzeń do ulepszania poziomów oraz przypisywania instalacji i ukończenia poziomu 3 do reklam. Yandex Direct może otrzymać te konwersje. Unity przechowuje surowe zdarzenia przez 13 miesięcy. Osobne raporty błędów pomagają w diagnostyce.",
-  "Partnerzy reklamowi mogą używać IP, przybliżonej lokalizacji, identyfikatorów urządzenia i reklam, wyświetleń, kliknięć i diagnostyki do emisji i pomiaru reklam, zapobiegania oszustwom i dozwolonej personalizacji. Muszą zapewnić równoważną ochronę i stosują własne okresy przechowywania.",
+  "Za Twoją zgodą wykorzystujemy adresy IP, identyfikatory urządzenia i instalacji, dane sesji i zdarzenia w grze, aby ulepszać poziomy i mierzyć, które reklamy prowadzą do instalacji i ukończenia poziomu 3. Yandex Direct może otrzymywać dane o tych konwersjach. Unity przechowuje surowe dane o zdarzeniach przez 13 miesięcy. Osobne raporty o błędach mogą pomóc w diagnozowaniu awarii.",
+  "Partnerzy reklamowi mogą korzystać z adresów IP, przybliżonej lokalizacji, identyfikatorów urządzeń i identyfikatorów reklamowych, danych o wyświetleniach i kliknięciach oraz danych diagnostycznych, aby wyświetlać i mierzyć reklamy, zapobiegać oszustwom i personalizować reklamy, gdy jest to dozwolone. Muszą zapewnić równoważną ochronę i stosują własne okresy przechowywania.",
   "Śledzenie reklamowe między firmami i dostęp do IDFA wymagają zgody. Zmień ją w Ustawienia → Prywatność i ochrona → Śledzenie. Po odmowie reklamy mogą nadal się pojawiać.",
   "Adres e-mail i treść wiadomości służą do obsługi zgłoszenia. Przechowujemy je tak długo, jak wymaga tego sprawa i prawo.",
   "W ustawieniach prywatności gry wycofasz zgodę na analitykę i sprawdzisz opcje reklam. Napisz do nas, aby uzyskać dostęp do danych, poprawić je lub usunąć."
@@ -131,19 +142,19 @@ const copy={
  "tr": [
   "Oyuncu desteği",
   "Gizlilik politikası",
-  "Sorununu, bölümü, cihaz modelini, sistem ve oyun sürümlerini yaz. Ekran görüntülerindeki kişisel bilgileri gizle.",
-  "Hesap gerekmez. İlerleme ve ayarlar, oyunu veya verilerini silene kadar cihazda kalır. Sistem yedeklerini ayrıca yönetebilirsin. Dil ve yerel saat, dil önerisi ve günlük görev için kullanılır.",
-  "İzninle IP adresi, cihaz ve kurulum kimlikleri, oturumlar ve oyun olaylarını bölümleri geliştirmek, kurulumları ve 3. bölümün tamamlanmasını reklamlarla eşleştirmek için kullanırız. Yandex Direct bu dönüşümleri alabilir. Unity ham olayları 13 ay saklar. Ayrı hata raporları sorunları teşhis etmeye yardımcı olabilir.",
+  "Bir sorun mu yaşıyorsun veya soracağın bir şey mi var? Bize e-posta gönderirken cihaz modelini, işletim sistemi ve oyun sürümlerini, hangi bölümde olduğunu ve ne yaşadığını belirt. Ekran görüntüsü yardımcı olabilir. Göndermeden önce kişisel bilgilerini gizle.",
+  "Hesap açmadan oynayabilirsin. İlerlemen ve ayarların, oyunu veya verilerini silene kadar cihazda kalır. Sistem yedeklerini ayrıca yönetebilirsin. Cihazın dili ve yerel saat, oyunun ve günlük görevin ayarlanmasına yardımcı olur.",
+  "İzninle IP adresini, cihaz ve kurulum kimliklerini, oturumları ve oyun içi olayları kullanarak bölümleri geliştirir, hangi reklamların kuruluma ve 3. bölümün tamamlanmasına yol açtığını ölçeriz. Yandex Direct bu dönüşüm bilgilerini alabilir. Unity ham olay verilerini 13 ay saklar. Ayrı hata raporları oyunun çökme nedenini belirlemeye yardımcı olabilir.",
   "Reklam ortakları IP, yaklaşık konum, cihaz ve reklam kimlikleri, gösterim, tıklama ve tanılama verilerini reklam sunumu, ölçüm, dolandırıcılığı önleme ve izin verilen kişiselleştirme için kullanabilir. Eşdeğer koruma sağlamak zorundadırlar ve kendi saklama sürelerini uygularlar.",
   "Şirketler arası reklam takibi ve IDFA erişimi iznine bağlıdır. Ayarlar → Gizlilik ve Güvenlik → Takip bölümünden değiştirebilirsin. Reddetsen de reklam görebilirsin.",
   "E-posta adresini ve mesajını destek için kullanır, yalnızca talebin ve yasal yükümlülüklerin gerektirdiği süre boyunca saklarız.",
-  "Oyundaki gizlilik ayarlarından analiz iznini geri çekebilir ve reklam seçeneklerini inceleyebilirsin. Verilerine erişmek, düzeltmek veya silmek için bize yaz."
+  "Oyunun gizlilik ayarlarından analiz iznini geri çekebilir ve sunulan reklam seçeneklerini inceleyebilirsin. Verilerine erişmek, onları düzeltmek veya silmek için bize e-posta gönder."
  ],
  "ja": [
   "プレイヤーサポート",
   "プライバシーポリシー",
-  "困ったときは、発生した状況とレベル、端末の機種、OSとゲームのバージョンをお知らせください。スクリーンショットの個人情報は隠してください。",
-  "アカウントは不要です。進行状況と設定はゲームまたはデータを削除するまで端末に保存されます。システムのバックアップは別途管理してください。言語の提案と毎日のチャレンジには端末の言語と現地時刻を使います。",
+  "ご質問や不具合がありましたら、端末の機種、OSとゲームのバージョン、プレイしていたレベルと発生した状況をメールでお知らせください。スクリーンショットも調査に役立ちます。送信前に個人情報を隠してください。",
+  "アカウントを作成せずにプレイできます。進行状況と設定は、ゲームまたはそのデータを削除するまで端末に保存されます。システムのバックアップは別途管理してください。ゲームやデイリーチャレンジの設定には、端末の言語と現地時刻を使用します。",
   "同意を得た上で、IPアドレス、端末とインストールの識別子、セッション、ゲーム内イベントを使い、レベルの改善と、インストールやレベル3のクリアにつながった広告の分析を行います。Yandex Direct に成果情報が渡る場合があります。Unity は未加工のイベントを13か月間保存します。障害の調査に別途エラーレポートを使う場合があります。",
   "広告パートナーは配信、効果測定、不正防止、許可された範囲のパーソナライズに、IPアドレス、おおよその位置、端末・広告ID、表示、クリック、診断情報を使う場合があります。同等の保護が求められ、保存期間は各社が定めます。",
   "企業をまたぐ広告追跡とIDFAへのアクセスには許可が必要です。「設定 → プライバシーとセキュリティ → トラッキング」で変更できます。拒否しても広告が表示される場合があります。",
@@ -153,8 +164,8 @@ const copy={
  "ko": [
   "플레이어 지원",
   "개인정보 처리방침",
-  "문제가 발생한 상황과 레벨, 기기 모델, 운영체제 및 게임 버전을 알려 주세요. 스크린샷의 개인정보는 가려 주세요.",
-  "계정은 필요 없습니다. 진행 상황과 설정은 게임이나 데이터를 삭제할 때까지 기기에 저장됩니다. 시스템 백업은 별도로 관리하세요. 기기 언어와 현지 시간은 언어 추천과 일일 도전에 사용됩니다.",
+  "궁금한 점이 있거나 문제가 생겼다면 기기 모델, 운영체제와 게임 버전, 플레이하던 레벨, 당시 상황을 적어 이메일로 보내 주세요. 스크린샷이 도움이 될 수 있습니다. 보내기 전에 개인정보를 가려 주세요.",
+  "계정 없이 플레이할 수 있습니다. 진행 상황과 설정은 게임이나 게임 데이터를 삭제할 때까지 기기에 저장됩니다. 시스템 백업은 별도로 관리해 주세요. 기기 언어와 현지 시간은 게임과 일일 도전을 설정하는 데 사용됩니다.",
   "동의하시면 IP 주소, 기기 및 설치 식별자, 세션, 게임 이벤트를 사용해 레벨을 개선하고 설치 및 레벨 3 완료로 이어진 광고를 분석합니다. Yandex Direct에 전환 정보가 전달될 수 있습니다. Unity는 원본 이벤트를 13개월간 보관합니다. 별도의 오류 보고서로 문제를 진단할 수 있습니다.",
   "광고 파트너는 광고 제공 및 측정, 사기 방지, 허용된 개인 맞춤화를 위해 IP 주소, 대략적 위치, 기기 및 광고 ID, 노출, 클릭, 진단 정보를 사용할 수 있습니다. 동등한 보호를 제공해야 하며 자체 보관 기간을 적용합니다.",
   "다른 회사의 앱과 사이트에 걸친 광고 추적과 IDFA 접근에는 허가가 필요합니다. 설정 → 개인정보 보호 및 보안 → 추적에서 변경하세요. 거부해도 광고가 표시될 수 있습니다.",
@@ -164,8 +175,8 @@ const copy={
  "zh-Hans": [
   "玩家支持",
   "隐私政策",
-  "遇到问题？请告诉我们发生了什么、所在关卡、设备型号、系统和游戏版本。发送截图前请遮住个人信息。",
-  "无需账号。进度和设置保存在设备上，直到你删除游戏或其数据。系统备份需单独管理。设备语言和当地时间用于推荐语言和确定每日挑战。",
+  "有疑问或遇到问题？请发邮件告诉我们设备型号、系统和游戏版本、所在关卡以及发生了什么。截图有助于我们了解情况，发送前请遮住个人信息。",
+  "无需账号即可游玩。进度和设置保存在设备上，直到你删除游戏或其数据。系统备份需单独管理。游戏和每日挑战会根据设备语言和当地时间进行设置。",
   "经你同意，我们会使用 IP 地址、设备和安装标识符、会话及游戏事件来改进关卡，分析哪些广告带来了安装和第 3 关通关。Yandex Direct 可能收到这些转化信息。Unity 将原始事件保存 13 个月。独立的错误报告可用于排查崩溃。",
   "广告合作伙伴可能使用 IP 地址、大致位置、设备和广告标识符、展示、点击及诊断数据来投放广告、衡量效果、防范欺诈，并在允许时提供个性化广告。合作伙伴必须提供同等保护，并按各自的期限保留数据。",
   "跨公司广告跟踪和访问 IDFA 需要你的许可。可在“设置 → 隐私与安全性 → 跟踪”中更改。拒绝后仍可能看到广告。",
@@ -175,54 +186,109 @@ const copy={
  "zh-Hant": [
   "玩家支援",
   "隱私權政策",
-  "遇到問題嗎？請告訴我們發生的狀況、關卡、裝置型號、系統和遊戲版本。傳送截圖前請遮住個人資料。",
-  "無須帳號。進度和設定會儲存在裝置上，直到你刪除遊戲或其資料。系統備份須另行管理。裝置語言和當地時間用於建議語言和決定每日挑戰。",
+  "有疑問或遇到問題嗎？請寄電子郵件告訴我們裝置型號、系統和遊戲版本、當時的關卡，以及發生了什麼事。螢幕截圖有助於我們瞭解狀況，寄送前請遮住個人資料。",
+  "無須帳號即可遊玩。進度和設定會儲存在裝置上，直到你刪除遊戲或其資料。系統備份須另行管理。遊戲和每日挑戰會依裝置語言和當地時間進行設定。",
   "經你同意，我們會使用 IP 位址、裝置和安裝識別碼、工作階段及遊戲事件來改善關卡，分析哪些廣告帶來安裝及第 3 關過關。Yandex Direct 可能收到這些轉換資訊。Unity 會保留原始事件 13 個月。獨立的錯誤報告可協助診斷當機問題。",
   "廣告合作夥伴可能使用 IP 位址、概略位置、裝置和廣告識別碼、曝光、點擊及診斷資料來投放廣告、衡量成效、防範詐欺，並在獲准時提供個人化廣告。合作夥伴須提供同等保護，並採用各自的保存期限。",
   "跨公司廣告追蹤和存取 IDFA 需要你的許可。可在「設定 → 隱私權與安全性 → 追蹤」中變更。拒絕後仍可能會看到廣告。",
   "我們使用你的電子郵件地址和信件內容來處理問題，只在處理請求和履行法律義務所需的期間內保存。",
   "可在遊戲的隱私權設定中撤回分析同意並查看廣告選項。如需存取、更正或刪除資料，請來信。"
  ],
+ "en-GB": [
+  "Player support",
+  "Privacy policy",
+  "Have a question or need help? Email us. If something went wrong, tell us what happened and which level you were on. Include your device model and the versions of your operating system and game. You can attach a screenshot. Please hide any personal details before sending it.",
+  "Play without an account. Progress and settings stay on your device until you delete the game or its data. Manage system backups separately. Language and local time help set up the game and daily challenge.",
+  "With consent, we use IP addresses, device and installation IDs, sessions and game events to improve levels and measure which adverts lead to installs and completion of level 3. Yandex Direct may receive these conversions. Unity keeps raw events for 13 months. Separate error reports may help diagnose crashes.",
+  "Ad partners may use IP addresses, approximate location, device and advertising IDs, impressions, clicks and diagnostics to show and measure ads, prevent fraud and personalise adverts where allowed. Partners must provide equivalent protection and apply their own retention periods.",
+  "Linking data across companies for advertising and access to IDFA require your permission. You can change it under Settings → Privacy & Security → Tracking. Ads may still appear if you decline.",
+  "We use your email address and message to help you and keep them only as long as needed for support and legal obligations.",
+  "In the game’s privacy settings, you can withdraw your consent to analytics and review your ad choices. Email us to request access to your data, a correction, or deletion."
+ ],
+ "en-AU": [
+  "Player support",
+  "Privacy policy",
+  "Have a question or need help? Email us. If something went wrong, tell us what happened and which level you were on. Include your device model and the versions of your operating system and game. You can attach a screenshot. Please hide any personal details before sending it.",
+  "Play without an account. Progress and settings stay on your device until you delete the game or its data. Manage system backups separately. Language and local time help set up the game and daily challenge.",
+  "With consent, we use IP addresses, device and installation IDs, sessions and game events to improve levels and measure which adverts lead to installs and completion of level 3. Yandex Direct may receive these conversions. Unity keeps raw events for 13 months. Separate error reports may help diagnose crashes.",
+  "Ad partners may use IP addresses, approximate location, device and advertising IDs, impressions, clicks and diagnostics to show and measure ads, prevent fraud and personalise adverts where allowed. Partners must provide equivalent protection and apply their own retention periods.",
+  "Linking data across companies for advertising and access to IDFA require your permission. You can change it under Settings → Privacy & Security → Tracking. Ads may still appear if you decline.",
+  "We use your email address and message to help you and keep them only as long as needed for support and legal obligations.",
+  "In the game’s privacy settings, you can withdraw your consent to analytics and review your ad choices. Email us to request access to your data, a correction, or deletion."
+ ],
+ "en-CA": [
+  "Player support",
+  "Privacy policy",
+  "Have a question or need help? Email us. If something went wrong, tell us what happened and which level you were on. Include your device model and the versions of your operating system and game. You can attach a screenshot. Please hide any personal details before sending it.",
+  "Play without an account. Progress and settings stay on your device until you delete the game or its data. Manage system backups separately. Language and local time help set up the game and daily challenge.",
+  "With consent, we use IP addresses, device and installation IDs, sessions and game events to improve levels and measure which ads lead to installs and completion of level 3. Yandex Direct may receive these conversions. Unity keeps raw events for 13 months. Separate error reports may help diagnose crashes.",
+  "Ad partners may use IP addresses, approximate location, device and advertising IDs, impressions, clicks and diagnostics to show and measure ads, prevent fraud and personalize ads where allowed. Partners must provide equivalent protection and apply their own retention periods.",
+  "Linking data across companies for advertising and access to IDFA require your permission. You can change it under Settings → Privacy & Security → Tracking. Ads may still appear if you decline.",
+  "We use your email address and message to help you and keep them only as long as needed for support and legal obligations.",
+  "In the game’s privacy settings, you can withdraw your consent to analytics and review your ad choices. Email us to request access to your data, a correction, or deletion."
+ ],
+ "fr-CA": [
+  "Soutien aux joueurs",
+  "Politique de confidentialité",
+  "Une question ou un problème? Écrivez-nous par courriel en précisant le modèle de votre appareil, les versions du système et du jeu, le niveau et ce qui s’est passé. Une capture d’écran peut nous aider. Pensez à y masquer vos renseignements personnels.",
+  "Aucun compte requis. La progression et les réglages restent sur l’appareil jusqu’à la suppression du jeu ou des données. Gérez les sauvegardes système séparément. La langue et l’heure locale servent à régler la langue du jeu et le défi du jour.",
+  "Avec votre consentement, nous utilisons les adresses IP, les identifiants d’appareil et d’installation, les données de session et les événements de jeu pour améliorer les niveaux et déterminer quelles publicités mènent à l’installation du jeu et à la réussite du niveau 3. Yandex Direct peut recevoir ces conversions. Unity conserve les événements bruts pendant 13 mois. Des rapports d’erreur distincts peuvent aider à diagnostiquer les plantages.",
+  "Les partenaires publicitaires peuvent utiliser l’adresse IP, la position approximative, les identifiants de l’appareil et de publicité, les impressions, les clics et les données de diagnostic pour diffuser et mesurer les annonces, prévenir la fraude et personnaliser les annonces lorsque cela est autorisé. Ils doivent assurer une protection équivalente et appliquent leurs propres durées de conservation.",
+  "Le suivi publicitaire entre entreprises et l’accès à l’IDFA exigent votre autorisation. Modifiez-la dans Réglages → Confidentialité et sécurité → Suivi. Des annonces peuvent apparaître même en cas de refus.",
+  "Nous utilisons votre adresse courriel et votre message pour répondre à votre demande. Nous les conservons seulement le temps nécessaire au soutien et au respect de nos obligations légales.",
+  "Vous pouvez retirer votre consentement aux analyses et consulter les options publicitaires dans les réglages de confidentialité du jeu. Écrivez-nous pour accéder à vos données, les rectifier ou les supprimer."
+ ],
+ "pt-PT": [
+  "Apoio ao jogador",
+  "Política de privacidade",
+  "Tens alguma dúvida ou encontraste um problema? Envia-nos um e-mail a indicar o modelo do dispositivo, as versões do sistema e do jogo, o nível e o que aconteceu. Uma captura de ecrã pode ajudar. Oculta os dados pessoais que nela apareçam.",
+  "Não é preciso criar uma conta. O progresso e as definições ficam no dispositivo até apagares o jogo ou os dados. Gere as cópias de segurança em separado. O idioma e a hora local orientam a escolha da língua e o desafio diário.",
+  "Com o teu consentimento, usamos endereços IP, identificadores do dispositivo e da instalação, dados de sessão e eventos do jogo para melhorar os níveis e medir quais os anúncios que levam à instalação do jogo e à conclusão do nível 3. O Yandex Direct pode receber estas conversões. A Unity conserva os eventos em bruto durante 13 meses. Relatórios de erros separados podem ajudar a diagnosticar falhas.",
+  "Os parceiros publicitários podem usar endereços IP, a localização aproximada, identificadores de dispositivo e de publicidade, impressões, cliques e dados de diagnóstico para apresentar e medir anúncios, prevenir fraudes e personalizar a publicidade quando tal é permitido. Devem garantir uma proteção equivalente e aplicam os seus próprios prazos de conservação.",
+  "Associar dados entre empresas para fins publicitários e aceder ao IDFA são ações que exigem a tua autorização. Podes alterá-la em Definições → Privacidade e segurança → Seguimento. Mesmo que recuses, podes continuar a ver anúncios.",
+  "Usamos o teu endereço de correio eletrónico e a mensagem para responder e guardamo-los apenas pelo tempo necessário para o apoio e o cumprimento da lei.",
+  "Retira o consentimento para análise e consulta as opções de anúncios nas definições de privacidade do jogo. Escreve-nos para acederes aos dados, corrigi-los ou apagá-los."
+ ],
  "it": [
   "Assistenza giocatori",
   "Informativa sulla privacy",
-  "Descrivi il problema e indica livello, modello del dispositivo e versioni del sistema e del gioco. Oscura i dati personali nelle schermate.",
+  "Hai una domanda o un problema? Scrivici via e-mail indicando il modello del dispositivo, le versioni del sistema e del gioco, il livello e cosa è successo. Uno screenshot può essere utile. Oscura i dati personali che contiene.",
   "Non serve un account. Progressi e impostazioni restano sul dispositivo finché non elimini il gioco o i dati. Gestisci i backup separatamente. Lingua e ora locale servono per la lingua suggerita e la sfida del giorno.",
-  "Con il consenso usiamo IP, identificativi di dispositivo e installazione, sessioni ed eventi per migliorare i livelli e attribuire agli annunci le installazioni e il completamento del livello 3. Yandex Direct può ricevere le conversioni. Unity conserva gli eventi grezzi per 13 mesi. Rapporti sugli errori separati aiutano la diagnosi.",
+  "Con il tuo consenso usiamo indirizzi IP, identificativi di dispositivo e installazione, dati di sessione ed eventi di gioco per migliorare i livelli e misurare quali annunci portano all’installazione del gioco e al completamento del livello 3. Yandex Direct può ricevere queste conversioni. Unity conserva gli eventi grezzi per 13 mesi. Rapporti sugli errori separati possono aiutare a diagnosticare gli arresti anomali.",
   "I partner possono usare IP, posizione approssimativa, ID del dispositivo e pubblicitari, visualizzazioni, clic e diagnostica per mostrare e misurare annunci, prevenire frodi e personalizzare dove consentito. Devono garantire protezione equivalente e applicano propri tempi di conservazione.",
   "Il tracciamento pubblicitario tra aziende e l’accesso all’IDFA richiedono il permesso. Modificalo in Impostazioni → Privacy e sicurezza → Tracciamento. Anche se rifiuti puoi vedere annunci.",
-  "Usiamo indirizzo e messaggio per risponderti e li conserviamo solo per il tempo necessario all’assistenza e agli obblighi legali.",
+  "Usiamo il tuo indirizzo e-mail e il tuo messaggio per risponderti e li conserviamo solo per il tempo necessario a fornirti assistenza e adempiere agli obblighi di legge.",
   "Revoca il consenso all’analisi e consulta le opzioni pubblicitarie nelle impostazioni di privacy del gioco. Scrivici per accedere ai dati, correggerli o eliminarli."
  ],
  "nl-NL": [
   "Spelersondersteuning",
   "Privacybeleid",
-  "Beschrijf wat er gebeurde en vermeld het level, apparaatmodel, systeem- en spelversie. Verberg persoonsgegevens op schermafbeeldingen.",
+  "Heb je een vraag of probleem? Mail ons wat er gebeurde en in welk level. Vermeld het apparaatmodel en de versies van het besturingssysteem en het spel. Een schermafbeelding kan helpen. Maak persoonlijke gegevens daarop onleesbaar.",
   "Geen account nodig. Voortgang en instellingen blijven op je apparaat tot je het spel of de gegevens verwijdert. Beheer systeemback-ups apart. Taal en lokale tijd helpen bij de taalkeuze en dagelijkse uitdaging.",
-  "Met toestemming gebruiken we IP-adres, apparaat- en installatie-ID’s, sessies en spelacties om levels te verbeteren en installaties en het voltooien van level 3 aan advertenties te koppelen. Yandex Direct kan die conversies ontvangen. Unity bewaart ruwe gebeurtenissen 13 maanden. Aparte foutmeldingen kunnen helpen bij de diagnose.",
+  "Met je toestemming gebruiken we IP-adressen, apparaat- en installatie-ID’s, sessiegegevens en spelgebeurtenissen om de levels te verbeteren en te meten welke advertenties tot installaties en het voltooien van level 3 leiden. Yandex Direct kan gegevens over deze conversies ontvangen. Unity bewaart onbewerkte gebeurtenisgegevens 13 maanden. Afzonderlijke foutrapporten kunnen helpen de oorzaak van crashes te achterhalen.",
   "Advertentiepartners kunnen IP-adres, geschatte locatie, apparaat- en advertentie-ID’s, vertoningen, klikken en diagnostiek gebruiken voor weergave, meting, fraudepreventie en toegestane personalisatie. Ze moeten gelijkwaardige bescherming bieden en hanteren eigen bewaartermijnen.",
-  "Voor tracking tussen bedrijven en toegang tot de IDFA is toestemming nodig. Wijzig die onder Instellingen → Privacy en beveiliging → Tracking. Ook bij weigering kun je advertenties zien.",
+  "Om voor advertenties gegevens van verschillende bedrijven te koppelen en toegang te krijgen tot de IDFA is je toestemming nodig. Je kunt die wijzigen via Instellingen → Privacy en beveiliging → Tracking. Ook als je weigert, kun je advertenties zien.",
   "We gebruiken je e-mailadres en bericht om je te helpen en bewaren ze zolang de afhandeling en de wet dit vereisen.",
   "Trek je toestemming voor analyse in en bekijk advertentieopties in de privacyinstellingen van het spel. Mail ons voor inzage, correctie of verwijdering."
  ],
  "uk": [
   "Підтримка гравців",
   "Політика конфіденційності",
-  "Опиши, що сталося й на якому рівні. Укажи модель пристрою, версії системи та гри. Приховай особисті дані на знімках екрана.",
-  "Обліковий запис не потрібен. Прогрес і налаштування зберігаються на пристрої до видалення гри або її даних. Системними копіями керуй окремо. Мова пристрою й місцевий час допомагають вибрати мову та щоденне завдання.",
+  "Маєш запитання чи потрібна допомога? Напиши нам електронною поштою. Якщо виникла проблема, опиши, що сталося й на якому рівні. Укажи модель пристрою та версії операційної системи й гри. Можна додати знімок екрана. Перед надсиланням приховай на ньому особисті дані.",
+  "Для гри не потрібен обліковий запис. Прогрес і налаштування зберігаються на пристрої, доки ти не видалиш гру або її дані. Системними резервними копіями можна керувати окремо. За мовою пристрою ми пропонуємо мову гри, а за місцевим часом визначаємо щоденне завдання.",
   "За твоєю згодою використовуємо IP-адресу, ідентифікатори пристрою й інсталяції, сеанси та події гри, щоб поліпшувати рівні й пов’язувати встановлення та проходження рівня 3 з рекламою. Яндекс Директ може отримувати ці конверсії. Unity зберігає первинні події 13 місяців. Окремі звіти допомагають виявляти збої.",
   "Партнери можуть використовувати IP, приблизне місце перебування, ідентифікатори пристрою й реклами, покази, натискання та діагностику для показу й оцінки реклами, запобігання шахрайству й дозволеної персоналізації. Вони мають забезпечити рівноцінний захист і застосовують власні строки зберігання.",
-  "Для відстеження між компаніями й доступу до IDFA потрібен дозвіл. Змінити його можна в «Параметри → Приватність і безпека → Відстеження». Після відмови реклама може з’являтися.",
-  "Пошту й текст листа зберігаємо лише на час, потрібний для відповіді та виконання вимог закону.",
+  "Для пов’язування даних про твої дії в застосунках і на сайтах різних компаній з рекламною метою та для доступу до рекламного ідентифікатора IDFA потрібен твій дозвіл. Його можна змінити в розділі «Параметри → Приватність і безпека → Відстеження». Навіть після відмови реклама може з’являтися.",
+  "Ми використовуємо адресу твоєї електронної пошти й текст листа, щоб допомогти тобі. Зберігаємо їх лише стільки, скільки потрібно для опрацювання звернення й виконання вимог закону.",
   "У налаштуваннях приватності гри можна відкликати згоду на аналітику й переглянути параметри реклами. Для доступу до даних, виправлення чи видалення напиши нам."
  ],
  "ca": [
   "Suport als jugadors",
   "Política de privadesa",
-  "Explica què ha passat i en quin nivell. Indica el model del dispositiu i les versions del sistema i del joc. Amaga les dades personals de les captures.",
+  "Tens algun dubte o problema? Envia’ns un correu electrònic. Indica el model del dispositiu, les versions del sistema i del joc, el nivell i què ha passat. Una captura de pantalla ens pot ajudar. Amaga-hi les dades personals.",
   "No cal cap compte. El progrés i la configuració queden al dispositiu fins que esborres el joc o les dades. Gestiona les còpies del sistema a part. L’idioma i l’hora local serveixen per suggerir la llengua i triar el repte diari.",
-  "Amb permís usem la IP, identificadors de dispositiu i instal·lació, sessions i esdeveniments per millorar nivells i atribuir instal·lacions i la superació del nivell 3 als anuncis. Yandex Direct pot rebre les conversions. Unity conserva els esdeveniments en brut 13 mesos. Els informes d’errors separats ajuden al diagnòstic.",
-  "Els socis poden usar IP, ubicació aproximada, identificadors de dispositiu i publicitat, impressions, clics i diagnòstics per mostrar i mesurar anuncis, evitar fraus i personalitzar quan es permet. Han de garantir protecció equivalent i apliquen terminis propis de conservació.",
+  "Amb el teu consentiment, utilitzem adreces IP, identificadors de dispositiu i d’instal·lació, dades de sessió i esdeveniments del joc per millorar els nivells i mesurar quins anuncis porten a instal·lar el joc i a completar el nivell 3. Yandex Direct pot rebre aquestes conversions. Unity conserva les dades d’esdeveniment en brut durant 13 mesos. Els informes d’errors independents poden ajudar a diagnosticar tancaments inesperats.",
+  "Els socis publicitaris poden utilitzar l’adreça IP, la ubicació aproximada, els identificadors de dispositiu i de publicitat, les impressions, els clics i les dades de diagnòstic per mostrar i mesurar anuncis, prevenir el frau i personalitzar la publicitat quan estigui permès. Han de garantir una protecció equivalent i apliquen els seus propis terminis de conservació.",
   "El seguiment entre empreses i l’accés a l’IDFA requereixen permís. Canvia’l a Configuració → Privadesa i seguretat → Seguiment. Pots veure anuncis encara que t’hi neguis.",
   "Fem servir el correu i el missatge per atendre’t i els conservem el temps necessari per a la consulta i les obligacions legals.",
   "Retira el consentiment per a l’anàlisi i consulta les opcions publicitàries als ajustos de privadesa del joc. Escriu-nos per accedir a les dades, corregir-les o eliminar-les."
@@ -230,10 +296,10 @@ const copy={
  "cs": [
   "Podpora hráčů",
   "Zásady ochrany soukromí",
-  "Popiš problém a uveď úroveň, model zařízení, verzi systému a hry. Na snímcích skryj osobní údaje.",
+  "Máš dotaz nebo problém? Napiš nám e-mailem, co se stalo a ve které úrovni. Uveď model zařízení a verze systému a hry. Pomoci může snímek obrazovky. Skryj na něm osobní údaje.",
   "Účet není potřeba. Postup a nastavení zůstanou v zařízení do smazání hry nebo dat. Zálohy systému spravuj zvlášť. Jazyk a místní čas slouží k návrhu jazyka a výběru denní výzvy.",
-  "Se souhlasem používáme IP, ID zařízení a instalace, relace a události ke zlepšení úrovní a přiřazení instalací a dokončení 3. úrovně k reklamám. Yandex Direct může získat tyto konverze. Unity uchovává nezpracované události 13 měsíců. Samostatná hlášení chyb mohou pomoci s diagnostikou.",
-  "Partneři mohou použít IP, přibližnou polohu, ID zařízení a reklamy, zobrazení, kliknutí a diagnostiku k zobrazování a měření reklam, prevenci podvodů a povolenému přizpůsobení. Musí zajistit rovnocennou ochranu a mají vlastní lhůty uchování.",
+  "S tvým souhlasem používáme IP adresy, identifikátory zařízení a instalace, údaje o relacích a herní události ke zlepšování úrovní a k měření toho, které reklamy vedou k instalacím a dokončení 3. úrovně. Yandex Direct může dostávat údaje o těchto konverzích. Unity uchovává nezpracované údaje o událostech 13 měsíců. Samostatná hlášení chyb mohou pomoci zjistit příčinu pádů hry.",
+  "Reklamní partneři mohou používat IP adresy, přibližnou polohu, identifikátory zařízení a reklamní identifikátory, zobrazení, kliknutí a diagnostické údaje k zobrazování a měření reklam, prevenci podvodů a přizpůsobení reklam tam, kde je to povoleno. Musí zajistit rovnocennou ochranu a uplatňují vlastní lhůty uchovávání údajů.",
   "Sledování mezi firmami a přístup k IDFA vyžadují povolení. Změň ho v Nastavení → Soukromí a zabezpečení → Sledování. I po odmítnutí se mohou zobrazovat reklamy.",
   "E-mail a zprávu používáme k vyřízení dotazu a uchováváme jen po dobu nutnou k podpoře a splnění zákonných povinností.",
   "V nastavení soukromí hry můžeš odvolat souhlas s analýzou a zobrazit možnosti reklam. Pro přístup, opravu či výmaz údajů nám napiš."
@@ -241,10 +307,10 @@ const copy={
  "sk": [
   "Podpora hráčov",
   "Ochrana súkromia",
-  "Opíš problém a uveď úroveň, model zariadenia, verziu systému a hry. Na snímkach skry osobné údaje.",
+  "Máš otázku alebo problém? Napíš nám e-mail, opíš, čo sa stalo a v ktorej úrovni, a uveď model zariadenia a verzie systému a hry. Pomôcť môže snímka obrazovky. Skry na nej osobné údaje.",
   "Účet netreba. Postup a nastavenia zostanú v zariadení do vymazania hry alebo údajov. Zálohy systému spravuj osobitne. Jazyk a miestny čas slúžia na návrh jazyka a výber dennej výzvy.",
-  "So súhlasom používame IP, ID zariadenia a inštalácie, relácie a udalosti na zlepšenie úrovní a priradenie inštalácií a dokončenia 3. úrovne k reklamám. Yandex Direct môže dostať tieto konverzie. Unity uchováva nespracované udalosti 13 mesiacov. Osobitné hlásenia chýb pomáhajú pri diagnostike.",
-  "Partneri môžu použiť IP, približnú polohu, ID zariadenia a reklamy, zobrazenia, kliknutia a diagnostiku na zobrazovanie a meranie reklám, prevenciu podvodov a povolené prispôsobenie. Musia zabezpečiť rovnocennú ochranu a majú vlastné lehoty uchovávania.",
+  "S tvojím súhlasom používame IP adresy, identifikátory zariadenia a inštalácie, údaje o reláciách a herné udalosti, aby sme zlepšovali úrovne a merali, ktoré reklamy vedú k inštaláciám a dokončeniu 3. úrovne. Yandex Direct môže dostávať údaje o týchto konverziách. Unity uchováva nespracované údaje o udalostiach 13 mesiacov. Osobitné hlásenia chýb môžu pomôcť pri diagnostike pádov hry.",
+  "Reklamní partneri môžu používať IP adresy, približnú polohu, identifikátory zariadenia a reklamné identifikátory, údaje o zobrazeniach, kliknutiach a diagnostike na zobrazovanie a meranie reklám, predchádzanie podvodom a povolené prispôsobovanie reklám. Musia zabezpečiť rovnocennú ochranu a uplatňujú vlastné lehoty uchovávania.",
   "Sledovanie medzi firmami a prístup k IDFA vyžadujú povolenie. Zmeň ho v Nastavenia → Súkromie a bezpečnosť → Sledovanie. Aj po odmietnutí sa môžu zobraziť reklamy.",
   "E-mail a správu používame na podporu a uchovávame iba počas vybavovania žiadosti a plnenia zákonných povinností.",
   "V nastaveniach súkromia hry môžeš odvolať súhlas s analýzou a pozrieť si možnosti reklám. Pre prístup, opravu alebo vymazanie údajov nám napíš."
@@ -252,109 +318,109 @@ const copy={
  "hr": [
   "Podrška igračima",
   "Pravila privatnosti",
-  "Opiši problem i navedi razinu, model uređaja te verzije sustava i igre. Sakrij osobne podatke na snimkama zaslona.",
+  "Imaš pitanje ili problem? Pošalji nam poruku e-poštom. Ako je došlo do problema, opiši što se dogodilo i na kojoj razini te navedi model uređaja i verzije sustava i igre. Možeš priložiti snimku zaslona. Prije slanja sakrij osobne podatke.",
   "Račun nije potreban. Napredak i postavke ostaju na uređaju do brisanja igre ili podataka. Sigurnosnim kopijama upravljaš zasebno. Jezik i lokalno vrijeme služe za odabir jezika i dnevnog izazova.",
-  "Uz privolu koristimo IP, oznake uređaja i instalacije, sesije i događaje za poboljšanje razina i povezivanje instalacija i završetka 3. razine s oglasima. Yandex Direct može primiti te konverzije. Unity čuva izvorne događaje 13 mjeseci. Zasebna izvješća o pogreškama pomažu u dijagnostici.",
+  "Uz tvoju privolu koristimo IP adresu, identifikatore uređaja i instalacije te podatke o sesijama i događajima u igri. Tako poboljšavamo razine i mjerimo koji oglasi dovode do instalacije igre i završetka treće razine. Yandex Direct može primiti podatke o tim konverzijama. Unity čuva izvorne podatke o događajima 13 mjeseci. Zasebna izvješća o pogreškama mogu pomoći u pronalaženju uzroka rušenja igre.",
   "Partneri mogu koristiti IP, približnu lokaciju, oznake uređaja i oglašavanja, prikaze, klikove i dijagnostiku za prikaz i mjerenje oglasa, sprečavanje prijevara i dopuštenu personalizaciju. Moraju pružiti jednaku zaštitu i imaju svoje rokove čuvanja.",
-  "Praćenje među tvrtkama i pristup IDFA-u traže dopuštenje. Promijeni ga u Postavke → Privatnost i sigurnost → Praćenje. Oglasi se mogu prikazivati i nakon odbijanja.",
+  "Za povezivanje podataka o tvojim aktivnostima u aplikacijama i na web-stranicama različitih tvrtki radi oglašavanja te za pristup oglasnom identifikatoru IDFA potrebno je tvoje dopuštenje. Možeš ga promijeniti u izborniku Postavke → Privatnost i sigurnost → Praćenje. Oglasi se mogu prikazivati i ako odbiješ praćenje.",
   "Adresu e-pošte i poruku koristimo za podršku i čuvamo koliko je potrebno za odgovor i zakonske obveze.",
-  "U postavkama privatnosti igre povuci privolu za analitiku i provjeri opcije oglasa. Za pristup, ispravak ili brisanje podataka piši nam."
+  "U postavkama privatnosti igre možeš povući privolu za analitiku i pregledati dostupne mogućnosti oglašavanja. Za pristup svojim podacima, njihov ispravak ili brisanje javi nam se e-poštom."
  ],
  "sl-SI": [
   "Pomoč igralcem",
   "Pravilnik o zasebnosti",
-  "Opiši težavo in navedi stopnjo, model naprave ter različici sistema in igre. Na posnetkih zaslona skrij osebne podatke.",
+  "Imaš vprašanje ali težavo? Piši nam po e-pošti. Če je šlo kaj narobe, opiši, kaj se je zgodilo in na kateri stopnji. Navedi model naprave ter različici operacijskega sistema in igre. Lahko priložiš posnetek zaslona. Pred pošiljanjem na njem skrij osebne podatke.",
   "Račun ni potreben. Napredek in nastavitve ostanejo v napravi do izbrisa igre ali podatkov. Varnostne kopije upravljaj posebej. Jezik in lokalni čas služita izbiri jezika in dnevnega izziva.",
-  "S privolitvijo uporabljamo IP, oznake naprave in namestitve, seje in dogodke za izboljšanje stopenj in povezavo namestitev in dokončanja 3. stopnje z oglasi. Yandex Direct lahko prejme te konverzije. Unity hrani surove dogodke 13 mesecev. Ločena poročila o napakah pomagajo pri diagnostiki.",
+  "S tvojo privolitvijo uporabljamo naslov IP, identifikatorje naprave in namestitve ter podatke o sejah in dogodkih v igri. Tako izboljšujemo stopnje in ugotavljamo, kateri oglasi privedejo do namestitve igre in dokončanja tretje stopnje. Yandex Direct lahko prejme podatke o teh konverzijah. Unity hrani izvorne podatke o dogodkih 13 mesecev. Ločena poročila o napakah lahko pomagajo odkriti vzrok sesutja igre.",
   "Partnerji lahko uporabljajo IP, približno lokacijo, oznake naprave in oglaševanja, prikaze, klike in diagnostiko za prikaz in merjenje oglasov, preprečevanje prevar in dovoljeno prilagajanje. Zagotoviti morajo enakovredno varstvo in imajo lastne roke hrambe.",
-  "Za sledenje med podjetji in dostop do IDFA je potrebno dovoljenje. Spremeni ga v Nastavitve → Zasebnost in varnost → Sledenje. Oglasi so možni tudi po zavrnitvi.",
+  "Za povezovanje podatkov o tvoji dejavnosti med aplikacijami in spletnimi mesti različnih podjetij za oglaševanje ter za dostop do oglaševalskega identifikatorja IDFA potrebujemo tvoje dovoljenje. Spremeniš ga lahko v meniju Nastavitve → Zasebnost in varnost → Sledenje. Oglasi se lahko prikazujejo tudi, če sledenje zavrneš.",
   "E-poštni naslov in sporočilo uporabljamo za pomoč in hranimo le, dokler je potrebno za odgovor in zakonske obveznosti.",
-  "V nastavitvah zasebnosti igre prekliči privolitev za analitiko in preveri možnosti oglasov. Za dostop, popravek ali izbris podatkov nam piši."
+  "V nastavitvah zasebnosti igre lahko prekličeš privolitev za analitiko in pregledaš razpoložljive možnosti za oglase. Za dostop do svojih podatkov, njihov popravek ali izbris nam piši po e-pošti."
  ],
  "da": [
   "Spillersupport",
   "Privatlivspolitik",
-  "Beskriv problemet, og angiv bane, enhedsmodel samt system- og spilversion. Skjul personlige oplysninger på skærmbilleder.",
+  "Har du et spørgsmål, eller har du brug for hjælp? Skriv til os på mail. Beskriv, hvad der skete og på hvilken bane, og oplys enhedsmodel samt version af styresystem og spil. Du kan vedhæfte et skærmbillede. Skjul personlige oplysninger, inden du sender det.",
   "Ingen konto kræves. Fremskridt og indstillinger gemmes på enheden, indtil du sletter spillet eller dataene. Administrer sikkerhedskopier separat. Sprog og lokal tid bruges til sprogforslag og dagens udfordring.",
-  "Med samtykke bruger vi IP, enheds- og installations-id’er, sessioner og hændelser til at forbedre baner og knytte installationer og gennemførelse af bane 3 til annoncer. Yandex Direct kan modtage disse konverteringer. Unity gemmer rå hændelser i 13 måneder. Særskilte fejlrapporter kan hjælpe med fejlfinding.",
+  "Med dit samtykke bruger vi IP-adresser, enheds- og installations-id’er samt oplysninger om sessioner og hændelser i spillet. Det hjælper os med at forbedre banerne og måle, hvilke annoncer der fører til installationer og gennemførelse af bane 3. Yandex Direct kan modtage oplysninger om disse konverteringer. Unity opbevarer rå hændelsesdata i 13 måneder. Særskilte fejlrapporter kan hjælpe os med at finde årsagen til nedbrud.",
   "Partnere kan bruge IP, omtrentlig placering, enheds- og reklame-id’er, visninger, klik og diagnostik til annoncevisning, måling, forebyggelse af svindel og tilladt tilpasning. De skal yde tilsvarende beskyttelse og har egne opbevaringsperioder.",
-  "Sporing på tværs af virksomheder og adgang til IDFA kræver tilladelse. Skift den i Indstillinger → Anonymitet og sikkerhed → Sporing. Du kan stadig se annoncer, hvis du siger nej.",
+  "Det kræver din tilladelse at sammenkæde data om din aktivitet på tværs af virksomheders apps og websteder til reklamebrug og at få adgang til annonce-id’et IDFA. Du kan ændre tilladelsen under Indstillinger → Anonymitet og sikkerhed → Sporing. Du kan stadig se annoncer, hvis du siger nej.",
   "Vi bruger din mailadresse og besked til support og gemmer dem kun så længe, sagen og loven kræver det.",
-  "Træk samtykke til analyse tilbage, og se annoncevalg i spillets privatlivsindstillinger. Skriv for at få indsigt, rettet eller slettet data."
+  "I spillets privatlivsindstillinger kan du trække dit samtykke til analyse tilbage og se de tilgængelige annoncevalg. Skriv til os på mail, hvis du vil have indsigt i dine oplysninger eller bede om at få dem rettet eller slettet."
  ],
  "sv": [
   "Spelarsupport",
   "Integritetspolicy",
-  "Berätta vad som hände och ange bana, enhetsmodell samt system- och spelversion. Dölj personuppgifter på skärmbilder.",
+  "Har du en fråga eller behöver du hjälp? Mejla oss. Beskriv vad som hände och på vilken bana. Ange enhetsmodell samt version av operativsystemet och spelet. Du får gärna bifoga en skärmbild. Dölj personuppgifter innan du skickar den.",
   "Inget konto behövs. Framsteg och inställningar finns på enheten tills du raderar spelet eller dess data. Hantera säkerhetskopior separat. Språk och lokal tid används för språkförslag och dagens utmaning.",
-  "Med samtycke använder vi IP, enhets- och installations-id, sessioner och händelser för att förbättra banor och koppla installationer och avklarad bana 3 till annonser. Yandex Direct kan få dessa konverteringar. Unity lagrar råa händelser i 13 månader. Separata felrapporter kan hjälpa vid felsökning.",
+  "Med ditt samtycke använder vi IP-adresser, enhets- och installations-id samt uppgifter om sessioner och händelser i spelet. Det hjälper oss att förbättra banorna och mäta vilka annonser som leder till att spelet installeras och att bana 3 klaras av. Yandex Direct kan få uppgifter om dessa konverteringar. Unity sparar rådata om händelser i 13 månader. Separata felrapporter kan hjälpa oss att hitta orsaken till krascher.",
   "Partner kan använda IP, ungefärlig plats, enhets- och annons-id, visningar, klick och diagnostik för annonsvisning, mätning, bedrägeriskydd och tillåten anpassning. De ska ge likvärdigt skydd och har egna lagringstider.",
-  "Spårning mellan företag och åtkomst till IDFA kräver tillstånd. Ändra det i Inställningar → Integritet och säkerhet → Spårning. Även om du nekar kan annonser visas.",
+  "För att koppla samman uppgifter om din aktivitet i olika företags appar och på deras webbplatser i reklamsyfte och få tillgång till annonsidentifieraren IDFA krävs ditt tillstånd. Du kan ändra det under Inställningar → Integritet och säkerhet → Spårning. Du kan fortfarande se annonser om du nekar spårning.",
   "Vi använder din e-postadress och ditt meddelande för support och sparar dem bara så länge ärendet och lagen kräver.",
-  "Återkalla samtycke till analys och se annonsval i spelets integritetsinställningar. Skriv till oss för att få tillgång till, rätta eller radera uppgifter."
+  "I spelets integritetsinställningar kan du återkalla ditt samtycke till analys och se vilka annonsval som finns. Mejla oss om du vill få tillgång till dina uppgifter eller begära att de rättas eller raderas."
  ],
  "no": [
   "Spillerstøtte",
   "Personvernerklæring",
-  "Beskriv problemet og oppgi nivå, enhetsmodell og versjon av system og spill. Skjul personopplysninger på skjermbilder.",
+  "Har du et spørsmål eller trenger du hjelp? Send oss en e-post. Beskriv hva som skjedde og på hvilket nivå. Oppgi enhetsmodell og hvilken versjon av operativsystemet og spillet du bruker. Du kan legge ved et skjermbilde. Skjul personopplysninger før du sender det.",
   "Du trenger ingen konto. Fremdrift og innstillinger lagres på enheten til du sletter spillet eller dataene. Administrer sikkerhetskopier separat. Språk og lokal tid brukes til språkforslag og dagens utfordring.",
-  "Med samtykke bruker vi IP, enhets- og installasjons-ID-er, økter og hendelser for å forbedre nivåer og knytte installasjoner og fullføring av nivå 3 til annonser. Yandex Direct kan motta disse konverteringene. Unity lagrer råhendelser i 13 måneder. Egne feilrapporter kan hjelpe ved feilsøking.",
+  "Med ditt samtykke bruker vi IP-adresser, enhets- og installasjons-ID-er samt opplysninger om økter og hendelser i spillet. Det hjelper oss med å forbedre nivåene og måle hvilke annonser som fører til installasjoner og fullføring av nivå 3. Yandex Direct kan motta opplysninger om disse konverteringene. Unity lagrer rådata om hendelser i 13 måneder. Separate feilrapporter kan hjelpe oss med å finne årsaken til krasj.",
   "Partnere kan bruke IP, omtrentlig posisjon, enhets- og annonse-ID-er, visninger, klikk og diagnostikk til visning og måling av annonser, svindelvern og tillatt tilpasning. De må gi likeverdig beskyttelse og har egne lagringstider.",
-  "Sporing på tvers av selskaper og tilgang til IDFA krever tillatelse. Endre den under Innstillinger → Personvern og sikkerhet → Sporing. Du kan se annonser selv om du avslår.",
+  "Det krever tillatelse fra deg å koble sammen opplysninger om aktiviteten din på tvers av selskapers apper og nettsteder til reklameformål og å få tilgang til annonse-ID-en IDFA. Du kan endre tillatelsen under Innstillinger → Personvern og sikkerhet → Sporing. Du kan fortsatt se annonser hvis du sier nei.",
   "Vi bruker e-postadressen og meldingen for å hjelpe deg og beholder dem så lenge saken og loven krever.",
-  "Trekk tilbake samtykke til analyse og se annonsevalg i spillets personverninnstillinger. Skriv til oss for innsyn, retting eller sletting."
+  "I personverninnstillingene i spillet kan du trekke tilbake samtykket til analyse og se hvilke annonsevalg som er tilgjengelige. Send oss en e-post hvis du ønsker innsyn eller vil be om retting eller sletting av opplysningene dine."
  ],
  "fi": [
   "Pelaajatuki",
   "Tietosuojakäytäntö",
-  "Kerro ongelmasta ja ilmoita taso, laitemalli sekä järjestelmän ja pelin versiot. Peitä kuvakaappausten henkilötiedot.",
+  "Onko sinulla kysyttävää tai tarvitsetko apua? Lähetä meille sähköpostia. Jos pelissä ilmeni ongelma, kerro, mitä tapahtui ja missä kentässä. Ilmoita laitteen malli sekä käyttöjärjestelmän ja pelin versiot. Voit liittää mukaan kuvakaappauksen. Peitä henkilötiedot ennen lähettämistä.",
   "Tiliä ei tarvita. Edistyminen ja asetukset säilyvät laitteella, kunnes poistat pelin tai tiedot. Hallitse varmuuskopioita erikseen. Kieli ja paikallinen aika auttavat kielen ja päivän haasteen valinnassa.",
-  "Suostumuksellasi käytämme IP-osoitetta, laite- ja asennustunnuksia, istuntoja ja tapahtumia tasojen kehittämiseen sekä asennusten ja tason 3 läpäisyn yhdistämiseen mainoksiin. Yandex Direct voi saada nämä konversiot. Unity säilyttää raakatapahtumia 13 kuukautta. Erilliset virheraportit auttavat vianmäärityksessä.",
+  "Suostumuksellasi käytämme IP-osoitteita, laite- ja asennustunnisteita sekä tietoja istunnoista ja pelitapahtumista. Niiden avulla parannamme kenttiä ja mittaamme, mitkä mainokset johtavat pelin asentamiseen ja kolmannen kentän läpäisemiseen. Yandex Direct voi saada tietoja näistä mainontaan yhdistetyistä tapahtumista. Unity säilyttää tapahtumien raakatietoja 13 kuukautta. Erilliset virheraportit voivat auttaa selvittämään kaatumisten syitä.",
   "Kumppanit voivat käyttää IP-osoitetta, likimääräistä sijaintia, laite- ja mainostunnuksia, näyttöjä, klikkauksia ja diagnostiikkaa mainosten näyttöön ja mittaukseen, petosten torjuntaan ja sallittuun yksilöintiin. Niiden on tarjottava vastaava suoja, ja niillä on omat säilytysaikansa.",
-  "Yritysten välinen seuranta ja IDFA:n käyttö vaativat luvan. Muuta sitä kohdassa Asetukset → Tietosuoja ja suojaus → Seuranta. Mainoksia voi näkyä kiellosta huolimatta.",
+  "Eri yritysten sovelluksissa ja verkkosivustoilla kerättyjen tietojen yhdistäminen mainontaa varten ja IDFA-mainostunnisteen käyttö edellyttävät lupaasi. Voit muuttaa lupaa kohdassa Asetukset → Tietosuoja ja suojaus → Seuranta. Mainoksia voi näkyä myös silloin, kun et salli seurantaa.",
   "Käytämme sähköpostiosoitettasi ja viestiäsi tukeen ja säilytämme niitä vain asian käsittelyn ja lain edellyttämän ajan.",
-  "Peru analytiikan suostumus ja tarkista mainosvalinnat pelin tietosuoja-asetuksissa. Pyydä tietojen tarkastusta, korjausta tai poistoa sähköpostitse."
+  "Pelin tietosuoja-asetuksissa voit perua suostumuksesi analytiikkaan ja tarkistaa mainontaa koskevat valintasi. Voit pyytää pääsyä tietoihisi tai niiden oikaisua tai poistamista sähköpostitse."
  ],
  "hu": [
   "Játékostámogatás",
   "Adatvédelmi tájékoztató",
-  "Írd le a problémát, add meg a pályát, az eszköz típusát, a rendszer és a játék verzióját. Takard ki a személyes adatokat a képernyőképen.",
-  "Fiók nem kell. A haladás és a beállítások a játék vagy az adatok törléséig az eszközön maradnak. A biztonsági mentéseket külön kezeld. A nyelv és a helyi idő segít a nyelv és a napi kihívás kiválasztásában.",
-  "Hozzájárulással az IP-címet, eszköz- és telepítési azonosítókat, munkameneteket és eseményeket a pályák javítására, a telepítések és a 3. pálya teljesítésének hirdetésekhez rendelésére használjuk. A Yandex Direct megkaphatja a konverziókat. A Unity a nyers eseményeket 13 hónapig őrzi. Külön hibajelentések segíthetik a hibakeresést.",
+  "Kérdésed van, vagy problémába ütköztél? Írd meg nekünk e-mailben az eszközöd típusát, az operációs rendszer és a játék verzióját, valamint azt, melyik pályán voltál és mi történt. Egy képernyőkép is segíthet. Küldés előtt takard ki rajta a személyes adatokat.",
+  "Fiók nélkül játszhatsz. A játékban elért eredményeid és a beállításaid a játék vagy az adatai törléséig a készülékeden maradnak. A rendszer biztonsági mentéseit külön kezelheted. Az eszköz nyelve és a helyi idő segít a játék és a napi kihívás beállításában.",
+  "A hozzájárulásoddal IP-címeket, eszköz- és telepítési azonosítókat, munkameneteket és játékeseményeket használunk arra, hogy javítsuk a pályákat, és mérjük, mely hirdetések vezetnek telepítéshez és a 3. pálya teljesítéséhez. A Yandex Direct megkaphatja ezeket a konverziós adatokat. A Unity a nyers eseményadatokat 13 hónapig őrzi meg. Külön hibajelentések is segíthetnek a játék összeomlásának kivizsgálásában.",
   "Partnereink IP-címet, hozzávetőleges helyet, eszköz- és hirdetési azonosítókat, megjelenéseket, kattintásokat és diagnosztikai adatokat használhatnak hirdetésekhez, méréshez, csalásmegelőzéshez és engedélyezett személyre szabáshoz. Azonos védelmet kell nyújtaniuk, saját megőrzési idővel.",
   "A cégek közötti követéshez és az IDFA eléréséhez engedély kell. Módosítás a Beállítások → Adatvédelem és biztonság → Követés részen. Elutasítás után is láthatsz hirdetéseket.",
   "Az e-mail-címet és az üzenetet az ügyintézéshez használjuk, és csak az ehhez és a jogi kötelezettségekhez szükséges ideig őrizzük.",
-  "A játék adatvédelmi beállításaiban visszavonhatod az elemzési hozzájárulást és megnézheted a hirdetési opciókat. Hozzáférésért, helyesbítésért vagy törlésért írj nekünk."
+  "A játék adatvédelmi beállításaiban visszavonhatod az elemzéshez adott hozzájárulásodat, és áttekintheted az elérhető hirdetési lehetőségeket. Ha hozzáférést, helyesbítést vagy törlést kérsz, írj nekünk e-mailt."
  ],
  "ro": [
   "Asistență pentru jucători",
   "Politica de confidențialitate",
-  "Descrie problema și indică nivelul, modelul dispozitivului și versiunile sistemului și jocului. Ascunde datele personale din capturi.",
+  "Ai o întrebare sau ai nevoie de ajutor? Scrie-ne prin e-mail. Dacă ai întâmpinat o problemă, descrie ce s-a întâmplat și la ce nivel. Menționează modelul dispozitivului și versiunile sistemului de operare și jocului. Poți atașa o captură de ecran. Ascunde datele personale înainte de a o trimite.",
   "Nu ai nevoie de cont. Progresul și setările rămân pe dispozitiv până ștergi jocul sau datele. Gestionează separat copiile de siguranță. Limba și ora locală ajută la alegerea limbii și provocării zilnice.",
-  "Cu acordul tău folosim IP-ul, identificatorii dispozitivului și instalării, sesiunile și evenimentele pentru a îmbunătăți nivelurile și a atribui instalările și finalizarea nivelului 3 reclamelor. Yandex Direct poate primi aceste conversii. Unity păstrează evenimentele brute 13 luni. Rapoartele separate de erori ajută la diagnosticare.",
+  "Cu acordul tău, folosim adrese IP, identificatori de dispozitiv și de instalare, precum și date despre sesiuni și evenimente din joc. Aceste date ne ajută să îmbunătățim nivelurile și să evaluăm ce reclame duc la instalarea jocului și la finalizarea nivelului 3. Yandex Direct poate primi date despre aceste conversii. Unity păstrează datele brute despre evenimente timp de 13 luni. Rapoartele separate de erori ne pot ajuta să identificăm cauzele blocării aplicației.",
   "Partenerii pot folosi IP-ul, locația aproximativă, ID-urile dispozitivului și de publicitate, afișările, clicurile și diagnosticarea pentru reclame, măsurare, prevenirea fraudei și personalizarea permisă. Trebuie să ofere protecție echivalentă și aplică termene proprii de păstrare.",
-  "Urmărirea între companii și accesul la IDFA necesită permisiune. O poți schimba în Configurări → Intimitate și securitate → Urmărire. Poți vedea reclame și după refuz.",
+  "Avem nevoie de permisiunea ta pentru a corela în scopuri publicitare date despre activitatea ta în aplicații și pe site-uri ale unor companii diferite și pentru a accesa identificatorul publicitar IDFA. Poți modifica permisiunea în Configurări → Intimitate și securitate → Urmărire. Poți vedea în continuare reclame chiar dacă refuzi urmărirea.",
   "Folosim adresa de e-mail și mesajul pentru asistență și le păstrăm cât e necesar pentru răspuns și obligațiile legale.",
-  "Retrage acordul pentru analiză și vezi opțiunile de publicitate în setările de confidențialitate ale jocului. Scrie-ne pentru acces, corectare sau ștergere."
+  "În setările de confidențialitate ale jocului îți poți retrage acordul pentru analiză și poți consulta opțiunile privind reclamele. Pentru a solicita accesul la datele tale, rectificarea sau ștergerea lor, scrie-ne prin e-mail."
  ],
  "el": [
   "Υποστήριξη παικτών",
   "Πολιτική απορρήτου",
-  "Περιέγραψε το πρόβλημα και γράψε το επίπεδο, το μοντέλο συσκευής και τις εκδόσεις συστήματος και παιχνιδιού. Κρύψε προσωπικά στοιχεία στα στιγμιότυπα.",
-  "Δεν χρειάζεται λογαριασμός. Πρόοδος και ρυθμίσεις μένουν στη συσκευή μέχρι να διαγράψεις το παιχνίδι ή τα δεδομένα. Διαχειρίσου τα αντίγραφα χωριστά. Γλώσσα και τοπική ώρα βοηθούν στην επιλογή γλώσσας και καθημερινής πρόκλησης.",
-  "Με συγκατάθεση χρησιμοποιούμε IP, αναγνωριστικά συσκευής και εγκατάστασης, περιόδους σύνδεσης και συμβάντα για βελτίωση επιπέδων και σύνδεση εγκαταστάσεων και ολοκλήρωσης του επιπέδου 3 με διαφημίσεις. Το Yandex Direct μπορεί να λάβει αυτές τις μετατροπές. Η Unity διατηρεί τα αρχικά συμβάντα 13 μήνες. Χωριστές αναφορές σφαλμάτων βοηθούν στη διάγνωση.",
+  "Έχεις απορία ή αντιμετώπισες πρόβλημα; Στείλε μας email με το μοντέλο της συσκευής σου, τις εκδόσεις του λειτουργικού συστήματος και του παιχνιδιού, το επίπεδο και μια περιγραφή του τι συνέβη. Ένα στιγμιότυπο οθόνης μπορεί να βοηθήσει. Κρύψε τυχόν προσωπικά στοιχεία πριν το στείλεις.",
+  "Μπορείς να παίξεις χωρίς λογαριασμό. Η πρόοδος και οι ρυθμίσεις παραμένουν στη συσκευή σου μέχρι να διαγράψεις το παιχνίδι ή τα δεδομένα του. Τα αντίγραφα ασφαλείας του συστήματος τα διαχειρίζεσαι ξεχωριστά. Η γλώσσα της συσκευής και η τοπική ώρα βοηθούν στη ρύθμιση του παιχνιδιού και της καθημερινής πρόκλησης.",
+  "Με τη συγκατάθεσή σου χρησιμοποιούμε διευθύνσεις IP, αναγνωριστικά συσκευής και εγκατάστασης, συνεδρίες και συμβάντα του παιχνιδιού για να βελτιώνουμε τα επίπεδα και να μετράμε ποιες διαφημίσεις οδηγούν σε εγκαταστάσεις και στην ολοκλήρωση του επιπέδου 3. Το Yandex Direct μπορεί να λάβει στοιχεία για αυτές τις μετατροπές. Η Unity διατηρεί τα ανεπεξέργαστα συμβάντα για 13 μήνες. Χωριστές αναφορές σφαλμάτων μπορεί να βοηθήσουν στη διάγνωση καταρρεύσεων του παιχνιδιού.",
   "Οι συνεργάτες μπορεί να χρησιμοποιούν IP, κατά προσέγγιση τοποθεσία, αναγνωριστικά συσκευής και διαφήμισης, προβολές, κλικ και διαγνωστικά για διαφημίσεις, μέτρηση, πρόληψη απάτης και επιτρεπόμενη εξατομίκευση. Οφείλουν να παρέχουν ισοδύναμη προστασία και ορίζουν δικούς τους χρόνους διατήρησης.",
   "Η παρακολούθηση μεταξύ εταιρειών και η πρόσβαση στο IDFA απαιτούν άδεια. Άλλαξέ τη στις Ρυθμίσεις → Απόρρητο και ασφάλεια → Ανίχνευση. Ακόμη και με άρνηση μπορεί να δεις διαφημίσεις.",
   "Χρησιμοποιούμε το email και το μήνυμα για υποστήριξη και τα κρατάμε όσο απαιτούν η απάντηση και ο νόμος.",
-  "Ανάκληση συναίνεσης για ανάλυση και επιλογές διαφημίσεων στις ρυθμίσεις απορρήτου του παιχνιδιού. Γράψε μας για πρόσβαση, διόρθωση ή διαγραφή."
+  "Στις ρυθμίσεις απορρήτου του παιχνιδιού μπορείς να ανακαλέσεις τη συγκατάθεσή σου για ανάλυση και να ελέγξεις τις διαθέσιμες επιλογές διαφημίσεων. Στείλε μας email για πρόσβαση στα δεδομένα σου, διόρθωση ή διαγραφή τους."
  ],
  "ar-SA": [
   "دعم اللاعبين",
   "سياسة الخصوصية",
-  "صف المشكلة واذكر المستوى وطراز الجهاز وإصدار النظام واللعبة. أخفِ بياناتك الشخصية في لقطات الشاشة.",
-  "لا يلزم حساب. يُحفظ التقدم والإعدادات على الجهاز حتى تحذف اللعبة أو بياناتها. تُدار النسخ الاحتياطية للنظام بشكل منفصل. تُستخدم اللغة والوقت المحلي لاقتراح اللغة وتحديد التحدي اليومي.",
+  "هل لديك سؤال أو واجهت مشكلة؟ راسلنا بالبريد الإلكتروني واذكر طراز جهازك وإصدار النظام وإصدار اللعبة والمستوى الذي كنت فيه وما حدث. يمكن أن تساعدنا لقطة شاشة، لكن أخفِ أي تفاصيل شخصية قبل إرسالها.",
+  "لا تحتاج إلى حساب للعب. يُحفظ تقدّمك وإعداداتك على الجهاز إلى أن تحذف اللعبة أو بياناتها. يمكنك إدارة النسخ الاحتياطية للنظام بشكل منفصل. تساعد لغة الجهاز والوقت المحلي في إعداد اللعبة والتحدي اليومي.",
   "بموافقتك نستخدم عنوان IP ومعرّفات الجهاز والتثبيت والجلسات وأحداث اللعب لتحسين المستويات وربط التثبيت وإكمال المستوى الثالث بالإعلانات. قد يتلقى Yandex Direct هذه التحويلات. تحتفظ Unity بالأحداث الخام لمدة ١٣ شهرًا. قد تساعد تقارير الأخطاء المنفصلة في تشخيص الأعطال.",
-  "قد يستخدم شركاء الإعلانات عنوان IP والموقع التقريبي ومعرّفات الجهاز والإعلانات والمشاهدات والنقرات وبيانات التشخيص لعرض الإعلانات وقياسها ومنع الاحتيال والتخصيص حيث يُسمح به. عليهم توفير حماية مكافئة ويطبقون مدد الاحتفاظ الخاصة بهم.",
+  "قد يستخدم شركاء الإعلانات عناوين IP والموقع التقريبي ومعرّفات الأجهزة والإعلانات ومرات ظهور الإعلانات والنقرات وبيانات التشخيص لعرض الإعلانات وقياس أدائها ومنع الاحتيال وتخصيص الإعلانات حيث يُسمح بذلك. ويلتزم الشركاء بتوفير حماية مكافئة ويطبّق كل منهم مدد الاحتفاظ الخاصة به.",
   "يتطلب التتبع الإعلاني بين الشركات والوصول إلى IDFA إذنك. يمكنك تغييره من الإعدادات ← الخصوصية والأمان ← التتبع. قد تظهر إعلانات حتى عند الرفض.",
   "نستخدم بريدك الإلكتروني ورسالتك للرد عليك ونحتفظ بهما للمدة اللازمة للدعم والالتزامات القانونية فقط.",
   "يمكنك سحب موافقتك على التحليلات ومراجعة خيارات الإعلانات في إعدادات الخصوصية باللعبة. راسلنا للوصول إلى بياناتك أو تصحيحها أو حذفها."
@@ -362,20 +428,20 @@ const copy={
  "he": [
   "תמיכה בשחקנים",
   "מדיניות פרטיות",
-  "ספרו מה קרה ובאיזה שלב. ציינו את דגם המכשיר ואת גרסאות המערכת והמשחק. הסתירו מידע אישי בצילומי מסך.",
-  "אין צורך בחשבון. ההתקדמות וההגדרות נשמרות במכשיר עד למחיקת המשחק או הנתונים. גיבויי המערכת מנוהלים בנפרד. השפה והזמן המקומי משמשים להצעת שפה ולקביעת האתגר היומי.",
+  "יש לכם שאלה או שנתקלתם בבעיה? שלחו לנו דוא״ל עם דגם המכשיר, גרסאות מערכת ההפעלה והמשחק, השלב שבו שיחקתם ותיאור של מה שקרה. צילום מסך יכול לעזור. הסתירו בו פרטים אישיים לפני השליחה.",
+  "אפשר לשחק בלי חשבון. ההתקדמות וההגדרות נשמרות במכשיר עד למחיקת המשחק או נתוניו. גיבויי המערכת מנוהלים בנפרד. שפת המכשיר והשעה המקומית עוזרות בהגדרת המשחק והאתגר היומי.",
   "בהסכמתכם נשתמש בכתובת IP, מזהי מכשיר והתקנה, הפעלות ואירועי משחק כדי לשפר שלבים ולשייך התקנות והשלמת שלב 3 למודעות. ייתכן שהמרות אלו יועברו ל־Yandex Direct. חברת Unity שומרת אירועים גולמיים למשך 13 חודשים. דוחות שגיאה נפרדים עשויים לסייע באבחון תקלות.",
   "שותפי פרסום עשויים להשתמש בכתובת IP, מיקום משוער, מזהי מכשיר ופרסום, חשיפות, לחיצות ונתוני אבחון להצגת מודעות, מדידה, מניעת הונאה והתאמה אישית כשמותר. עליהם לספק הגנה שוות ערך ותקופות השמירה נקבעות על ידם.",
   "מעקב פרסומי בין חברות וגישה ל־IDFA דורשים אישור. ניתן לשנות בהגדרות ← פרטיות ואבטחה ← מעקב. גם במקרה של סירוב ייתכנו מודעות.",
   "כתובת הדוא״ל וההודעה משמשות למענה ונשמרות רק כל עוד נדרש לטיפול ולמילוי חובות חוקיות.",
-  "בהגדרות הפרטיות במשחק ניתן לבטל הסכמה לניתוח ולבדוק אפשרויות פרסום. כתבו לנו לעיון בנתונים, לתיקון או למחיקה."
+  "בהגדרות הפרטיות של המשחק אפשר לבטל את ההסכמה לניתוח הנתונים ולעיין באפשרויות הפרסום הזמינות. כדי לעיין בנתונים שלכם, לתקן אותם או לבקש את מחיקתם, פנו אלינו בדוא״ל."
  ],
  "id": [
   "Bantuan pemain",
   "Kebijakan privasi",
-  "Ceritakan masalah dan levelnya. Sertakan model perangkat, versi sistem dan game. Sembunyikan data pribadi di tangkapan layar.",
-  "Akun tidak diperlukan. Progres dan pengaturan tersimpan di perangkat hingga game atau datanya dihapus. Kelola cadangan sistem secara terpisah. Bahasa dan waktu setempat membantu menentukan bahasa dan tantangan harian.",
-  "Dengan izinmu, kami memakai IP, ID perangkat dan instalasi, sesi dan peristiwa game untuk memperbaiki level dan mengaitkan instalasi serta penyelesaian level 3 dengan iklan. Yandex Direct dapat menerima konversi ini. Unity menyimpan peristiwa mentah selama 13 bulan. Laporan kesalahan terpisah dapat membantu diagnosis.",
+  "Punya pertanyaan atau mengalami masalah? Kirim email kepada kami dengan menyebutkan model perangkat, versi sistem dan game, level yang dimainkan, serta apa yang terjadi. Tangkapan layar dapat membantu. Sembunyikan informasi pribadi sebelum mengirimnya.",
+  "Kamu bisa bermain tanpa akun. Progres dan pengaturan tetap tersimpan di perangkat hingga kamu menghapus game atau datanya. Kelola cadangan sistem secara terpisah. Bahasa perangkat dan waktu setempat membantu menyiapkan game dan tantangan harian.",
+  "Dengan persetujuanmu, kami menggunakan alamat IP, ID perangkat dan instalasi, sesi, serta peristiwa dalam game untuk memperbaiki level dan mengukur iklan mana yang menghasilkan instalasi dan penyelesaian level 3. Yandex Direct dapat menerima data konversi ini. Unity menyimpan data peristiwa mentah selama 13 bulan. Laporan kesalahan terpisah dapat membantu mendiagnosis penyebab game berhenti mendadak.",
   "Mitra dapat memakai IP, perkiraan lokasi, ID perangkat dan iklan, tayangan, klik dan diagnostik untuk menampilkan dan mengukur iklan, mencegah penipuan dan melakukan personalisasi jika diizinkan. Mereka wajib memberi perlindungan setara dan memiliki masa penyimpanan sendiri.",
   "Pelacakan iklan lintas perusahaan dan akses IDFA memerlukan izin. Ubah di Pengaturan → Privasi & Keamanan → Pelacakan. Iklan masih bisa muncul jika ditolak.",
   "Kami menggunakan alamat email dan pesan untuk menjawabmu dan menyimpannya hanya selama diperlukan untuk bantuan dan kewajiban hukum.",
@@ -384,9 +450,9 @@ const copy={
  "ms": [
   "Sokongan pemain",
   "Dasar privasi",
-  "Terangkan masalah dan nyatakan tahap, model peranti serta versi sistem dan permainan. Sembunyikan butiran peribadi dalam tangkap layar.",
-  "Akaun tidak diperlukan. Kemajuan dan tetapan kekal pada peranti sehingga permainan atau datanya dipadamkan. Urus sandaran sistem secara berasingan. Bahasa dan waktu tempatan membantu menentukan bahasa dan cabaran harian.",
-  "Dengan izin anda, kami menggunakan IP, ID peranti dan pemasangan, sesi dan peristiwa untuk menambah baik tahap serta mengaitkan pemasangan dan penyelesaian tahap 3 dengan iklan. Yandex Direct mungkin menerima penukaran ini. Unity menyimpan peristiwa mentah selama 13 bulan. Laporan ralat berasingan membantu diagnosis.",
+  "Ada soalan atau masalah? E-mel kami dengan menyatakan model peranti, versi sistem dan permainan, tahap yang dimainkan serta perkara yang berlaku. Tangkapan skrin boleh membantu. Sembunyikan butiran peribadi sebelum menghantarnya.",
+  "Anda boleh bermain tanpa akaun. Kemajuan dan tetapan disimpan pada peranti sehingga anda memadamkan permainan atau datanya. Urus sandaran sistem secara berasingan. Bahasa peranti dan waktu tempatan membantu menetapkan permainan dan cabaran harian.",
+  "Dengan persetujuan anda, kami menggunakan alamat IP, ID peranti dan pemasangan, sesi serta peristiwa dalam permainan untuk menambah baik tahap dan mengenal pasti iklan yang membawa kepada pemasangan dan penyelesaian tahap 3. Yandex Direct mungkin menerima maklumat penukaran ini. Unity menyimpan data peristiwa mentah selama 13 bulan. Laporan ralat yang berasingan mungkin membantu mengenal pasti punca permainan ranap.",
   "Rakan pengiklanan boleh menggunakan IP, anggaran lokasi, ID peranti dan iklan, paparan, klik dan diagnostik untuk menyiarkan dan mengukur iklan, mencegah penipuan dan memperibadikan iklan jika dibenarkan. Mereka mesti memberi perlindungan setara dan mempunyai tempoh penyimpanan sendiri.",
   "Penjejakan iklan antara syarikat dan akses IDFA memerlukan izin. Ubah di Seting → Privasi & Keselamatan → Penjejakan. Iklan masih boleh muncul jika ditolak.",
   "Kami menggunakan alamat e-mel dan mesej untuk membantu anda dan menyimpannya hanya selama diperlukan untuk sokongan dan kewajipan undang-undang.",
@@ -395,212 +461,698 @@ const copy={
  "vi": [
   "Hỗ trợ người chơi",
   "Chính sách quyền riêng tư",
-  "Hãy mô tả sự cố, màn chơi, mẫu thiết bị, phiên bản hệ điều hành và trò chơi. Che thông tin cá nhân trong ảnh chụp màn hình.",
-  "Không cần tài khoản. Tiến độ và cài đặt nằm trên thiết bị đến khi bạn xóa trò chơi hoặc dữ liệu. Quản lý riêng bản sao lưu hệ thống. Ngôn ngữ và giờ địa phương giúp gợi ý ngôn ngữ và chọn thử thách hằng ngày.",
-  "Khi bạn đồng ý, chúng tôi dùng IP, mã thiết bị và cài đặt, phiên và sự kiện để cải thiện màn chơi và xác định quảng cáo dẫn đến lượt cài đặt và hoàn thành màn 3. Yandex Direct có thể nhận các chuyển đổi này. Unity lưu sự kiện thô 13 tháng. Báo cáo lỗi riêng có thể giúp chẩn đoán.",
+  "Bạn có câu hỏi hoặc gặp sự cố? Hãy gửi email cho chúng tôi, ghi rõ mẫu thiết bị, phiên bản hệ điều hành và trò chơi, màn chơi và những gì đã xảy ra. Ảnh chụp màn hình có thể giúp ích. Hãy che thông tin cá nhân trước khi gửi.",
+  "Bạn có thể chơi mà không cần tài khoản. Tiến độ và cài đặt được lưu trên thiết bị cho đến khi bạn xóa trò chơi hoặc dữ liệu của trò chơi. Bạn có thể quản lý riêng các bản sao lưu của hệ thống. Ngôn ngữ thiết bị và giờ địa phương giúp thiết lập trò chơi và thử thách hằng ngày.",
+  "Khi bạn đồng ý, chúng tôi sử dụng địa chỉ IP, mã định danh thiết bị và bản cài đặt, dữ liệu phiên chơi và sự kiện trong trò chơi để cải thiện các màn chơi và xác định quảng cáo nào dẫn đến việc cài đặt và hoàn thành màn 3. Yandex Direct có thể nhận dữ liệu về các lượt chuyển đổi này. Unity lưu dữ liệu sự kiện thô trong 13 tháng. Các báo cáo lỗi riêng có thể giúp chẩn đoán sự cố khiến trò chơi bị thoát đột ngột.",
   "Đối tác có thể dùng IP, vị trí gần đúng, mã thiết bị và quảng cáo, lượt hiển thị, lượt nhấp và dữ liệu chẩn đoán để phân phối và đo lường quảng cáo, chống gian lận và cá nhân hóa khi được phép. Họ phải bảo vệ tương đương và áp dụng thời hạn lưu riêng.",
   "Theo dõi quảng cáo giữa các công ty và truy cập IDFA cần có sự cho phép. Thay đổi ở Cài đặt → Quyền riêng tư & Bảo mật → Theo dõi. Quảng cáo vẫn có thể xuất hiện nếu bạn từ chối.",
   "Chúng tôi dùng địa chỉ email và thư để hỗ trợ, chỉ lưu trong thời gian cần thiết để xử lý và tuân thủ pháp luật.",
   "Rút sự đồng ý phân tích và xem tùy chọn quảng cáo trong cài đặt quyền riêng tư của trò chơi. Gửi email để truy cập, sửa hoặc xóa dữ liệu."
  ],
  "th": [
-  "ช่วยเหลือผู้เล่น",
+  "ความช่วยเหลือสำหรับผู้เล่น",
   "นโยบายความเป็นส่วนตัว",
-  "บอกเราว่าเกิดอะไรขึ้นที่ด่านไหน พร้อมรุ่นอุปกรณ์ เวอร์ชันระบบและเกม โปรดปิดบังข้อมูลส่วนตัวในภาพหน้าจอ",
-  "ไม่ต้องมีบัญชี ความคืบหน้าและการตั้งค่าจะอยู่ในเครื่องจนกว่าจะลบเกมหรือข้อมูล จัดการข้อมูลสำรองของระบบแยกต่างหาก เราใช้ภาษาและเวลาท้องถิ่นเพื่อแนะนำภาษาและกำหนดภารกิจรายวัน",
-  "เมื่อคุณยินยอม เราใช้ IP รหัสอุปกรณ์และการติดตั้ง เซสชันและเหตุการณ์ในเกมเพื่อปรับปรุงด่านและวัดว่าโฆษณาใดนำไปสู่การติดตั้งและผ่านด่าน 3 โดย Yandex Direct อาจได้รับข้อมูลนี้ Unity เก็บเหตุการณ์ดิบ 13 เดือน รายงานข้อผิดพลาดแยกต่างหากอาจช่วยวิเคราะห์ปัญหา",
-  "พันธมิตรอาจใช้ IP ตำแหน่งโดยประมาณ รหัสอุปกรณ์และโฆษณา การแสดงผล การคลิกและข้อมูลวินิจฉัยเพื่อแสดงและวัดผลโฆษณา ป้องกันการฉ้อโกงและปรับโฆษณาเมื่อได้รับอนุญาต ต้องคุ้มครองข้อมูลในระดับเทียบเท่าและใช้ระยะเวลาเก็บของตนเอง",
-  "การติดตามข้ามบริษัทเพื่อโฆษณาและการเข้าถึง IDFA ต้องได้รับอนุญาต เปลี่ยนได้ที่ การตั้งค่า → ความเป็นส่วนตัวและความปลอดภัย → การติดตาม แม้ปฏิเสธก็อาจเห็นโฆษณา",
-  "เราใช้อีเมลและข้อความเพื่อตอบคำถามและเก็บเท่าที่จำเป็นต่อการช่วยเหลือและปฏิบัติตามกฎหมาย",
-  "ถอนความยินยอมด้านการวิเคราะห์และดูตัวเลือกโฆษณาในการตั้งค่าความเป็นส่วนตัวของเกม ส่งอีเมลเพื่อขอเข้าถึง แก้ไข หรือลบข้อมูล"
+  "มีคำถามหรือพบปัญหาระหว่างเล่นใช่ไหม อีเมลมาบอกเราว่าเกิดอะไรขึ้นที่ด่านไหน พร้อมระบุรุ่นอุปกรณ์ เวอร์ชันระบบปฏิบัติการ และเวอร์ชันเกม ภาพหน้าจออาจช่วยให้เราเข้าใจปัญหาได้ หากส่งภาพมาด้วย โปรดปิดบังข้อมูลส่วนตัวในภาพ",
+  "คุณเล่นได้โดยไม่ต้องสร้างบัญชี ความคืบหน้าและการตั้งค่าจะอยู่ในอุปกรณ์จนกว่าคุณจะลบเกมหรือข้อมูลของเกม โปรดจัดการข้อมูลสำรองของระบบแยกต่างหาก เกมใช้ภาษาและเวลาท้องถิ่นประกอบการตั้งค่าเกมและภารกิจประจำวัน",
+  "เมื่อคุณยินยอม เราจะใช้ที่อยู่ IP, รหัสอุปกรณ์และรหัสการติดตั้ง ข้อมูลเซสชัน และบันทึกเหตุการณ์ในเกม เพื่อปรับปรุงด่านและวัดผลว่าโฆษณาใดนำไปสู่การติดตั้งเกมหรือการเล่นผ่านด่าน 3 โดย Yandex Direct อาจได้รับข้อมูลผลลัพธ์เหล่านี้ Unity เก็บบันทึกเหตุการณ์ดิบไว้ 13 เดือน รายงานข้อผิดพลาดที่จัดเก็บแยกต่างหากอาจช่วยวิเคราะห์สาเหตุที่เกมหยุดทำงานกะทันหัน",
+  "พันธมิตรด้านโฆษณาอาจใช้ที่อยู่ IP ตำแหน่งโดยประมาณ รหัสอุปกรณ์และรหัสโฆษณา ข้อมูลการแสดงผลและการคลิก รวมถึงข้อมูลวินิจฉัย เพื่อแสดงและวัดผลโฆษณา ป้องกันการฉ้อโกง และปรับโฆษณาให้เหมาะกับคุณเมื่อได้รับอนุญาต พันธมิตรต้องคุ้มครองข้อมูลในระดับเทียบเท่ากันและเก็บข้อมูลตามระยะเวลาที่แต่ละรายกำหนด",
+  "การเชื่อมโยงข้อมูลของคุณระหว่างบริษัทเพื่อใช้ในการโฆษณาและการเข้าถึง IDFA ต้องได้รับอนุญาตจากคุณ คุณเปลี่ยนสิทธิ์นี้ได้ที่ การตั้งค่า → ความเป็นส่วนตัวและความปลอดภัย → การติดตาม แม้คุณจะไม่อนุญาต ก็ยังอาจเห็นโฆษณา",
+  "เราใช้ที่อยู่อีเมลและข้อความของคุณเพื่อให้ความช่วยเหลือ และจะเก็บไว้เท่าที่จำเป็นต่อการให้ความช่วยเหลือและการปฏิบัติตามหน้าที่ทางกฎหมายเท่านั้น",
+  "คุณถอนความยินยอมให้เก็บข้อมูลวิเคราะห์และดูตัวเลือกด้านโฆษณาที่มีให้ได้ในการตั้งค่าความเป็นส่วนตัวของเกม หากต้องการเข้าถึง แก้ไข หรือลบข้อมูลของคุณ โปรดส่งอีเมลถึงเรา"
  ],
  "hi": [
-  "खिलाड़ी सहायता",
+  "खिलाड़ियों के लिए सहायता",
   "गोपनीयता नीति",
-  "समस्या, लेवल, डिवाइस मॉडल, सिस्टम और गेम का संस्करण लिखें। स्क्रीनशॉट में निजी जानकारी छिपाएँ।",
-  "खाते की ज़रूरत नहीं। गेम या उसका डेटा हटाने तक प्रगति और सेटिंग्स डिवाइस पर रहती हैं। सिस्टम बैकअप अलग से संभालें। भाषा और स्थानीय समय से भाषा का सुझाव और दैनिक चुनौती तय होती है।",
-  "सहमति से हम IP, डिवाइस और इंस्टॉलेशन आईडी, सत्र और गेम की घटनाओं का उपयोग लेवल सुधारने और इंस्टॉल व लेवल 3 पूरा होने को विज्ञापनों से जोड़ने में करते हैं। Yandex Direct को ये रूपांतरण मिल सकते हैं। Unity मूल घटनाएँ 13 महीने रखता है। अलग त्रुटि रिपोर्ट से गड़बड़ी की जाँच हो सकती है।",
-  "विज्ञापन भागीदार IP, अनुमानित स्थान, डिवाइस और विज्ञापन आईडी, व्यू, क्लिक और निदान डेटा से विज्ञापन दिखा और माप सकते हैं, धोखाधड़ी रोक सकते हैं और अनुमति मिलने पर विज्ञापन वैयक्तिकृत कर सकते हैं। उन्हें समान सुरक्षा देनी होती है और उनकी अपनी भंडारण अवधि है।",
-  "कंपनियों के बीच विज्ञापन ट्रैकिंग और IDFA के लिए अनुमति चाहिए। इसे सेटिंग्स → गोपनीयता और सुरक्षा → ट्रैकिंग में बदलें। मना करने पर भी विज्ञापन दिख सकते हैं।",
-  "ईमेल पता और संदेश सहायता के लिए इस्तेमाल होते हैं और जवाब देने व कानूनी दायित्वों के लिए आवश्यक अवधि तक रखे जाते हैं।",
-  "गेम की गोपनीयता सेटिंग्स में विश्लेषण की सहमति वापस लें और विज्ञापन विकल्प देखें। डेटा देखने, सुधारने या हटाने के लिए हमें ईमेल करें।"
+  "कोई सवाल है या खेल में दिक्कत आ रही है? हमें ईमेल में बताएँ कि किस लेवल पर क्या हुआ। अपने डिवाइस का मॉडल, ऑपरेटिंग सिस्टम का संस्करण और गेम का संस्करण भी लिखें। चाहें तो स्क्रीनशॉट भेजें। उसमें अपनी निजी जानकारी छिपा दें।",
+  "आप बिना खाता बनाए खेल सकते हैं। जब तक आप गेम या उसका डेटा नहीं हटाते, आपकी प्रगति और सेटिंग्स आपके डिवाइस पर रहती हैं। सिस्टम के बैकअप अलग से प्रबंधित करें। गेम और दैनिक चुनौती को सेट करने में भाषा और स्थानीय समय का इस्तेमाल होता है।",
+  "आपकी सहमति से हम IP पते, डिवाइस और इंस्टॉलेशन आईडी, खेल सत्र और गेम में होने वाली घटनाओं के रिकॉर्ड का इस्तेमाल करते हैं। इससे हम लेवल बेहतर बनाते हैं और पता लगाते हैं कि किन विज्ञापनों से खिलाड़ी गेम इंस्टॉल करते हैं या लेवल 3 पूरा करते हैं। इन नतीजों की जानकारी Yandex Direct को मिल सकती है। Unity घटनाओं के मूल रिकॉर्ड 13 महीने तक रखता है। अलग से मिलने वाली त्रुटि रिपोर्ट से गेम के अचानक बंद होने की वजह पता लगाने में मदद मिल सकती है।",
+  "हमारे विज्ञापन साझेदार IP पते, अनुमानित स्थान, डिवाइस और विज्ञापन आईडी, विज्ञापन दिखाए जाने और उन पर क्लिक होने के रिकॉर्ड और तकनीकी जाँच का डेटा इस्तेमाल कर सकते हैं। इससे वे विज्ञापन दिखाते हैं, उनका असर मापते हैं, धोखाधड़ी रोकते हैं और जहाँ अनुमति हो वहाँ आपकी रुचि के अनुसार विज्ञापन दिखाते हैं। उन्हें डेटा को समान स्तर की सुरक्षा देनी होती है। हर साझेदार डेटा अपने तय समय तक रखता है।",
+  "विज्ञापन के लिए अलग-अलग कंपनियों के पास मौजूद आपके डेटा को आपस में जोड़ने और IDFA तक पहुँचने के लिए आपकी अनुमति ज़रूरी है। आप इसे सेटिंग्स → गोपनीयता और सुरक्षा → ट्रैकिंग में बदल सकते हैं। अनुमति न देने पर भी आपको विज्ञापन दिख सकते हैं।",
+  "आपकी मदद करने के लिए हम आपके ईमेल पते और संदेश का इस्तेमाल करते हैं। हम इन्हें उतने ही समय तक रखते हैं जितना सहायता देने और कानूनी दायित्व पूरे करने के लिए ज़रूरी हो।",
+  "गेम की गोपनीयता सेटिंग्स में आप ऐनलिटिक्स के लिए दी गई सहमति वापस ले सकते हैं और विज्ञापनों के उपलब्ध विकल्प देख सकते हैं। अपने डेटा तक पहुँच पाने, उसमें सुधार कराने या उसे हटवाने के लिए हमें ईमेल करें।"
  ],
  "bn-BD": [
-  "খেলোয়াড় সহায়তা",
+  "খেলোয়াড়দের সহায়তা",
   "গোপনীয়তা নীতি",
-  "সমস্যা, লেভেল, ডিভাইসের মডেল, সিস্টেম ও গেমের সংস্করণ জানান। স্ক্রিনশটে ব্যক্তিগত তথ্য ঢেকে দিন।",
-  "অ্যাকাউন্ট লাগে না। গেম বা ডেটা মোছা পর্যন্ত অগ্রগতি ও সেটিংস ডিভাইসে থাকে। সিস্টেম ব্যাকআপ আলাদাভাবে দেখুন। ভাষা ও স্থানীয় সময় দিয়ে ভাষা ও দৈনিক চ্যালেঞ্জ নির্ধারণ করা হয়।",
-  "সম্মতি পেলে IP, ডিভাইস ও ইনস্টল আইডি, সেশন ও ইভেন্ট দিয়ে লেভেল উন্নত করি এবং কোন বিজ্ঞাপন থেকে ইনস্টল ও লেভেল ৩ সম্পন্ন হয়েছে তা মাপি। Yandex Direct এই রূপান্তর পেতে পারে। Unity মূল ইভেন্ট ১৩ মাস রাখে। আলাদা ত্রুটি রিপোর্ট সমস্যা নির্ণয়ে সহায়ক।",
-  "অংশীদাররা IP, আনুমানিক অবস্থান, ডিভাইস ও বিজ্ঞাপন আইডি, ভিউ, ক্লিক ও ডায়াগনস্টিক তথ্য দিয়ে বিজ্ঞাপন দেখাতে ও মাপতে, জালিয়াতি ঠেকাতে এবং অনুমতি থাকলে ব্যক্তিগতকরণ করতে পারে। সমমানের সুরক্ষা দিতে হয়। সংরক্ষণের সময় তাদের নিজস্ব।",
-  "বিভিন্ন কোম্পানির মধ্যে ট্র্যাকিং ও IDFA ব্যবহারে অনুমতি লাগে। সেটিংস → গোপনীয়তা ও নিরাপত্তা → ট্র্যাকিং থেকে বদলান। অনুমতি না দিলেও বিজ্ঞাপন আসতে পারে।",
-  "ইমেল ও বার্তা সহায়তার জন্য ব্যবহার করি এবং উত্তর ও আইনি প্রয়োজনে যতদিন দরকার ততদিন রাখি।",
-  "গেমের গোপনীয়তা সেটিংসে বিশ্লেষণের সম্মতি প্রত্যাহার ও বিজ্ঞাপনের বিকল্প দেখুন। তথ্য দেখা, সংশোধন বা মোছার জন্য ইমেল করুন।"
+  "কোনো প্রশ্ন আছে বা খেলতে গিয়ে সমস্যা হয়েছে? কোন লেভেলে কী ঘটেছে, তা আমাদের ইমেইলে জানান। আপনার ডিভাইসের মডেল, অপারেটিং সিস্টেমের সংস্করণ ও গেমের সংস্করণও লিখুন। প্রয়োজনে স্ক্রিনশট পাঠাতে পারেন। তাতে ব্যক্তিগত তথ্য থাকলে ঢেকে দিন।",
+  "অ্যাকাউন্ট ছাড়াই খেলতে পারেন। গেম বা এর ডেটা মুছে না ফেলা পর্যন্ত আপনার অগ্রগতি ও সেটিংস ডিভাইসেই থাকে। সিস্টেমের ব্যাকআপ আলাদাভাবে পরিচালনা করুন। গেম ও দৈনিক চ্যালেঞ্জ সাজাতে ভাষা এবং স্থানীয় সময় কাজে লাগে।",
+  "আপনার সম্মতি পেলে আমরা আইপি ঠিকানা, ডিভাইস ও ইনস্টলেশনের আইডি, খেলার সেশন এবং গেমের বিভিন্ন ঘটনার রেকর্ড ব্যবহার করি। এতে লেভেলগুলো উন্নত করা যায় এবং কোন বিজ্ঞাপন দেখে খেলোয়াড়রা গেম ইনস্টল করেছেন বা লেভেল ৩ শেষ করেছেন, তা বোঝা যায়। এসব ফলাফলের তথ্য Yandex Direct পেতে পারে। Unity ঘটনার মূল রেকর্ড ১৩ মাস রাখে। গেম হঠাৎ বন্ধ হওয়ার কারণ খুঁজতে আলাদা ত্রুটি প্রতিবেদন কাজে লাগতে পারে।",
+  "বিজ্ঞাপন সহযোগীরা আইপি ঠিকানা, আনুমানিক অবস্থান, ডিভাইস ও বিজ্ঞাপনের আইডি, বিজ্ঞাপন দেখানো ও ক্লিকের রেকর্ড এবং কারিগরি ত্রুটি নির্ণয়ের তথ্য ব্যবহার করতে পারে। এসব তথ্য দিয়ে তারা বিজ্ঞাপন দেখাতে ও এর কার্যকারিতা মাপতে, জালিয়াতি ঠেকাতে এবং যেখানে অনুমতি আছে সেখানে আপনার পছন্দ অনুযায়ী বিজ্ঞাপন দেখাতে পারে। তাদের সমমানের সুরক্ষা দিতে হয়। প্রত্যেক সহযোগী নিজস্ব মেয়াদ অনুযায়ী তথ্য সংরক্ষণ করে।",
+  "বিজ্ঞাপন দেখানোর জন্য বিভিন্ন প্রতিষ্ঠানের কাছে থাকা আপনার তথ্য মিলিয়ে দেখতে এবং IDFA ব্যবহার করতে আপনার অনুমতি প্রয়োজন। সেটিংস → গোপনীয়তা ও নিরাপত্তা → ট্র্যাকিং থেকে অনুমতি পরিবর্তন করতে পারেন। অনুমতি না দিলেও বিজ্ঞাপন দেখতে পারেন।",
+  "আপনাকে সহায়তা করতে আমরা আপনার ইমেইল ঠিকানা ও বার্তা ব্যবহার করি। সহায়তা দিতে ও আইনি বাধ্যবাধকতা পূরণ করতে যত দিন প্রয়োজন, কেবল তত দিনই এগুলো রাখি।",
+  "গেমের গোপনীয়তা সেটিংসে আপনি তথ্য বিশ্লেষণের সম্মতি প্রত্যাহার করতে এবং বিজ্ঞাপন সংক্রান্ত কী কী বিকল্প আছে তা দেখতে পারেন। আপনার তথ্য দেখতে, সংশোধন করাতে বা মুছতে আমাদের ইমেইল করুন।"
  ],
  "gu-IN": [
-  "ખેલાડી સહાય",
+  "ખેલાડીઓ માટે મદદ",
   "ગોપનીયતા નીતિ",
-  "સમસ્યા, લેવલ, ઉપકરણનું મોડેલ, સિસ્ટમ અને ગેમનું વર્ઝન જણાવો. સ્ક્રીનશૉટમાં અંગત માહિતી છુપાવો.",
-  "ખાતું જરૂરી નથી. ગેમ કે ડેટા કાઢો ત્યાં સુધી પ્રગતિ અને સેટિંગ્સ ઉપકરણમાં રહે છે. સિસ્ટમ બૅકઅપ અલગથી સંભાળો. ભાષા અને સ્થાનિક સમયથી ભાષા અને દૈનિક પડકાર પસંદ થાય છે.",
-  "સંમતિથી IP, ઉપકરણ અને ઇન્સ્ટોલેશન આઈડી, સત્રો અને ઇવેન્ટથી લેવલ સુધારીએ છીએ અને કઈ જાહેરાતથી ઇન્સ્ટોલેશન અને લેવલ ૩ પૂર્ણ થયું તે માપીએ છીએ. Yandex Direct આ રૂપાંતરણ મેળવી શકે છે. Unity મૂળ ઇવેન્ટ ૧૩ મહિના રાખે છે. અલગ ભૂલ અહેવાલો નિદાનમાં મદદ કરે છે.",
-  "ભાગીદારો IP, અંદાજિત સ્થાન, ઉપકરણ અને જાહેરાત આઈડી, દૃશ્યો, ક્લિક અને નિદાન ડેટાથી જાહેરાત બતાવી અને માપી શકે છે, છેતરપિંડી રોકી શકે છે અને મંજૂરી હોય ત્યારે વ્યક્તિગત જાહેરાત આપી શકે છે. સમકક્ષ સુરક્ષા જરૂરી છે. સંગ્રહ સમય તેમના નિયમ મુજબ છે.",
-  "કંપનીઓ વચ્ચે ટ્રૅકિંગ અને IDFA માટે મંજૂરી જોઈએ. સેટિંગ્સ → ગોપનીયતા અને સુરક્ષા → ટ્રૅકિંગમાં બદલો. ઇનકાર પછી પણ જાહેરાત દેખાઈ શકે છે.",
-  "ઈમેલ અને સંદેશનો ઉપયોગ સહાય માટે કરીએ છીએ અને જવાબ તથા કાયદા માટે જરૂરી સમય સુધી રાખીએ છીએ.",
-  "ગેમની ગોપનીયતા સેટિંગ્સમાં વિશ્લેષણની સંમતિ પાછી ખેંચો અને જાહેરાત વિકલ્પો જુઓ. ડેટા જોવા, સુધારવા કે કાઢવા ઈમેલ કરો."
+  "કોઈ પ્રશ્ન છે અથવા રમતી વખતે મુશ્કેલી પડી છે? કયા લેવલ પર શું થયું તે અમને ઈમેલમાં જણાવો. ઉપકરણનું મોડેલ, ઑપરેટિંગ સિસ્ટમનું વર્ઝન અને ગેમનું વર્ઝન પણ લખો. સ્ક્રીનશૉટ ઉપયોગી થઈ શકે છે. તેમાં અંગત માહિતી હોય તો ઢાંકી દો.",
+  "તમે ખાતું બનાવ્યા વિના રમી શકો છો. ગેમ અથવા તેનો ડેટા કાઢી ન નાખો ત્યાં સુધી તમારી પ્રગતિ અને સેટિંગ્સ ઉપકરણ પર રહે છે. સિસ્ટમના બૅકઅપ અલગથી સંભાળો. ગેમ અને દૈનિક પડકાર ગોઠવવા માટે ભાષા અને સ્થાનિક સમયનો ઉપયોગ થાય છે.",
+  "તમારી સંમતિથી અમે IP સરનામાં, ઉપકરણ અને ઇન્સ્ટોલેશન આઈડી, રમતનાં સત્રો અને ગેમમાં બનતી ઘટનાઓના રેકૉર્ડ વાપરીએ છીએ. તેનાથી લેવલ સુધારવામાં અને કઈ જાહેરાતથી રમત ઇન્સ્ટોલ થઈ કે લેવલ ૩ પૂરું થયું તે માપવામાં મદદ મળે છે. આ પરિણામોની માહિતી Yandex Directને મળી શકે છે. Unity ઘટનાઓના મૂળ રેકૉર્ડ ૧૩ મહિના રાખે છે. ગેમ અચાનક બંધ થવાનું કારણ શોધવામાં ભૂલોના અલગ અહેવાલો મદદરૂપ થઈ શકે છે.",
+  "જાહેરાતના ભાગીદારો IP સરનામાં, અંદાજિત સ્થાન, ઉપકરણ અને જાહેરાત આઈડી, જાહેરાત દેખાવાના અને તેના પર ક્લિક થવાના રેકૉર્ડ તથા નિદાનનો ડેટા વાપરી શકે છે. તેનો ઉપયોગ જાહેરાતો બતાવવા અને તેમની અસર માપવા, છેતરપિંડી અટકાવવા અને જ્યાં પરવાનગી હોય ત્યાં તમારી રુચિ મુજબ જાહેરાતો બતાવવા માટે થઈ શકે છે. તેમણે સમકક્ષ સુરક્ષા આપવી જરૂરી છે. દરેક ભાગીદાર પોતાની નક્કી કરેલી અવધિ માટે ડેટા રાખે છે.",
+  "જાહેરાત માટે અલગ કંપનીઓ પાસે રહેલો તમારો ડેટા એકબીજા સાથે જોડવા અને IDFA મેળવવા માટે તમારી પરવાનગી જરૂરી છે. સેટિંગ્સ → ગોપનીયતા અને સુરક્ષા → ટ્રૅકિંગમાં આ પરવાનગી બદલી શકો છો. પરવાનગી ન આપો તો પણ જાહેરાતો દેખાઈ શકે છે.",
+  "તમને મદદ કરવા માટે અમે તમારું ઈમેલ સરનામું અને સંદેશ વાપરીએ છીએ. મદદ પૂરી પાડવા અને કાનૂની જવાબદારીઓ નિભાવવા જેટલો સમય જરૂરી હોય તેટલો જ સમય અમે આ માહિતી રાખીએ છીએ.",
+  "ગેમની ગોપનીયતા સેટિંગ્સમાં તમે વિશ્લેષણ માટે આપેલી સંમતિ પાછી ખેંચી શકો છો અને જાહેરાતોના ઉપલબ્ધ વિકલ્પો જોઈ શકો છો. તમારો ડેટા જોવા, સુધારાવવા કે કઢાવવા અમને ઈમેલ કરો."
  ],
  "mr-IN": [
-  "खेळाडू सहाय्य",
+  "खेळाडूंसाठी मदत",
   "गोपनीयता धोरण",
-  "समस्या, पातळी, उपकरणाचे मॉडेल, प्रणाली आणि गेमची आवृत्ती कळवा. स्क्रीनशॉटमधील वैयक्तिक माहिती लपवा.",
-  "खाते आवश्यक नाही. गेम किंवा डेटा हटवेपर्यंत प्रगती आणि सेटिंग्ज उपकरणावर राहतात. प्रणालीचे बॅकअप स्वतंत्रपणे सांभाळा. भाषा व स्थानिक वेळेनुसार भाषा आणि रोजचे आव्हान ठरते.",
-  "संमतीने IP, उपकरण व स्थापना आयडी, सत्रे आणि घटना वापरून पातळ्या सुधारतो आणि कोणत्या जाहिरातीमुळे स्थापना व पातळी ३ पूर्ण झाली हे मोजतो. Yandex Direct ला ही रूपांतरणे मिळू शकतात. Unity मूळ घटना १३ महिने ठेवते. स्वतंत्र त्रुटी अहवाल निदानात मदत करतात.",
-  "भागीदार IP, अंदाजे स्थान, उपकरण व जाहिरात आयडी, दृश्ये, क्लिक आणि निदान माहिती वापरून जाहिराती दाखवू व मोजू शकतात, फसवणूक रोखू शकतात आणि परवानगीनुसार वैयक्तिक जाहिराती देऊ शकतात. समान संरक्षण आवश्यक असून साठवण कालावधी त्यांचा स्वतःचा आहे.",
-  "कंपन्यांमधील ट्रॅकिंग व IDFA साठी परवानगी लागते. सेटिंग्ज → गोपनीयता आणि सुरक्षितता → ट्रॅकिंगमध्ये बदला. नकार दिल्यावरही जाहिराती दिसू शकतात.",
-  "ईमेल व संदेश सहाय्यासाठी वापरतो आणि उत्तर व कायदेशीर गरजांसाठी आवश्यक तितकाच काळ ठेवतो.",
-  "गेमच्या गोपनीयता सेटिंग्जमध्ये विश्लेषणाची संमती मागे घ्या व जाहिरात पर्याय पाहा. डेटा पाहण्यासाठी, दुरुस्त करण्यासाठी किंवा हटवण्यासाठी ईमेल करा."
+  "काही प्रश्न आहे किंवा खेळताना अडचण आली आहे? कोणत्या पातळीवर काय घडले ते आम्हाला ईमेलने कळवा. तुमच्या उपकरणाचे मॉडेल, ऑपरेटिंग सिस्टीमची आवृत्ती आणि गेमची आवृत्तीही लिहा. स्क्रीनशॉट उपयोगी पडू शकतो. त्यातील वैयक्तिक माहिती झाकून पाठवा.",
+  "खाते न उघडताही तुम्ही खेळू शकता. गेम किंवा त्यातील डेटा हटवेपर्यंत तुमची प्रगती आणि सेटिंग्ज उपकरणावर राहतात. सिस्टीमच्या बॅकअपचे व्यवस्थापन स्वतंत्रपणे करा. गेम आणि दैनंदिन आव्हानाची मांडणी करताना भाषा आणि स्थानिक वेळ विचारात घेतली जाते.",
+  "तुमच्या संमतीने आम्ही IP पत्ते, उपकरण आणि इन्स्टॉलेशनचे आयडी, खेळाची सत्रे आणि गेममधील घटनांच्या नोंदी वापरतो. त्यामुळे पातळ्या सुधारता येतात आणि कोणत्या जाहिरातींमुळे खेळाडूंनी गेम इन्स्टॉल केला किंवा तिसरी पातळी पूर्ण केली हे मोजता येते. या परिणामांची माहिती Yandex Direct ला मिळू शकते. Unity घटनांच्या मूळ नोंदी १३ महिने ठेवते. गेम अचानक बंद होण्याचे कारण शोधण्यासाठी स्वतंत्र त्रुटी अहवाल उपयोगी पडू शकतात.",
+  "जाहिरात भागीदार IP पत्ते, अंदाजे स्थान, उपकरण आणि जाहिरात आयडी, जाहिरात दाखवल्याच्या आणि क्लिकच्या नोंदी तसेच निदानविषयक डेटा वापरू शकतात. या माहितीवरून ते जाहिराती दाखवू शकतात, त्यांचा परिणाम मोजू शकतात, फसवणूक रोखू शकतात आणि परवानगी असेल तेथे तुमच्या आवडीनुसार जाहिराती दाखवू शकतात. त्यांनी समतुल्य संरक्षण देणे आवश्यक आहे. प्रत्येक भागीदार त्याने ठरवलेल्या कालावधीसाठी डेटा ठेवतो.",
+  "जाहिरातींसाठी वेगवेगळ्या कंपन्यांकडील तुमचा डेटा एकमेकांशी जोडण्यासाठी आणि IDFA मिळवण्यासाठी तुमची परवानगी लागते. सेटिंग्ज → गोपनीयता आणि सुरक्षितता → ट्रॅकिंग येथे ही परवानगी बदलता येते. परवानगी न दिल्यासही जाहिराती दिसू शकतात.",
+  "तुम्हाला मदत करण्यासाठी आम्ही तुमचा ईमेल पत्ता आणि संदेश वापरतो. मदत देण्यासाठी आणि कायदेशीर जबाबदाऱ्या पार पाडण्यासाठी आवश्यक असेल तितकाच काळ ही माहिती ठेवतो.",
+  "गेमच्या गोपनीयता सेटिंग्जमध्ये तुम्ही विश्लेषणासाठी दिलेली संमती मागे घेऊ शकता आणि जाहिरातींसंबंधी उपलब्ध पर्याय पाहू शकता. तुमचा डेटा पाहण्यासाठी, त्यात दुरुस्ती करून घेण्यासाठी किंवा तो हटवून घेण्यासाठी आम्हाला ईमेल करा."
  ],
  "pa-IN": [
-  "ਖਿਡਾਰੀ ਸਹਾਇਤਾ",
+  "ਖਿਡਾਰੀਆਂ ਲਈ ਮਦਦ",
   "ਪਰਦੇਦਾਰੀ ਨੀਤੀ",
-  "ਸਮੱਸਿਆ, ਪੱਧਰ, ਡਿਵਾਈਸ ਦਾ ਮਾਡਲ, ਸਿਸਟਮ ਅਤੇ ਗੇਮ ਦਾ ਵਰਜਨ ਦੱਸੋ। ਸਕ੍ਰੀਨਸ਼ਾਟ ਵਿੱਚ ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਲੁਕਾਓ।",
-  "ਖਾਤੇ ਦੀ ਲੋੜ ਨਹੀਂ। ਗੇਮ ਜਾਂ ਡਾਟਾ ਮਿਟਾਉਣ ਤੱਕ ਤਰੱਕੀ ਅਤੇ ਸੈਟਿੰਗਾਂ ਡਿਵਾਈਸ ਉੱਤੇ ਰਹਿੰਦੀਆਂ ਹਨ। ਸਿਸਟਮ ਬੈਕਅੱਪ ਵੱਖਰੇ ਸੰਭਾਲੋ। ਭਾਸ਼ਾ ਅਤੇ ਸਥਾਨਕ ਸਮੇਂ ਨਾਲ ਭਾਸ਼ਾ ਅਤੇ ਰੋਜ਼ਾਨਾ ਚੁਣੌਤੀ ਚੁਣੀ ਜਾਂਦੀ ਹੈ।",
-  "ਸਹਿਮਤੀ ਨਾਲ IP, ਡਿਵਾਈਸ ਅਤੇ ਇੰਸਟਾਲੇਸ਼ਨ ਆਈਡੀ, ਸੈਸ਼ਨ ਅਤੇ ਘਟਨਾਵਾਂ ਵਰਤ ਕੇ ਪੱਧਰ ਸੁਧਾਰਦੇ ਹਾਂ ਅਤੇ ਮਾਪਦੇ ਹਾਂ ਕਿ ਕਿਸ ਇਸ਼ਤਿਹਾਰ ਨਾਲ ਇੰਸਟਾਲ ਅਤੇ ਪੱਧਰ 3 ਪੂਰਾ ਹੋਇਆ। Yandex Direct ਇਹ ਨਤੀਜੇ ਲੈ ਸਕਦਾ ਹੈ। Unity ਮੂਲ ਘਟਨਾਵਾਂ 13 ਮਹੀਨੇ ਰੱਖਦੀ ਹੈ। ਵੱਖਰੀਆਂ ਗਲਤੀ ਰਿਪੋਰਟਾਂ ਜਾਂਚ ਵਿੱਚ ਮਦਦ ਕਰਦੀਆਂ ਹਨ।",
-  "ਭਾਈਵਾਲ IP, ਅੰਦਾਜ਼ਨ ਟਿਕਾਣਾ, ਡਿਵਾਈਸ ਤੇ ਵਿਗਿਆਪਨ ਆਈਡੀ, ਦ੍ਰਿਸ਼, ਕਲਿੱਕ ਤੇ ਜਾਂਚ ਡਾਟਾ ਇਸ਼ਤਿਹਾਰ ਦਿਖਾਉਣ, ਮਾਪਣ, ਧੋਖਾਧੜੀ ਰੋਕਣ ਤੇ ਮਨਜ਼ੂਰੀ ਅਨੁਸਾਰ ਨਿੱਜੀਕਰਨ ਲਈ ਵਰਤ ਸਕਦੇ ਹਨ। ਬਰਾਬਰ ਸੁਰੱਖਿਆ ਲਾਜ਼ਮੀ ਹੈ। ਰੱਖਣ ਦੀ ਮਿਆਦ ਉਨ੍ਹਾਂ ਦੀ ਆਪਣੀ ਹੈ।",
-  "ਕੰਪਨੀਆਂ ਵਿਚਕਾਰ ਟਰੈਕਿੰਗ ਤੇ IDFA ਲਈ ਇਜਾਜ਼ਤ ਚਾਹੀਦੀ ਹੈ। ਸੈਟਿੰਗਾਂ → ਪਰਦੇਦਾਰੀ ਅਤੇ ਸੁਰੱਖਿਆ → ਟਰੈਕਿੰਗ ਵਿੱਚ ਬਦਲੋ। ਇਨਕਾਰ ਮਗਰੋਂ ਵੀ ਇਸ਼ਤਿਹਾਰ ਦਿਸ ਸਕਦੇ ਹਨ।",
-  "ਈਮੇਲ ਤੇ ਸੁਨੇਹਾ ਸਹਾਇਤਾ ਲਈ ਵਰਤਦੇ ਹਾਂ ਤੇ ਜਵਾਬ ਅਤੇ ਕਾਨੂੰਨੀ ਲੋੜ ਲਈ ਜ਼ਰੂਰੀ ਸਮੇਂ ਤੱਕ ਰੱਖਦੇ ਹਾਂ।",
-  "ਗੇਮ ਦੀਆਂ ਪਰਦੇਦਾਰੀ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਵਿਸ਼ਲੇਸ਼ਣ ਦੀ ਸਹਿਮਤੀ ਵਾਪਸ ਲਓ ਤੇ ਵਿਗਿਆਪਨ ਚੋਣਾਂ ਵੇਖੋ। ਡਾਟਾ ਵੇਖਣ, ਸੋਧਣ ਜਾਂ ਮਿਟਾਉਣ ਲਈ ਈਮੇਲ ਕਰੋ।"
+  "ਕੋਈ ਸਵਾਲ ਹੈ ਜਾਂ ਖੇਡਣ ਵੇਲੇ ਕੋਈ ਮੁਸ਼ਕਲ ਆਈ ਹੈ? ਸਾਨੂੰ ਈਮੇਲ ਵਿੱਚ ਦੱਸੋ ਕਿ ਕਿਸ ਪੱਧਰ ’ਤੇ ਕੀ ਹੋਇਆ। ਆਪਣੀ ਡਿਵਾਈਸ ਦਾ ਮਾਡਲ, ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਦਾ ਵਰਜਨ ਅਤੇ ਗੇਮ ਦਾ ਵਰਜਨ ਵੀ ਲਿਖੋ। ਸਕ੍ਰੀਨਸ਼ਾਟ ਮਦਦਗਾਰ ਹੋ ਸਕਦਾ ਹੈ। ਉਸ ਵਿੱਚ ਆਪਣੀ ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਢੱਕ ਦਿਓ।",
+  "ਤੁਸੀਂ ਖਾਤਾ ਬਣਾਏ ਬਿਨਾਂ ਖੇਡ ਸਕਦੇ ਹੋ। ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਗੇਮ ਜਾਂ ਇਸ ਦਾ ਡਾਟਾ ਨਹੀਂ ਮਿਟਾਉਂਦੇ, ਤੁਹਾਡੀ ਤਰੱਕੀ ਅਤੇ ਸੈਟਿੰਗਾਂ ਡਿਵਾਈਸ ’ਤੇ ਰਹਿੰਦੀਆਂ ਹਨ। ਸਿਸਟਮ ਦੇ ਬੈਕਅੱਪਾਂ ਦਾ ਪ੍ਰਬੰਧ ਵੱਖਰੇ ਤੌਰ ’ਤੇ ਕਰੋ। ਗੇਮ ਅਤੇ ਰੋਜ਼ਾਨਾ ਚੁਣੌਤੀ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਤੈਅ ਕਰਨ ਵਿੱਚ ਭਾਸ਼ਾ ਅਤੇ ਸਥਾਨਕ ਸਮਾਂ ਵਰਤੇ ਜਾਂਦੇ ਹਨ।",
+  "ਤੁਹਾਡੀ ਸਹਿਮਤੀ ਨਾਲ ਅਸੀਂ IP ਪਤੇ, ਡਿਵਾਈਸ ਅਤੇ ਇੰਸਟਾਲੇਸ਼ਨ ਆਈਡੀ, ਖੇਡ ਦੇ ਸੈਸ਼ਨ ਅਤੇ ਗੇਮ ਵਿੱਚ ਹੋਈਆਂ ਘਟਨਾਵਾਂ ਦੇ ਰਿਕਾਰਡ ਵਰਤਦੇ ਹਾਂ। ਇਸ ਨਾਲ ਅਸੀਂ ਪੱਧਰ ਸੁਧਾਰਦੇ ਹਾਂ ਅਤੇ ਪਤਾ ਲਾਉਂਦੇ ਹਾਂ ਕਿ ਕਿਹੜੇ ਇਸ਼ਤਿਹਾਰਾਂ ਸਦਕਾ ਖਿਡਾਰੀਆਂ ਨੇ ਗੇਮ ਇੰਸਟਾਲ ਕੀਤੀ ਜਾਂ ਪੱਧਰ 3 ਪੂਰਾ ਕੀਤਾ। ਇਹਨਾਂ ਨਤੀਜਿਆਂ ਦੀ ਜਾਣਕਾਰੀ Yandex Direct ਨੂੰ ਮਿਲ ਸਕਦੀ ਹੈ। Unity ਘਟਨਾਵਾਂ ਦੇ ਮੂਲ ਰਿਕਾਰਡ 13 ਮਹੀਨੇ ਰੱਖਦੀ ਹੈ। ਗੇਮ ਅਚਾਨਕ ਬੰਦ ਹੋਣ ਦਾ ਕਾਰਨ ਲੱਭਣ ਲਈ ਗੜਬੜੀਆਂ ਦੀਆਂ ਵੱਖਰੀਆਂ ਰਿਪੋਰਟਾਂ ਮਦਦ ਕਰ ਸਕਦੀਆਂ ਹਨ।",
+  "ਇਸ਼ਤਿਹਾਰਬਾਜ਼ੀ ਦੇ ਭਾਈਵਾਲ IP ਪਤੇ, ਅੰਦਾਜ਼ਨ ਟਿਕਾਣਾ, ਡਿਵਾਈਸ ਅਤੇ ਇਸ਼ਤਿਹਾਰ ਆਈਡੀ, ਇਸ਼ਤਿਹਾਰ ਦਿਖਾਏ ਜਾਣ ਅਤੇ ਕਲਿੱਕ ਹੋਣ ਦੇ ਰਿਕਾਰਡ ਤੇ ਤਕਨੀਕੀ ਜਾਂਚ ਦਾ ਡਾਟਾ ਵਰਤ ਸਕਦੇ ਹਨ। ਇਸ ਨਾਲ ਉਹ ਇਸ਼ਤਿਹਾਰ ਦਿਖਾ ਅਤੇ ਉਹਨਾਂ ਦਾ ਅਸਰ ਮਾਪ ਸਕਦੇ ਹਨ, ਧੋਖਾਧੜੀ ਰੋਕ ਸਕਦੇ ਹਨ ਅਤੇ ਜਿੱਥੇ ਇਜਾਜ਼ਤ ਹੋਵੇ, ਤੁਹਾਡੀਆਂ ਰੁਚੀਆਂ ਮੁਤਾਬਕ ਇਸ਼ਤਿਹਾਰ ਦਿਖਾ ਸਕਦੇ ਹਨ। ਉਹਨਾਂ ਨੂੰ ਬਰਾਬਰ ਪੱਧਰ ਦੀ ਸੁਰੱਖਿਆ ਦੇਣੀ ਪੈਂਦੀ ਹੈ। ਹਰੇਕ ਭਾਈਵਾਲ ਆਪਣੀ ਤੈਅ ਕੀਤੀ ਮਿਆਦ ਲਈ ਡਾਟਾ ਰੱਖਦਾ ਹੈ।",
+  "ਇਸ਼ਤਿਹਾਰਬਾਜ਼ੀ ਲਈ ਵੱਖ-ਵੱਖ ਕੰਪਨੀਆਂ ਕੋਲ ਮੌਜੂਦ ਤੁਹਾਡਾ ਡਾਟਾ ਆਪਸ ਵਿੱਚ ਜੋੜਨ ਅਤੇ IDFA ਤੱਕ ਪਹੁੰਚਣ ਲਈ ਤੁਹਾਡੀ ਇਜਾਜ਼ਤ ਚਾਹੀਦੀ ਹੈ। ਤੁਸੀਂ ਇਸ ਨੂੰ ਸੈਟਿੰਗਾਂ → ਪਰਦੇਦਾਰੀ ਅਤੇ ਸੁਰੱਖਿਆ → ਟਰੈਕਿੰਗ ਵਿੱਚ ਬਦਲ ਸਕਦੇ ਹੋ। ਇਜਾਜ਼ਤ ਨਾ ਦਿਓ ਤਾਂ ਵੀ ਇਸ਼ਤਿਹਾਰ ਦਿਸ ਸਕਦੇ ਹਨ।",
+  "ਤੁਹਾਡੀ ਮਦਦ ਕਰਨ ਲਈ ਅਸੀਂ ਤੁਹਾਡਾ ਈਮੇਲ ਪਤਾ ਅਤੇ ਸੁਨੇਹਾ ਵਰਤਦੇ ਹਾਂ। ਅਸੀਂ ਇਹ ਜਾਣਕਾਰੀ ਸਿਰਫ਼ ਓਨੇ ਸਮੇਂ ਲਈ ਰੱਖਦੇ ਹਾਂ ਜਿੰਨਾ ਮਦਦ ਦੇਣ ਅਤੇ ਕਾਨੂੰਨੀ ਜ਼ਿੰਮੇਵਾਰੀਆਂ ਪੂਰੀਆਂ ਕਰਨ ਲਈ ਜ਼ਰੂਰੀ ਹੋਵੇ।",
+  "ਗੇਮ ਦੀਆਂ ਪਰਦੇਦਾਰੀ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਤੁਸੀਂ ਵਿਸ਼ਲੇਸ਼ਣ ਲਈ ਦਿੱਤੀ ਸਹਿਮਤੀ ਵਾਪਸ ਲੈ ਸਕਦੇ ਹੋ ਅਤੇ ਇਸ਼ਤਿਹਾਰਾਂ ਸਬੰਧੀ ਉਪਲਬਧ ਚੋਣਾਂ ਵੇਖ ਸਕਦੇ ਹੋ। ਆਪਣਾ ਡਾਟਾ ਵੇਖਣ, ਠੀਕ ਕਰਵਾਉਣ ਜਾਂ ਮਿਟਾਉਣ ਲਈ ਸਾਨੂੰ ਈਮੇਲ ਕਰੋ।"
  ],
  "ur-PK": [
-  "کھلاڑیوں کی مدد",
+  "کھلاڑیوں کے لیے مدد",
   "رازداری کی پالیسی",
-  "مسئلہ، لیول، ڈیوائس کا ماڈل، سسٹم اور گیم کا ورژن بتائیں۔ اسکرین شاٹ میں ذاتی معلومات چھپائیں۔",
-  "اکاؤنٹ ضروری نہیں۔ گیم یا ڈیٹا حذف کرنے تک پیش رفت اور ترتیبات ڈیوائس پر رہتی ہیں۔ سسٹم بیک اپ الگ سنبھالیں۔ زبان اور مقامی وقت سے زبان اور روزانہ کا چیلنج منتخب ہوتا ہے۔",
-  "رضامندی سے ہم IP، ڈیوائس اور انسٹالیشن آئی ڈی، سیشن اور واقعات سے لیول بہتر بناتے اور دیکھتے ہیں کہ کس اشتہار سے انسٹالیشن اور لیول ۳ مکمل ہوا۔ Yandex Direct کو یہ نتائج مل سکتے ہیں۔ Unity اصل واقعات ۱۳ ماہ رکھتی ہے۔ الگ خرابی رپورٹس تشخیص میں مدد دیتی ہیں۔",
-  "شراکت دار IP، اندازاً مقام، ڈیوائس اور اشتہاری آئی ڈی، مشاہدات، کلکس اور تشخیصی ڈیٹا اشتہار دکھانے، پیمائش، دھوکا روکنے اور اجازت کے مطابق ذاتی نوعیت کے اشتہار کے لیے استعمال کر سکتے ہیں۔ مساوی تحفظ لازم ہے اور ڈیٹا رکھنے کی مدت ان کی اپنی ہے۔",
-  "کمپنیوں کے درمیان ٹریکنگ اور IDFA کے لیے اجازت چاہیے۔ ترتیبات ← رازداری اور سکیورٹی ← ٹریکنگ میں تبدیل کریں۔ انکار کے بعد بھی اشتہارات آ سکتے ہیں۔",
-  "ای میل اور پیغام مدد کے لیے استعمال کرتے اور جواب اور قانونی تقاضوں کے لیے ضروری مدت تک رکھتے ہیں۔",
-  "گیم کی رازداری کی ترتیبات میں تجزیے کی رضامندی واپس لیں اور اشتہاری اختیارات دیکھیں۔ ڈیٹا دیکھنے، درست یا حذف کرنے کے لیے ای میل کریں۔"
+  "کوئی سوال ہے یا کھیلتے وقت کوئی مسئلہ پیش آیا ہے؟ ہمیں ای میل میں بتائیں کہ کس لیول پر کیا ہوا۔ اپنی ڈیوائس کا ماڈل، آپریٹنگ سسٹم کا ورژن اور گیم کا ورژن بھی لکھیں۔ اسکرین شاٹ مددگار ہو سکتا ہے۔ اس میں نظر آنے والی ذاتی معلومات چھپا دیں۔",
+  "آپ اکاؤنٹ بنائے بغیر کھیل سکتے ہیں۔ جب تک آپ گیم یا اس کا ڈیٹا حذف نہیں کرتے، آپ کی پیش رفت اور ترتیبات آپ کی ڈیوائس پر رہتی ہیں۔ سسٹم کے بیک اپ کا انتظام الگ سے کریں۔ گیم اور روزانہ کے چیلنج کی ترتیب میں زبان اور مقامی وقت کو مدِنظر رکھا جاتا ہے۔",
+  "آپ کی رضامندی سے ہم IP پتے، ڈیوائس اور انسٹالیشن کی شناختی علامات، کھیل کے سیشن اور گیم میں ہونے والے واقعات کا ریکارڈ استعمال کرتے ہیں۔ اس سے ہمیں لیول بہتر بنانے اور یہ جاننے میں مدد ملتی ہے کہ کن اشتہارات کے نتیجے میں کھلاڑی گیم انسٹال کرتے ہیں یا لیول ۳ مکمل کرتے ہیں۔ ان نتائج کی معلومات Yandex Direct کو مل سکتی ہیں۔ Unity واقعات کا اصل ریکارڈ ۱۳ ماہ تک رکھتی ہے۔ گیم اچانک بند ہونے کی وجہ جاننے میں خرابیوں کی الگ رپورٹس مدد دے سکتی ہیں۔",
+  "اشتہاری شراکت دار IP پتے، اندازاً محلِ وقوع، ڈیوائس اور اشتہارات کی شناختی علامات، اشتہار دکھائے جانے اور کلک ہونے کا ریکارڈ اور تشخیصی ڈیٹا استعمال کر سکتے ہیں۔ اس سے وہ اشتہارات دکھا سکتے ہیں، ان کی کارکردگی ناپ سکتے ہیں، دھوکا دہی روک سکتے ہیں اور جہاں اجازت ہو وہاں آپ کی دلچسپی کے مطابق اشتہارات دکھا سکتے ہیں۔ انہیں مساوی درجے کا تحفظ فراہم کرنا ہوتا ہے۔ ہر شراکت دار ڈیٹا رکھنے کی اپنی مقررہ مدت پر عمل کرتا ہے۔",
+  "اشتہارات کے لیے مختلف کمپنیوں کے پاس موجود آپ کے ڈیٹا کو آپس میں ملانے اور IDFA تک رسائی کے لیے آپ کی اجازت ضروری ہے۔ آپ اسے ترتیبات ← رازداری اور سکیورٹی ← ٹریکنگ میں تبدیل کر سکتے ہیں۔ اجازت نہ دینے پر بھی آپ کو اشتہارات دکھائی دے سکتے ہیں۔",
+  "ہم آپ کی مدد کے لیے آپ کا ای میل پتہ اور پیغام استعمال کرتے ہیں۔ انہیں صرف اتنی مدت تک رکھتے ہیں جتنی مدد فراہم کرنے اور قانونی ذمہ داریاں پوری کرنے کے لیے ضروری ہو۔",
+  "گیم کی رازداری کی ترتیبات میں آپ تجزیے کے لیے دی گئی رضامندی واپس لے سکتے ہیں اور اشتہارات سے متعلق دستیاب اختیارات دیکھ سکتے ہیں۔ اپنے ڈیٹا تک رسائی، اس کی تصحیح یا اسے حذف کرانے کے لیے ہمیں ای میل کریں۔"
  ],
  "kn-IN": [
-  "ಆಟಗಾರರ ಸಹಾಯ",
+  "ಆಟಗಾರರಿಗೆ ನೆರವು",
   "ಗೌಪ್ಯತಾ ನೀತಿ",
-  "ಸಮಸ್ಯೆ, ಹಂತ, ಸಾಧನದ ಮಾದರಿ, ಸಿಸ್ಟಂ ಮತ್ತು ಆಟದ ಆವೃತ್ತಿ ತಿಳಿಸಿ. ಸ್ಕ್ರೀನ್‌ಶಾಟ್‌ನಲ್ಲಿ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ ಮರೆಮಾಡಿ.",
-  "ಖಾತೆ ಬೇಕಿಲ್ಲ. ಆಟ ಅಥವಾ ಡೇಟಾ ಅಳಿಸುವವರೆಗೆ ಪ್ರಗತಿ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಸಾಧನದಲ್ಲಿರುತ್ತವೆ. ಸಿಸ್ಟಂ ಬ್ಯಾಕಪ್ ಪ್ರತ್ಯೇಕವಾಗಿ ನಿರ್ವಹಿಸಿ. ಭಾಷೆ ಮತ್ತು ಸ್ಥಳೀಯ ಸಮಯದಿಂದ ಭಾಷೆ ಮತ್ತು ದೈನಂದಿನ ಸವಾಲು ಆಯ್ಕೆ ಮಾಡಲಾಗುತ್ತದೆ.",
-  "ಒಪ್ಪಿಗೆಯೊಂದಿಗೆ IP, ಸಾಧನ ಮತ್ತು ಸ್ಥಾಪನೆ ಐಡಿ, ಸೆಷನ್ ಮತ್ತು ಘಟನೆಗಳನ್ನು ಬಳಸಿ ಹಂತಗಳನ್ನು ಸುಧಾರಿಸುತ್ತೇವೆ ಮತ್ತು ಯಾವ ಜಾಹೀರಾತಿನಿಂದ ಸ್ಥಾಪನೆ ಮತ್ತು 3ನೇ ಹಂತ ಪೂರ್ಣಗೊಂಡಿತು ಎಂದು ಅಳೆಯುತ್ತೇವೆ. Yandex Direct ಈ ಫಲಿತಾಂಶ ಪಡೆಯಬಹುದು. Unity ಮೂಲ ಘಟನೆಗಳನ್ನು 13 ತಿಂಗಳು ಉಳಿಸುತ್ತದೆ. ಪ್ರತ್ಯೇಕ ದೋಷ ವರದಿಗಳು ಸಮಸ್ಯೆ ಪತ್ತೆಗೆ ನೆರವಾಗುತ್ತವೆ.",
-  "ಪಾಲುದಾರರು IP, ಅಂದಾಜು ಸ್ಥಳ, ಸಾಧನ ಮತ್ತು ಜಾಹೀರಾತು ಐಡಿ, ವೀಕ್ಷಣೆ, ಕ್ಲಿಕ್ ಮತ್ತು ರೋಗನಿರ್ಣಯದ ಡೇಟಾವನ್ನು ಜಾಹೀರಾತು ಪ್ರದರ್ಶನ, ಅಳತೆ, ವಂಚನೆ ತಡೆ ಮತ್ತು ಅನುಮತಿಸಿದ ವೈಯಕ್ತೀಕರಣಕ್ಕೆ ಬಳಸಬಹುದು. ಸಮಾನ ರಕ್ಷಣೆ ಕಡ್ಡಾಯ. ಸಂಗ್ರಹ ಅವಧಿ ಅವರ ನಿಯಮದಂತೆ ಇರುತ್ತದೆ.",
-  "ಕಂಪನಿಗಳ ನಡುವೆ ಟ್ರ್ಯಾಕಿಂಗ್ ಮತ್ತು IDFA ಗೆ ಅನುಮತಿ ಬೇಕು. ಸೆಟ್ಟಿಂಗ್‌ಗಳು → ಗೌಪ್ಯತೆ ಮತ್ತು ಭದ್ರತೆ → ಟ್ರ್ಯಾಕಿಂಗ್‌ನಲ್ಲಿ ಬದಲಿಸಿ. ನಿರಾಕರಿಸಿದರೂ ಜಾಹೀರಾತು ಕಾಣಬಹುದು.",
-  "ಇಮೇಲ್ ಮತ್ತು ಸಂದೇಶವನ್ನು ಸಹಾಯಕ್ಕೆ ಬಳಸಿ ಉತ್ತರ ಮತ್ತು ಕಾನೂನು ಅಗತ್ಯಗಳಿಗೆ ಬೇಕಾದಷ್ಟು ಕಾಲ ಮಾತ್ರ ಉಳಿಸುತ್ತೇವೆ.",
-  "ಆಟದ ಗೌಪ್ಯತೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ವಿಶ್ಲೇಷಣೆ ಒಪ್ಪಿಗೆ ಹಿಂಪಡೆದು ಜಾಹೀರಾತು ಆಯ್ಕೆ ನೋಡಿ. ಡೇಟಾ ನೋಡಲು, ತಿದ್ದಲು ಅಥವಾ ಅಳಿಸಲು ಇಮೇಲ್ ಮಾಡಿ."
+  "ಏನಾದರೂ ಪ್ರಶ್ನೆ ಇದೆಯೇ ಅಥವಾ ಆಟದಲ್ಲಿ ತೊಂದರೆ ಎದುರಾಗಿದೆಯೇ? ಯಾವ ಹಂತದಲ್ಲಿ ಏನಾಯಿತು ಎಂಬುದನ್ನು ನಮಗೆ ಇಮೇಲ್ ಮೂಲಕ ತಿಳಿಸಿ. ನಿಮ್ಮ ಸಾಧನದ ಮಾದರಿ, ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಂನ ಆವೃತ್ತಿ ಮತ್ತು ಆಟದ ಆವೃತ್ತಿಯನ್ನೂ ಬರೆಯಿರಿ. ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಕಳುಹಿಸಿದರೆ ಅನುಕೂಲವಾಗಬಹುದು. ಅದರಲ್ಲಿ ಕಾಣಿಸುವ ವೈಯಕ್ತಿಕ ವಿವರಗಳನ್ನು ಮರೆಮಾಡಿ.",
+  "ನೀವು ಖಾತೆ ತೆರೆಯದೆಯೇ ಆಡಬಹುದು. ಆಟವನ್ನು ಅಥವಾ ಅದರ ಡೇಟಾವನ್ನು ಅಳಿಸುವವರೆಗೆ ನಿಮ್ಮ ಪ್ರಗತಿ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಸಾಧನದಲ್ಲೇ ಉಳಿಯುತ್ತವೆ. ಸಿಸ್ಟಂ ಬ್ಯಾಕಪ್‌ಗಳನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ನಿರ್ವಹಿಸಿ. ಆಟ ಮತ್ತು ದೈನಂದಿನ ಸವಾಲನ್ನು ಹೊಂದಿಸಲು ಭಾಷೆ ಮತ್ತು ಸ್ಥಳೀಯ ಸಮಯವನ್ನು ಬಳಸಲಾಗುತ್ತದೆ.",
+  "ನಿಮ್ಮ ಒಪ್ಪಿಗೆಯೊಂದಿಗೆ ನಾವು IP ವಿಳಾಸಗಳು, ಸಾಧನ ಮತ್ತು ಇನ್‌ಸ್ಟಾಲೇಶನ್ ಐಡಿಗಳು, ಆಟದ ಸೆಷನ್‌ಗಳು ಮತ್ತು ಆಟದಲ್ಲಿನ ಘಟನೆಗಳ ದಾಖಲೆಗಳನ್ನು ಬಳಸುತ್ತೇವೆ. ಇದರಿಂದ ಹಂತಗಳನ್ನು ಸುಧಾರಿಸಲು ಮತ್ತು ಯಾವ ಜಾಹೀರಾತುಗಳಿಂದ ಆಟಗಾರರು ಆಟವನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡುತ್ತಾರೆ ಅಥವಾ ಮೂರನೇ ಹಂತವನ್ನು ಪೂರ್ಣಗೊಳಿಸುತ್ತಾರೆ ಎಂಬುದನ್ನು ಅಳೆಯಲು ಸಾಧ್ಯವಾಗುತ್ತದೆ. ಈ ಫಲಿತಾಂಶಗಳ ಮಾಹಿತಿ Yandex Direct ಗೆ ತಲುಪಬಹುದು. Unity ಘಟನೆಗಳ ಮೂಲ ದಾಖಲೆಗಳನ್ನು 13 ತಿಂಗಳವರೆಗೆ ಇಟ್ಟುಕೊಳ್ಳುತ್ತದೆ. ಆಟ ಇದ್ದಕ್ಕಿದ್ದಂತೆ ಸ್ಥಗಿತಗೊಳ್ಳುವುದಕ್ಕೆ ಕಾರಣವೇನು ಎಂದು ತಿಳಿಯಲು ಪ್ರತ್ಯೇಕ ದೋಷ ವರದಿಗಳು ನೆರವಾಗಬಹುದು.",
+  "ಜಾಹೀರಾತು ಪಾಲುದಾರರು IP ವಿಳಾಸಗಳು, ಅಂದಾಜು ಸ್ಥಳ, ಸಾಧನ ಮತ್ತು ಜಾಹೀರಾತು ಐಡಿಗಳು, ಜಾಹೀರಾತು ಪ್ರದರ್ಶನ ಮತ್ತು ಕ್ಲಿಕ್‌ಗಳ ದಾಖಲೆಗಳು ಹಾಗೂ ತಾಂತ್ರಿಕ ದೋಷ ಪರಿಶೀಲನೆಯ ಡೇಟಾವನ್ನು ಬಳಸಬಹುದು. ಇದನ್ನು ಜಾಹೀರಾತು ತೋರಿಸಲು ಮತ್ತು ಅದರ ಪರಿಣಾಮವನ್ನು ಅಳೆಯಲು, ವಂಚನೆ ತಡೆಯಲು ಹಾಗೂ ಅನುಮತಿ ಇರುವಲ್ಲಿ ನಿಮ್ಮ ಆಸಕ್ತಿಗೆ ತಕ್ಕ ಜಾಹೀರಾತು ತೋರಿಸಲು ಬಳಸಬಹುದು. ಪಾಲುದಾರರು ಸಮಾನ ಮಟ್ಟದ ರಕ್ಷಣೆ ಒದಗಿಸಬೇಕು. ಪ್ರತಿ ಪಾಲುದಾರರು ತಾವು ನಿಗದಿಪಡಿಸಿದ ಅವಧಿಗೆ ಡೇಟಾವನ್ನು ಇಟ್ಟುಕೊಳ್ಳುತ್ತಾರೆ.",
+  "ಜಾಹೀರಾತಿಗಾಗಿ ಬೇರೆ ಬೇರೆ ಕಂಪನಿಗಳಲ್ಲಿರುವ ನಿಮ್ಮ ಡೇಟಾವನ್ನು ಜೋಡಿಸಲು ಮತ್ತು IDFA ಪಡೆಯಲು ನಿಮ್ಮ ಅನುಮತಿ ಬೇಕು. ಸೆಟ್ಟಿಂಗ್‌ಗಳು → ಗೌಪ್ಯತೆ ಮತ್ತು ಭದ್ರತೆ → ಟ್ರ್ಯಾಕಿಂಗ್ ಎಂಬಲ್ಲಿ ಈ ಅನುಮತಿಯನ್ನು ಬದಲಾಯಿಸಬಹುದು. ಅನುಮತಿ ನಿರಾಕರಿಸಿದರೂ ಜಾಹೀರಾತುಗಳು ಕಾಣಿಸಬಹುದು.",
+  "ನಿಮಗೆ ನೆರವು ನೀಡಲು ನಿಮ್ಮ ಇಮೇಲ್ ವಿಳಾಸ ಮತ್ತು ಸಂದೇಶವನ್ನು ಬಳಸುತ್ತೇವೆ. ನೆರವು ನೀಡಲು ಮತ್ತು ಕಾನೂನುಬದ್ಧ ಹೊಣೆಗಳನ್ನು ಪೂರೈಸಲು ಅಗತ್ಯವಿರುವಷ್ಟು ಕಾಲ ಮಾತ್ರ ಅವನ್ನು ಇಟ್ಟುಕೊಳ್ಳುತ್ತೇವೆ.",
+  "ಆಟದ ಗೌಪ್ಯತಾ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ವಿಶ್ಲೇಷಣೆಗಾಗಿ ನೀಡಿದ ಒಪ್ಪಿಗೆಯನ್ನು ಹಿಂಪಡೆಯಬಹುದು ಮತ್ತು ಜಾಹೀರಾತುಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ಆಯ್ಕೆಗಳನ್ನು ನೋಡಬಹುದು. ನಿಮ್ಮ ಡೇಟಾವನ್ನು ನೋಡಲು, ತಿದ್ದುಪಡಿ ಮಾಡಿಸಲು ಅಥವಾ ಅಳಿಸಲು ನಮಗೆ ಇಮೇಲ್ ಮಾಡಿ."
  ],
  "ml-IN": [
   "കളിക്കാർക്കുള്ള സഹായം",
   "സ്വകാര്യതാ നയം",
-  "പ്രശ്നം, ലെവൽ, ഉപകരണത്തിന്റെ മോഡൽ, സിസ്റ്റത്തിന്റെയും ഗെയിമിന്റെയും പതിപ്പ് എന്നിവ അറിയിക്കുക. സ്ക്രീൻഷോട്ടിലെ സ്വകാര്യ വിവരങ്ങൾ മറയ്ക്കുക.",
-  "അക്കൗണ്ട് വേണ്ട. ഗെയിമോ ഡാറ്റയോ നീക്കുന്നതുവരെ പുരോഗതിയും ക്രമീകരണങ്ങളും ഉപകരണത്തിൽ തുടരും. സിസ്റ്റം ബാക്കപ്പുകൾ പ്രത്യേകം നിയന്ത്രിക്കുക. ഭാഷയും പ്രാദേശിക സമയവും ഭാഷയും ദൈനംദിന വെല്ലുവിളിയും തിരഞ്ഞെടുക്കാൻ സഹായിക്കുന്നു.",
-  "സമ്മതത്തോടെ IP, ഉപകരണ, ഇൻസ്റ്റലേഷൻ ഐഡികൾ, സെഷനുകൾ, ഇവന്റുകൾ എന്നിവ ഉപയോഗിച്ച് ലെവലുകൾ മെച്ചപ്പെടുത്തുകയും ഇൻസ്റ്റലേഷനും ലെവൽ 3 പൂർത്തിയാക്കലും ഏത് പരസ്യത്തിൽ നിന്നെന്ന് അളക്കുകയും ചെയ്യുന്നു. Yandex Direct ഈ ഫലങ്ങൾ സ്വീകരിച്ചേക്കാം. Unity അസൽ ഇവന്റുകൾ 13 മാസം സൂക്ഷിക്കുന്നു. പ്രത്യേക പിശക് റിപ്പോർട്ടുകൾ പരിശോധനയ്ക്ക് സഹായിക്കും.",
-  "പങ്കാളികൾക്ക് IP, ഏകദേശ സ്ഥലം, ഉപകരണ, പരസ്യ ഐഡികൾ, കാഴ്ചകൾ, ക്ലിക്കുകൾ, പരിശോധനാ വിവരങ്ങൾ എന്നിവ പരസ്യം കാണിക്കാനും അളക്കാനും തട്ടിപ്പ് തടയാനും അനുവദിച്ച വ്യക്തിഗതമാക്കലിനും ഉപയോഗിക്കാം. തുല്യ സംരക്ഷണം നിർബന്ധമാണ്. സൂക്ഷിപ്പ് കാലം അവരുടേതാണ്.",
-  "കമ്പനികൾക്കിടയിലെ ട്രാക്കിങ്ങിനും IDFA ഉപയോഗത്തിനും അനുമതി വേണം. ക്രമീകരണം → സ്വകാര്യതയും സുരക്ഷയും → ട്രാക്കിങ് വഴി മാറ്റാം. നിരസിച്ചാലും പരസ്യം കാണാം.",
-  "ഇമെയിലും സന്ദേശവും സഹായത്തിനായി ഉപയോഗിച്ച് മറുപടിക്കും നിയമപരമായ ആവശ്യങ്ങൾക്കും വേണ്ട കാലം മാത്രം സൂക്ഷിക്കും.",
-  "ഗെയിമിന്റെ സ്വകാര്യതാ ക്രമീകരണങ്ങളിൽ വിശകലന സമ്മതം പിൻവലിക്കുകയും പരസ്യ ഓപ്ഷനുകൾ കാണുകയും ചെയ്യാം. ഡാറ്റ കാണാനോ തിരുത്താനോ നീക്കാനോ ഇമെയിൽ ചെയ്യുക."
+  "ചോദ്യമുണ്ടോ? കളിക്കുന്നതിനിടെ എന്തെങ്കിലും പ്രശ്നം നേരിട്ടോ? ഏത് ലെവലിൽ എന്താണ് സംഭവിച്ചതെന്ന് ഞങ്ങൾക്ക് ഇമെയിൽ ചെയ്യുക. ഉപകരണത്തിന്റെ മോഡലും ഓപ്പറേറ്റിങ് സിസ്റ്റത്തിന്റെയും ഗെയിമിന്റെയും പതിപ്പുകളും ഉൾപ്പെടുത്തുക. സ്ക്രീൻഷോട്ട് അയയ്ക്കുന്നത് സഹായകരമായേക്കാം. അതിൽ വ്യക്തിഗത വിവരങ്ങൾ കാണുന്നുണ്ടെങ്കിൽ മറയ്ക്കുക.",
+  "അക്കൗണ്ട് തുറക്കാതെ കളിക്കാം. ഗെയിമോ അതിന്റെ ഡാറ്റയോ നീക്കം ചെയ്യുന്നതുവരെ നിങ്ങളുടെ പുരോഗതിയും ക്രമീകരണങ്ങളും ഉപകരണത്തിൽ തുടരും. സിസ്റ്റം ബാക്കപ്പുകൾ പ്രത്യേകം കൈകാര്യം ചെയ്യുക. ഗെയിമും ദൈനംദിന വെല്ലുവിളിയും ക്രമീകരിക്കാൻ ഭാഷയും പ്രാദേശിക സമയവും ഉപയോഗിക്കുന്നു.",
+  "നിങ്ങളുടെ സമ്മതത്തോടെ ഞങ്ങൾ IP വിലാസങ്ങൾ, ഉപകരണത്തിന്റെയും ഇൻസ്റ്റലേഷന്റെയും ഐഡികൾ, ഗെയിം സെഷനുകൾ, കളിയിലെ സംഭവങ്ങളുടെ രേഖകൾ എന്നിവ ഉപയോഗിക്കുന്നു. ലെവലുകൾ മെച്ചപ്പെടുത്താനും ഏത് പരസ്യങ്ങളുടെ ഫലമായാണ് കളിക്കാർ ഗെയിം ഇൻസ്റ്റാൾ ചെയ്യുകയോ ലെവൽ 3 പൂർത്തിയാക്കുകയോ ചെയ്തതെന്ന് അളക്കാനും ഇത് സഹായിക്കുന്നു. ഈ ഫലങ്ങളുടെ വിവരം Yandex Direct-ന് ലഭിച്ചേക്കാം. Unity സംഭവങ്ങളുടെ അസൽ രേഖകൾ 13 മാസം സൂക്ഷിക്കുന്നു. ഗെയിം അപ്രതീക്ഷിതമായി നിലയ്ക്കുന്നതിന്റെ കാരണം കണ്ടെത്താൻ പ്രത്യേക പിശക് റിപ്പോർട്ടുകൾ സഹായിച്ചേക്കാം.",
+  "പരസ്യ പങ്കാളികൾ IP വിലാസങ്ങൾ, ഏകദേശ സ്ഥാനം, ഉപകരണത്തിന്റെയും പരസ്യത്തിന്റെയും ഐഡികൾ, പരസ്യം പ്രദർശിപ്പിച്ചതിന്റെയും ക്ലിക്കുകളുടെയും രേഖകൾ, സാങ്കേതിക തകരാറുകൾ കണ്ടെത്താനുള്ള വിവരങ്ങൾ എന്നിവ ഉപയോഗിച്ചേക്കാം. പരസ്യം കാണിക്കാനും അതിന്റെ ഫലം അളക്കാനും തട്ടിപ്പ് തടയാനും അനുവദനീയമായിടത്ത് നിങ്ങളുടെ താൽപര്യത്തിനനുസരിച്ച് പരസ്യം കാണിക്കാനുമാണ് ഈ ഉപയോഗം. പങ്കാളികൾ തുല്യ നിലവാരത്തിലുള്ള സംരക്ഷണം നൽകണം. ഓരോ പങ്കാളിയും നിശ്ചയിക്കുന്ന കാലയളവിലാണ് അവർ ഡാറ്റ സൂക്ഷിക്കുന്നത്.",
+  "പരസ്യത്തിനായി വിവിധ കമ്പനികളുടെ കൈവശമുള്ള നിങ്ങളുടെ ഡാറ്റ തമ്മിൽ ബന്ധിപ്പിക്കുന്നതിനും IDFA ലഭിക്കുന്നതിനും നിങ്ങളുടെ അനുമതി വേണം. ക്രമീകരണങ്ങൾ → സ്വകാര്യതയും സുരക്ഷയും → ട്രാക്കിങ് എന്നതിൽ അനുമതി മാറ്റാം. അനുമതി നിഷേധിച്ചാലും പരസ്യങ്ങൾ കണ്ടേക്കാം.",
+  "നിങ്ങളെ സഹായിക്കാൻ ഞങ്ങൾ നിങ്ങളുടെ ഇമെയിൽ വിലാസവും സന്ദേശവും ഉപയോഗിക്കുന്നു. സഹായം നൽകുന്നതിനും നിയമപരമായ ബാധ്യതകൾ നിറവേറ്റുന്നതിനും ആവശ്യമായ കാലം മാത്രമേ അവ സൂക്ഷിക്കൂ.",
+  "ഗെയിമിലെ സ്വകാര്യതാ ക്രമീകരണങ്ങളിൽ വിശകലനത്തിന് നൽകിയ സമ്മതം പിൻവലിക്കാനും പരസ്യങ്ങൾ സംബന്ധിച്ച ലഭ്യമായ ഓപ്ഷനുകൾ കാണാനും കഴിയും. നിങ്ങളുടെ ഡാറ്റ ലഭിക്കാനോ തിരുത്തിക്കാനോ നീക്കം ചെയ്യിക്കാനോ ഞങ്ങൾക്ക് ഇമെയിൽ ചെയ്യുക."
  ],
  "or-IN": [
-  "ଖେଳାଳି ସହାୟତା",
+  "ଖେଳାଳିଙ୍କ ପାଇଁ ସହାୟତା",
   "ଗୋପନୀୟତା ନୀତି",
-  "ସମସ୍ୟା, ସ୍ତର, ଡିଭାଇସ୍ ମଡେଲ୍, ସିଷ୍ଟମ୍ ଓ ଖେଳର ସଂସ୍କରଣ ଜଣାନ୍ତୁ। ସ୍କ୍ରିନସଟ୍‌ରେ ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ଲୁଚାନ୍ତୁ।",
-  "ଖାତା ଦରକାର ନାହିଁ। ଖେଳ ବା ତଥ୍ୟ ହଟାଇବା ଯାଏ ପ୍ରଗତି ଓ ସେଟିଂ ଡିଭାଇସ୍‌ରେ ରହେ। ବ୍ୟାକଅପ୍ ଅଲଗା ରଖନ୍ତୁ। ଭାଷା ଓ ସ୍ଥାନୀୟ ସମୟରୁ ଭାଷା ଓ ଦୈନିକ ଆହ୍ୱାନ ବଛାଯାଏ।",
-  "ସମ୍ମତିରେ IP, ଡିଭାଇସ୍ ଓ ଇନଷ୍ଟଲ୍ ଆଇଡି, ସେସନ୍ ଓ ଘଟଣା ବ୍ୟବହାର କରି ସ୍ତର ସୁଧାରୁ ଏବଂ କେଉଁ ବିଜ୍ଞାପନରୁ ଇନଷ୍ଟଲ୍ ଓ ସ୍ତର ୩ ପୂରା ହେଲା ମାପୁ। Yandex Direct ଏହି ଫଳ ପାଇପାରେ। Unity ମୂଳ ଘଟଣା ୧୩ ମାସ ରଖେ। ଅଲଗା ତ୍ରୁଟି ରିପୋର୍ଟ ଯାଞ୍ଚରେ ସାହାଯ୍ୟ କରେ।",
-  "ଭାଗୀଦାର IP, ଆନୁମାନିକ ସ୍ଥାନ, ଡିଭାଇସ୍ ଓ ବିଜ୍ଞାପନ ଆଇଡି, ଦର୍ଶନ, କ୍ଲିକ୍ ଓ ଯାଞ୍ଚ ତଥ୍ୟରୁ ବିଜ୍ଞାପନ ଦେଖାଇ ଓ ମାପିପାରନ୍ତି, ଠକେଇ ରୋକିପାରନ୍ତି ଏବଂ ଅନୁମତିରେ ବ୍ୟକ୍ତିଗତ କରିପାରନ୍ତି। ସମାନ ସୁରକ୍ଷା ଆବଶ୍ୟକ। ସଂରକ୍ଷଣ ଅବଧି ନିଜସ୍ୱ।",
-  "କମ୍ପାନୀ ମଧ୍ୟରେ ଟ୍ରାକିଂ ଓ IDFA ପାଇଁ ଅନୁମତି ଦରକାର। ସେଟିଂ → ଗୋପନୀୟତା ଓ ସୁରକ୍ଷା → ଟ୍ରାକିଂରେ ବଦଳାନ୍ତୁ। ମନା କଲେ ମଧ୍ୟ ବିଜ୍ଞାପନ ଦିଶିପାରେ।",
-  "ଇମେଲ୍ ଓ ବାର୍ତ୍ତା ସହାୟତା ପାଇଁ ବ୍ୟବହାର କରୁ ଓ ଉତ୍ତର ଏବଂ ଆଇନ ପାଇଁ ଆବଶ୍ୟକ ସମୟ ଯାଏ ରଖୁ।",
-  "ଖେଳର ଗୋପନୀୟତା ସେଟିଂରେ ବିଶ୍ଳେଷଣ ସମ୍ମତି ଫେରାଇ ନିଅନ୍ତୁ ଓ ବିଜ୍ଞାପନ ବିକଳ୍ପ ଦେଖନ୍ତୁ। ତଥ୍ୟ ଦେଖିବା, ସୁଧାରିବା ବା ହଟାଇବାକୁ ଇମେଲ୍ କରନ୍ତୁ।"
+  "କିଛି ପ୍ରଶ୍ନ ଅଛି କିମ୍ବା ଖେଳିବା ବେଳେ ଅସୁବିଧା ହେଲା କି? କେଉଁ ସ୍ତରରେ କ’ଣ ହେଲା ଆମକୁ ଇମେଲ୍‌ରେ ଜଣାନ୍ତୁ। ଆପଣଙ୍କ ଡିଭାଇସ୍‌ର ମଡେଲ୍, ଅପରେଟିଂ ସିଷ୍ଟମ୍‌ର ସଂସ୍କରଣ ଓ ଖେଳର ସଂସ୍କରଣ ମଧ୍ୟ ଲେଖନ୍ତୁ। ସ୍କ୍ରିନ୍‌ସଟ୍ ପଠାଇଲେ ବୁଝିବାରେ ସୁବିଧା ହୋଇପାରେ। ସେଥିରେ ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ଥିଲେ ଢାଙ୍କି ଦିଅନ୍ତୁ।",
+  "ଖାତା ନ ଖୋଲି ଖେଳିପାରିବେ। ଖେଳ କିମ୍ବା ଏହାର ଡାଟା ହଟାଇବା ପର୍ଯ୍ୟନ୍ତ ଆପଣଙ୍କ ଅଗ୍ରଗତି ଓ ସେଟିଂସ୍ ଡିଭାଇସ୍‌ରେ ରହେ। ସିଷ୍ଟମ୍‌ର ବ୍ୟାକଅପ୍ ଅଲଗା ଭାବେ ପରିଚାଳନା କରନ୍ତୁ। ଖେଳ ଓ ଦୈନିକ ଆହ୍ୱାନ ସଜାଡ଼ିବା ପାଇଁ ଭାଷା ଓ ସ୍ଥାନୀୟ ସମୟ ବ୍ୟବହାର ହୁଏ।",
+  "ଆପଣଙ୍କ ସମ୍ମତିରେ ଆମେ IP ଠିକଣା, ଡିଭାଇସ୍ ଓ ଇନଷ୍ଟଲେସନ୍ ଆଇଡି, ଖେଳର ସେସନ୍ ଓ ଖେଳରେ ଘଟୁଥିବା ଘଟଣାର ରେକର୍ଡ ବ୍ୟବହାର କରୁ। ଏଥିରୁ ଖେଳର ସ୍ତରଗୁଡ଼ିକୁ ଉନ୍ନତ କରିବା ସହ କେଉଁ ବିଜ୍ଞାପନ ଦେଖି ଖେଳାଳି ଖେଳ ଇନଷ୍ଟଲ୍ କରୁଛନ୍ତି ବା ତୃତୀୟ ସ୍ତର ସମାପ୍ତ କରୁଛନ୍ତି ତାହା ମାପିପାରୁ। ଏହି ଫଳାଫଳର ସୂଚନା Yandex Direct ପାଇପାରେ। Unity ଘଟଣାଗୁଡ଼ିକର ମୂଳ ରେକର୍ଡ ୧୩ ମାସ ରଖେ। ଖେଳ ହଠାତ୍ ବନ୍ଦ ହେବାର କାରଣ ଖୋଜିବାରେ ଅଲଗା ତ୍ରୁଟି ରିପୋର୍ଟ ସହାୟକ ହୋଇପାରେ।",
+  "ବିଜ୍ଞାପନ ସହଯୋଗୀମାନେ IP ଠିକଣା, ଆନୁମାନିକ ଅବସ୍ଥାନ, ଡିଭାଇସ୍ ଓ ବିଜ୍ଞାପନ ଆଇଡି, ବିଜ୍ଞାପନ ଦେଖାଯିବା ଓ ସେଥିରେ କ୍ଲିକ୍ ହେବାର ରେକର୍ଡ ଏବଂ ତ୍ରୁଟି ଚିହ୍ନଟ ପାଇଁ ସଂଗୃହୀତ ତଥ୍ୟ ବ୍ୟବହାର କରିପାରନ୍ତି। ଏହାଦ୍ୱାରା ସେମାନେ ବିଜ୍ଞାପନ ଦେଖାଇପାରନ୍ତି, ତାହାର ପ୍ରଭାବ ମାପିପାରନ୍ତି, ଠକେଇ ରୋକିପାରନ୍ତି ଓ ଯେଉଁଠି ଅନୁମତି ଅଛି ସେଠି ଆପଣଙ୍କ ରୁଚି ଅନୁସାରେ ବିଜ୍ଞାପନ ଦେଖାଇପାରନ୍ତି। ସେମାନେ ସମାନ ସ୍ତରର ସୁରକ୍ଷା ଦେବା ଆବଶ୍ୟକ। ପ୍ରତ୍ୟେକ ସହଯୋଗୀ ନିଜ ନିର୍ଦ୍ଧାରିତ ଅବଧି ଅନୁସାରେ ତଥ୍ୟ ରଖନ୍ତି।",
+  "ବିଜ୍ଞାପନ ପାଇଁ ଅଲଗା ଅଲଗା କମ୍ପାନୀ ପାଖରେ ଥିବା ଆପଣଙ୍କ ତଥ୍ୟକୁ ଯୋଡ଼ିବା ଓ IDFA ପାଇବା ପାଇଁ ଆପଣଙ୍କ ଅନୁମତି ଦରକାର। ସେଟିଂସ୍ → ଗୋପନୀୟତା ଓ ସୁରକ୍ଷା → ଟ୍ରାକିଂରେ ଏହି ଅନୁମତି ବଦଳାଇପାରିବେ। ଅନୁମତି ନ ଦେଲେ ମଧ୍ୟ ବିଜ୍ଞାପନ ଦେଖାଯାଇପାରେ।",
+  "ଆପଣଙ୍କୁ ସହାୟତା ଦେବା ପାଇଁ ଆମେ ଆପଣଙ୍କ ଇମେଲ୍ ଠିକଣା ଓ ବାର୍ତ୍ତା ବ୍ୟବହାର କରୁ। ସହାୟତା ଦେବାକୁ ଓ ଆଇନଗତ ଦାୟିତ୍ୱ ପାଳନ କରିବାକୁ ଯେତେ ସମୟ ଦରକାର, କେବଳ ସେତିକି ସମୟ ଏହି ତଥ୍ୟ ରଖୁ।",
+  "ଖେଳର ଗୋପନୀୟତା ସେଟିଂସ୍‌ରେ ଆପଣ ବିଶ୍ଳେଷଣ ପାଇଁ ଦେଇଥିବା ସମ୍ମତି ପ୍ରତ୍ୟାହାର କରିପାରିବେ ଓ ବିଜ୍ଞାପନ ସମ୍ବନ୍ଧୀୟ ଉପଲବ୍ଧ ବିକଳ୍ପ ଦେଖିପାରିବେ। ନିଜ ତଥ୍ୟ ଦେଖିବାକୁ, ସଂଶୋଧନ କରାଇବାକୁ ବା ହଟାଇବାକୁ ଆମକୁ ଇମେଲ୍ କରନ୍ତୁ।"
  ],
  "ta-IN": [
-  "வீரர் உதவி",
+  "விளையாடுபவர்களுக்கான உதவி",
   "தனியுரிமைக் கொள்கை",
-  "சிக்கல், நிலை, சாதன மாடல், இயங்குதளம் மற்றும் விளையாட்டின் பதிப்பைக் குறிப்பிடுங்கள். திரைப் படத்தில் தனிப்பட்ட தகவலை மறைக்கவும்.",
-  "கணக்கு தேவையில்லை. விளையாட்டு அல்லது தரவை நீக்கும் வரை முன்னேற்றமும் அமைப்புகளும் சாதனத்தில் இருக்கும். காப்புப்பிரதிகளைத் தனியே நிர்வகிக்கவும். மொழியும் உள்ளூர் நேரமும் மொழி மற்றும் தினசரி சவாலைத் தேர்ந்தெடுக்க உதவுகின்றன.",
-  "ஒப்புதலுடன் IP, சாதன மற்றும் நிறுவல் அடையாளங்கள், அமர்வுகள், நிகழ்வுகள் மூலம் நிலைகளை மேம்படுத்தி, எந்த விளம்பரத்தால் நிறுவலும் நிலை 3 நிறைவும் நிகழ்ந்தன என அளவிடுகிறோம். Yandex Direct இந்த முடிவுகளைப் பெறலாம். Unity மூல நிகழ்வுகளை 13 மாதங்கள் வைக்கிறது. தனிப் பிழை அறிக்கைகள் சிக்கலைக் கண்டறிய உதவும்.",
-  "கூட்டாளர்கள் IP, தோராயமான இடம், சாதன மற்றும் விளம்பர அடையாளங்கள், பார்வைகள், கிளிக்குகள், கண்டறியும் தரவை விளம்பரம் காட்டவும் அளவிடவும், மோசடியைத் தடுக்கவும், அனுமதித்தால் தனிப்பயனாக்கவும் பயன்படுத்தலாம். சமமான பாதுகாப்பு அவசியம். சேமிப்புக் காலம் அவரவர் விதிப்படி அமையும்.",
-  "நிறுவனங்களுக்கு இடையிலான கண்காணிப்புக்கும் IDFA அணுகலுக்கும் அனுமதி வேண்டும். அமைப்புகள் → தனியுரிமை மற்றும் பாதுகாப்பு → கண்காணிப்பில் மாற்றலாம். மறுத்தாலும் விளம்பரங்கள் தோன்றலாம்.",
-  "மின்னஞ்சலும் செய்தியும் உதவிக்குப் பயன்படுத்தப்பட்டு பதிலுக்கும் சட்டத் தேவைக்கும் அவசியமான காலம் மட்டும் வைக்கப்படும்.",
-  "விளையாட்டின் தனியுரிமை அமைப்புகளில் பகுப்பாய்வு ஒப்புதலைத் திரும்பப் பெற்று விளம்பர விருப்பங்களைப் பார்க்கலாம். தரவை அணுக, திருத்த அல்லது நீக்க மின்னஞ்சல் அனுப்பவும்."
+  "கேள்வி உள்ளதா? விளையாடும்போது ஏதேனும் சிக்கல் ஏற்பட்டதா? எந்த நிலையில் என்ன நடந்தது என்பதை எங்களுக்கு மின்னஞ்சலில் தெரிவிக்கவும். உங்கள் சாதனத்தின் மாடல், இயங்குதளத்தின் பதிப்பு, விளையாட்டின் பதிப்பு ஆகியவற்றையும் குறிப்பிடவும். திரைப்பிடிப்பை அனுப்பினால் சிக்கலைப் புரிந்துகொள்ள உதவும். அதில் தனிப்பட்ட விவரங்கள் இருந்தால் அவற்றை மறைத்துவிடவும்.",
+  "கணக்கு தொடங்காமலே விளையாடலாம். விளையாட்டையோ அதன் தரவையோ நீக்கும் வரை உங்கள் முன்னேற்றமும் அமைப்புகளும் சாதனத்தில் இருக்கும். சாதனத்தின் காப்புப்பிரதிகளைத் தனியாக நிர்வகிக்கவும். விளையாட்டையும் தினசரி சவாலையும் அமைப்பதற்கு மொழியும் உள்ளூர் நேரமும் பயன்படுகின்றன.",
+  "உங்கள் ஒப்புதலுடன் IP முகவரிகள், சாதனம் மற்றும் நிறுவலுக்கான அடையாளங்காட்டிகள், விளையாட்டு அமர்வுகள், விளையாட்டில் நிகழ்ந்தவற்றின் பதிவுகள் ஆகியவற்றைப் பயன்படுத்துகிறோம். நிலைகளை மேம்படுத்தவும் எந்த விளம்பரங்களின் மூலம் வீரர்கள் விளையாட்டை நிறுவுகிறார்கள் அல்லது மூன்றாம் நிலையை முடிக்கிறார்கள் என்பதை அளவிடவும் இவை உதவுகின்றன. இந்த முடிவுகள் குறித்த தகவல் Yandex Direct-க்குக் கிடைக்கலாம். மூல நிகழ்வுப் பதிவுகளை Unity 13 மாதங்கள் வைத்திருக்கும். விளையாட்டு திடீரென நின்றுவிடுவதற்கான காரணத்தைக் கண்டறியத் தனிப் பிழை அறிக்கைகள் உதவலாம்.",
+  "விளம்பரக் கூட்டாளர்கள் IP முகவரி, தோராயமான இருப்பிடம், சாதன மற்றும் விளம்பர அடையாளங்காட்டிகள், விளம்பரக் காட்சிகள் மற்றும் கிளிக்குகளின் பதிவுகள், தொழில்நுட்பக் கோளாறுகளைக் கண்டறிவதற்கான தரவுகள் ஆகியவற்றைப் பயன்படுத்தலாம். விளம்பரங்களைக் காட்டவும் அவற்றின் செயல்திறனை அளவிடவும், மோசடியைத் தடுக்கவும், அனுமதிக்கப்பட்ட இடங்களில் உங்கள் விருப்பத்திற்கேற்ப விளம்பரங்களைக் காட்டவும் இவை பயன்படலாம். கூட்டாளர்கள் சமமான அளவு பாதுகாப்பு வழங்க வேண்டும். ஒவ்வொரு கூட்டாளரும் தாம் நிர்ணயித்த காலம் வரை தரவை வைத்திருப்பார்.",
+  "விளம்பர நோக்கத்துக்காக வெவ்வேறு நிறுவனங்களிடம் உள்ள உங்கள் தரவை ஒன்றோடொன்று இணைக்கவும் IDFA-ஐ அணுகவும் உங்கள் அனுமதி வேண்டும். அமைப்புகள் → தனியுரிமை மற்றும் பாதுகாப்பு → கண்காணிப்பு என்பதில் இந்த அனுமதியை மாற்றலாம். அனுமதி மறுத்தாலும் விளம்பரங்கள் தோன்றலாம்.",
+  "உங்களுக்கு உதவ உங்கள் மின்னஞ்சல் முகவரியையும் செய்தியையும் பயன்படுத்துகிறோம். உதவி வழங்கவும் சட்டப்பூர்வக் கடமைகளை நிறைவேற்றவும் தேவையான காலம் மட்டுமே அவற்றை வைத்திருக்கிறோம்.",
+  "விளையாட்டின் தனியுரிமை அமைப்புகளில் பகுப்பாய்வுக்கு வழங்கிய ஒப்புதலைத் திரும்பப் பெறலாம். விளம்பரங்கள் தொடர்பான விருப்பங்களையும் அங்கே பார்க்கலாம். உங்கள் தரவை அணுகவோ, திருத்தவோ, நீக்கவோ எங்களுக்கு மின்னஞ்சல் அனுப்பவும்."
  ],
  "te-IN": [
-  "ఆటగాళ్ల సహాయం",
+  "ఆటగాళ్లకు సహాయం",
   "గోప్యతా విధానం",
-  "సమస్య, స్థాయి, పరికరం మోడల్, సిస్టమ్ మరియు గేమ్ వెర్షన్ చెప్పండి. స్క్రీన్‌షాట్‌లో వ్యక్తిగత వివరాలు దాచండి.",
-  "ఖాతా అవసరం లేదు. గేమ్ లేదా డేటా తొలగించే వరకు పురోగతి, సెట్టింగ్‌లు పరికరంలో ఉంటాయి. బ్యాకప్‌లను విడిగా నిర్వహించండి. భాష, స్థానిక సమయం ఆధారంగా భాష, రోజువారీ సవాలు ఎంచుకుంటాం.",
-  "సమ్మతితో IP, పరికరం మరియు ఇన్‌స్టాలేషన్ ఐడీలు, సెషన్‌లు, ఈవెంట్‌లతో స్థాయిలను మెరుగుపరుస్తాం. ఏ ప్రకటన వల్ల ఇన్‌స్టాల్ చేసి 3వ స్థాయి పూర్తి చేశారో కొలుస్తాం. Yandex Direct ఈ ఫలితాలు పొందవచ్చు. Unity అసలు ఈవెంట్‌లను 13 నెలలు ఉంచుతుంది. వేరు లోప నివేదికలు సమస్యను గుర్తించడంలో సహాయపడతాయి.",
-  "భాగస్వాములు IP, సుమారు స్థానం, పరికరం మరియు ప్రకటన ఐడీలు, వీక్షణలు, క్లిక్‌లు, నిర్ధారణ డేటాతో ప్రకటనలు చూపవచ్చు, కొలవవచ్చు, మోసం నిరోధించవచ్చు, అనుమతితో వ్యక్తిగతీకరించవచ్చు. సమాన రక్షణ తప్పనిసరి. నిల్వ కాలం వారి విధానం ప్రకారం ఉంటుంది.",
-  "కంపెనీల మధ్య ట్రాకింగ్, IDFA కోసం అనుమతి అవసరం. సెట్టింగ్‌లు → గోప్యత మరియు భద్రత → ట్రాకింగ్‌లో మార్చండి. నిరాకరించినా ప్రకటనలు కనిపించవచ్చు.",
-  "ఇమెయిల్, సందేశం సహాయానికి వాడి సమాధానం మరియు చట్టపరమైన అవసరాలకు కావాల్సినంత కాలమే ఉంచుతాం.",
-  "గేమ్ గోప్యతా సెట్టింగ్‌లలో విశ్లేషణ సమ్మతి ఉపసంహరించి ప్రకటన ఎంపికలు చూడండి. డేటా చూడటానికి, సవరించడానికి లేదా తొలగించడానికి ఇమెయిల్ చేయండి."
- ],
- "fr-CA": [
-  "Soutien aux joueurs",
-  "Politique de confidentialité",
-  "Une question ou un problème ? Précisez le niveau, ce qui s’est passé, le modèle de l’appareil et les versions du système et du jeu. Masquez vos renseignements personnels sur les captures d’écran.",
-  "Aucun compte requis. La progression et les réglages restent sur l’appareil jusqu’à la suppression du jeu ou des données. Gérez les sauvegardes système séparément. La langue et l’heure locale servent à régler la langue du jeu et le défi du jour.",
-  "Avec votre accord, nous utilisons l’adresse IP, les identifiants de l’appareil et de l’installation, les sessions et les événements de jeu pour améliorer les niveaux et relier les installations et la réussite du niveau 3 aux publicités. Yandex Direct peut recevoir ces conversions. Unity conserve les événements bruts 13 mois. Des rapports d’erreur distincts peuvent aider au diagnostic.",
-  "Les partenaires publicitaires peuvent traiter l’adresse IP, la position approximative, les identifiants d’appareil et de publicité, les impressions, les clics et les diagnostics pour diffuser et mesurer les annonces, lutter contre la fraude et personnaliser les annonces si autorisé. Ils doivent assurer une protection équivalente et appliquent leurs propres durées de conservation.",
-  "Le suivi publicitaire entre entreprises et l’accès à l’IDFA exigent votre autorisation. Modifiez-la dans Réglages → Confidentialité et sécurité → Suivi. Des annonces peuvent apparaître même en cas de refus.",
-  "Nous utilisons votre adresse électronique et votre message pour vous répondre et les conservons le temps nécessaire au traitement et au respect de nos obligations légales.",
-  "Vous pouvez retirer votre consentement aux analyses et consulter les options publicitaires dans les réglages de confidentialité du jeu. Écrivez-nous pour accéder à vos données, les rectifier ou les supprimer."
- ],
- "en-CA": [
-  "Player support",
-  "Privacy policy",
-  "Have a question or a problem? Email us with your device model, system and game versions, the level and what happened. A screenshot can help. Please hide personal details.",
-  "Play without an account. Progress and settings stay on your device until you delete the game or its data. Manage system backups separately. Language and local time help set up the game and daily challenge.",
-  "With consent, we use IP addresses, device and installation IDs, sessions and game events to improve levels and measure which ads lead to installs and completion of level 3. Yandex Direct may receive these conversions. Unity keeps raw events for 13 months. Separate error reports may help diagnose crashes.",
-  "Ad partners may use IP addresses, approximate location, device and advertising IDs, impressions, clicks and diagnostics to show and measure ads, prevent fraud and personalize ads where allowed. Partners must provide equivalent protection and apply their own retention periods.",
-  "Linking data across companies for advertising and access to IDFA require your permission. You can change it under Settings → Privacy & Security → Tracking. Ads may still appear if you decline.",
-  "We use your email address and message to help you and keep them only as long as needed for support and legal obligations.",
-  "Withdraw analytics consent and review available ad choices in the game’s privacy settings. Email us to access, correct or delete your data."
- ],
- "en-AU": [
-  "Player support",
-  "Privacy policy",
-  "Have a question or a problem? Email us with your device model, system and game versions, the level and what happened. A screenshot can help. Please hide personal details.",
-  "Play without an account. Progress and settings stay on your device until you delete the game or its data. Manage system backups separately. Language and local time help set up the game and daily challenge.",
-  "With consent, we use IP addresses, device and installation IDs, sessions and game events to improve levels and measure which adverts lead to installs and completion of level 3. Yandex Direct may receive these conversions. Unity keeps raw events for 13 months. Separate error reports may help diagnose crashes.",
-  "Ad partners may use IP addresses, approximate location, device and advertising IDs, impressions, clicks and diagnostics to show and measure ads, prevent fraud and personalise adverts where allowed. Partners must provide equivalent protection and apply their own retention periods.",
-  "Linking data across companies for advertising and access to IDFA require your permission. You can change it under Settings → Privacy & Security → Tracking. Ads may still appear if you decline.",
-  "We use your email address and message to help you and keep them only as long as needed for support and legal obligations.",
-  "Withdraw analytics consent and review available ad choices in the game’s privacy settings. Email us to access, correct or delete your data."
- ],
- "en-GB": [
-  "Player support",
-  "Privacy policy",
-  "Have a question or a problem? Email us with your device model, system and game versions, the level and what happened. A screenshot can help. Please hide personal details.",
-  "Play without an account. Progress and settings stay on your device until you delete the game or its data. Manage system backups separately. Language and local time help set up the game and daily challenge.",
-  "With consent, we use IP addresses, device and installation IDs, sessions and game events to improve levels and measure which adverts lead to installs and completion of level 3. Yandex Direct may receive these conversions. Unity keeps raw events for 13 months. Separate error reports may help diagnose crashes.",
-  "Ad partners may use IP addresses, approximate location, device and advertising IDs, impressions, clicks and diagnostics to show and measure ads, prevent fraud and personalise adverts where allowed. Partners must provide equivalent protection and apply their own retention periods.",
-  "Linking data across companies for advertising and access to IDFA require your permission. You can change it under Settings → Privacy & Security → Tracking. Ads may still appear if you decline.",
-  "We use your email address and message to help you and keep them only as long as needed for support and legal obligations.",
-  "Withdraw analytics consent and review available ad choices in the game’s privacy settings. Email us to access, correct or delete your data."
- ],
- "es-MX": [
-  "Ayuda para jugadores",
-  "Política de privacidad",
-  "¿Tienes dudas o problemas? Cuéntanos qué pasó y en qué nivel. Indica el modelo del dispositivo y las versiones del sistema y del juego. Oculta los datos personales de las capturas.",
-  "No necesitas una cuenta. El progreso y la configuración se guardan en el dispositivo hasta que elimines el juego o sus datos. Las copias del sistema se gestionan aparte. El idioma y la hora local se usan para sugerir el idioma y elegir el desafío diario.",
-  "Con tu permiso usamos la IP, identificadores del dispositivo y de instalación, sesiones y eventos para mejorar niveles y atribuir instalaciones y la superación del nivel 3 a anuncios. Yandex Direct puede recibir estas conversiones. Unity conserva los eventos sin procesar 13 meses. Los informes de errores independientes pueden ayudar a diagnosticar fallos.",
-  "Los socios publicitarios pueden usar la IP, ubicación aproximada, identificadores del dispositivo y de publicidad, impresiones, clics y diagnósticos para mostrar y medir anuncios, evitar fraude y personalizarlos cuando se permita. Deben ofrecer protección equivalente y aplican sus propios plazos de conservación.",
-  "El rastreo publicitario entre empresas y el acceso al IDFA requieren permiso. Puedes cambiarlo en Configuración → Privacidad y seguridad → Rastreo. Aunque lo rechaces, puedes seguir viendo anuncios.",
-  "Usamos tu correo y tu mensaje para atenderte y los conservamos solo el tiempo necesario para resolver la consulta y cumplir la ley.",
-  "Retira el consentimiento para el análisis y consulta las opciones de publicidad en la configuración de privacidad del juego. Escríbenos para acceder a tus datos, corregirlos o eliminarlos."
- ],
- "pt-PT": [
-  "Apoio ao jogador",
-  "Política de privacidade",
-  "Dúvidas ou problemas? Conta-nos o que aconteceu e em que nível. Indica o modelo do dispositivo e as versões do sistema e do jogo. Oculta dados pessoais nas capturas de ecrã.",
-  "Não é preciso criar uma conta. O progresso e as definições ficam no dispositivo até apagares o jogo ou os dados. Gere as cópias de segurança em separado. O idioma e a hora local orientam a escolha da língua e o desafio diário.",
-  "Com o teu consentimento, usamos o IP, identificadores do dispositivo e da instalação, sessões e eventos para melhorar os níveis e associar instalações e conclusões do nível 3 aos anúncios. O Yandex Direct pode receber estas conversões. A Unity guarda os eventos em bruto durante 13 meses. Relatórios de erros separados podem ajudar no diagnóstico.",
-  "Parceiros de publicidade podem usar IP, localização aproximada, IDs de dispositivo e publicidade, impressões, cliques e diagnósticos para apresentar e medir anúncios, evitar fraudes e personalizar anúncios quando permitido. Devem oferecer proteção equivalente e aplicam seus próprios prazos de retenção.",
-  "O seguimento entre empresas para publicidade e o acesso ao IDFA exigem autorização. Altera em Definições → Privacidade e segurança → Seguimento. Mesmo que recuses, podes ver anúncios.",
-  "Usamos o teu endereço de correio eletrónico e a mensagem para responder e guardamo-los apenas pelo tempo necessário para o apoio e o cumprimento da lei.",
-  "Retira o consentimento para análise e consulta as opções de anúncios nas definições de privacidade do jogo. Escreve-nos para acederes aos dados, corrigi-los ou apagá-los."
+  "ఏదైనా ప్రశ్న ఉందా? ఆడుతుండగా ఇబ్బంది ఎదురైందా? ఏ స్థాయిలో ఏం జరిగిందో మాకు ఇమెయిల్ చేయండి. మీ పరికరం మోడల్, ఆపరేటింగ్ సిస్టమ్ వెర్షన్, గేమ్ వెర్షన్ కూడా తెలపండి. స్క్రీన్‌షాట్ పంపితే సమస్యను అర్థం చేసుకోవడానికి ఉపయోగపడవచ్చు. అందులో వ్యక్తిగత వివరాలు కనిపిస్తే వాటిని కప్పివేయండి.",
+  "ఖాతా తెరవకుండానే ఆడవచ్చు. గేమ్‌ను లేదా దాని డేటాను తొలగించేవరకు మీ పురోగతి, సెట్టింగ్‌లు మీ పరికరంలోనే ఉంటాయి. సిస్టమ్ బ్యాకప్‌లను విడిగా నిర్వహించండి. గేమ్‌ను, రోజువారీ సవాలును సిద్ధం చేయడానికి భాష, స్థానిక సమయం ఉపయోగపడతాయి.",
+  "మీ సమ్మతితో మేము IP చిరునామాలు, పరికరం మరియు ఇన్‌స్టాలేషన్ ఐడీలు, ఆట సెషన్‌లు, గేమ్‌లో జరిగిన సంఘటనల రికార్డులను ఉపయోగిస్తాము. స్థాయిలను మెరుగుపరచడానికి, ఏ ప్రకటనల ఫలితంగా ఆటగాళ్లు గేమ్‌ను ఇన్‌స్టాల్ చేస్తున్నారో లేదా మూడో స్థాయి పూర్తి చేస్తున్నారో అంచనా వేయడానికి ఈ సమాచారం ఉపయోగపడుతుంది. ఈ ఫలితాల సమాచారం Yandex Directకు అందవచ్చు. సంఘటనల అసలు రికార్డులను Unity 13 నెలలు భద్రపరుస్తుంది. గేమ్ అనుకోకుండా ఆగిపోవడానికి కారణాన్ని గుర్తించడంలో విడిగా వచ్చే లోప నివేదికలు సహాయపడవచ్చు.",
+  "ప్రకటనల భాగస్వాములు IP చిరునామాలు, సుమారు స్థానం, పరికరం మరియు ప్రకటనల ఐడీలు, ప్రకటనను చూపించిన సందర్భాలు, క్లిక్‌లు, సాంకేతిక లోపాల నిర్ధారణకు సంబంధించిన డేటాను ఉపయోగించవచ్చు. ప్రకటనలు చూపించడానికి, వాటి ప్రభావాన్ని కొలవడానికి, మోసాన్ని నివారించడానికి, అనుమతి ఉన్న చోట మీ ఆసక్తులకు తగిన ప్రకటనలు చూపించడానికి ఈ సమాచారం ఉపయోగపడుతుంది. భాగస్వాములు సమాన స్థాయి రక్షణ కల్పించాలి. ఒక్కో భాగస్వామి తాను నిర్ణయించిన కాలం వరకు డేటాను ఉంచుతారు.",
+  "ప్రకటనల కోసం వేర్వేరు కంపెనీల దగ్గర ఉన్న మీ డేటాను అనుసంధానించడానికి, IDFAను పొందడానికి మీ అనుమతి అవసరం. ఈ అనుమతిని సెట్టింగ్‌లు → గోప్యత మరియు భద్రత → ట్రాకింగ్‌లో మార్చవచ్చు. అనుమతి నిరాకరించినా ప్రకటనలు కనిపించవచ్చు.",
+  "మీకు సహాయం చేయడానికి మీ ఇమెయిల్ చిరునామాను, సందేశాన్ని ఉపయోగిస్తాము. సహాయం అందించడానికి, చట్టపరమైన బాధ్యతలను నెరవేర్చడానికి అవసరమైనంత కాలం మాత్రమే వాటిని ఉంచుతాము.",
+  "గేమ్ గోప్యతా సెట్టింగ్‌లలో విశ్లేషణకు ఇచ్చిన సమ్మతిని వెనక్కి తీసుకోవచ్చు. ప్రకటనలకు సంబంధించి అందుబాటులో ఉన్న ఎంపికలను కూడా అక్కడ చూడవచ్చు. మీ డేటాను చూడటానికి, సరిచేయించడానికి లేదా తొలగించడానికి మాకు ఇమెయిల్ చేయండి."
  ]
+};
+const policyDetails={
+ "en-US": {
+  "language": "Language",
+  "optOut": "Opt out of targeted advertising",
+  "details": [
+   "VolgoTap publishes TileCreek (com.volgotap.tilecreek) for iPhone, iPad and Android. We do not operate cloud saves. Local data includes unlocked items and daily progress. Deleting the app removes its local data. Offloading it can keep that data. Device backups may restore it.",
+   "Unity Analytics receives installation and session identifiers, IP address, model, OS, app version and game activity such as level starts and wins. Player profiles and metrics may remain until deletion. Separate Unity engine diagnostics, if enabled, can include installation IDs and crash reports. Unity normally keeps personal diagnostic data for 90 days. AppMetrica uses installation, session, device, advertising and network data and the campaign level 3 completion event to measure acquisition. Yandex Direct may receive attributed installs and conversions.",
+   "Appodeal, its networks and measurement partners may process ad interactions and crash or performance reports for rewarded and interstitial ads. Networks vary by platform. Liftoff and its partners may use identifiers to measure and, where permitted, target ads. IAB Open Measurement supports independent measurement. Where applicable in the EU, VolgoTap, BidMachine and Liftoff are independent controllers for their own processing. You can manage the advertising ID in Android settings. On iOS, denying tracking prevents access to the IDFA.",
+   "We use encrypted connections to service providers and restrict dashboard and support access. Partners must protect shared information to an equivalent standard. Withdrawing analytics consent stops new optional analytics collection. To request deletion of previously collected information, email us. We may need details to locate your data.",
+   "This website saves your language choice in this browser. Clear site data to reset it. GitHub Pages hosts the site and logs IP addresses for security."
+  ]
+ },
+ "ru": {
+  "language": "Язык",
+  "optOut": "Отказ от таргетированной рекламы",
+  "details": [
+   "VolgoTap выпускает TileCreek (com.volgotap.tilecreek) для iPhone, iPad и Android. На устройстве хранятся в том числе открытые предметы и прогресс ежедневных заданий. Удаление игры удаляет её локальные данные. При сгрузке приложения данные могут сохраниться. Их также можно восстановить из резервной копии устройства, если они в неё вошли. У VolgoTap нет собственного сервиса облачных сохранений.",
+   "Unity Analytics получает идентификаторы установки и сеанса, IP-адрес, модель устройства, версии операционной системы и игры, а также сведения об игровых событиях, например о начале и успешном прохождении уровня. Профиль игрока и связанные с ним показатели могут храниться до их удаления. Если включена отдельная служба диагностики Unity, её отчёты могут содержать идентификатор установки и сведения о сбоях. Срок хранения персональных данных диагностики в Unity обычно составляет 90 дней. Чтобы оценить, какие источники приводят игроков, AppMetrica использует данные об установке, сеансах, устройстве, рекламе и сети, а также событие прохождения третьего уровня кампании. Яндекс Директ может получать сведения об установках и конверсиях, связанных с рекламой.",
+   "Appodeal, рекламные сети и партнёры по измерению эффективности могут обрабатывать сведения о взаимодействии с рекламой, а также отчёты о сбоях или производительности при показе рекламы за вознаграждение и межстраничной рекламы. Набор сетей зависит от платформы. Liftoff и её партнёры могут использовать идентификаторы для оценки эффективности рекламы и, где это разрешено, для её таргетинга. IAB Open Measurement обеспечивает независимое измерение рекламы. Когда применимы нормы ЕС, VolgoTap, BidMachine и Liftoff выступают самостоятельными операторами персональных данных, каждый в отношении своей обработки. На Android рекламным идентификатором можно управлять в настройках устройства. На iOS отказ от отслеживания блокирует доступ к рекламному идентификатору IDFA.",
+   "Мы передаём данные поставщикам услуг по зашифрованным соединениям и ограничиваем доступ к служебным панелям и обращениям в поддержку. Партнёры обязаны обеспечивать равноценную защиту переданных им сведений. Если отозвать согласие, сбор новых данных для необязательной аналитики прекратится. Чтобы запросить удаление ранее собранных данных, напиши нам по электронной почте. Мы можем уточнить сведения, необходимые для поиска твоих данных.",
+   "Сайт запоминает выбранный язык в этом браузере. Чтобы сбросить выбор, очисти данные сайта. Сайт размещён на GitHub Pages. Для обеспечения безопасности сервис записывает IP-адреса посетителей."
+  ]
+ },
+ "de-DE": {
+  "language": "Sprache",
+  "optOut": "Zielgerichteter Werbung widersprechen",
+  "details": [
+   "VolgoTap veröffentlicht TileCreek (com.volgotap.tilecreek) für iPhone, iPad und Android. Wir bieten keine Cloud-Spielstände an. Zu den lokalen Daten gehören freigeschaltete Gegenstände und der Fortschritt bei den Tagesaufgaben. Wenn du die App löschst, werden ihre lokalen Daten gelöscht. Beim Auslagern der App können sie erhalten bleiben. Ein Gerätebackup kann sie wiederherstellen.",
+   "Unity Analytics erhält Installations- und Sitzungskennungen, IP-Adresse, Gerätemodell, Betriebssystem, App-Version und Angaben zum Spielverlauf, etwa wann du ein Level beginnst oder gewinnst. Spielerprofile und Kennzahlen können bis zur Löschung gespeichert bleiben. Die separate Diagnose der Unity-Engine kann, sofern sie aktiviert ist, Installationskennungen und Absturzberichte erfassen. Unity speichert personenbezogene Diagnosedaten in der Regel 90 Tage. AppMetrica nutzt Installations-, Sitzungs-, Geräte-, Werbe- und Netzwerkdaten sowie das Ereignis zum Abschluss von Level 3 der Kampagne, um die Gewinnung neuer Spieler zu messen. Yandex Direct kann Daten zu Installationen und Conversions erhalten, die einer Anzeige zugeordnet wurden.",
+   "Appodeal, seine Werbenetzwerke und Messpartner können für Werbung mit Belohnung und für Anzeigen in Spielpausen Daten über Interaktionen mit Anzeigen sowie Absturz- oder Leistungsberichte verarbeiten. Welche Netzwerke zum Einsatz kommen, hängt von der Plattform ab. Liftoff und seine Partner können Kennungen zur Messung von Werbung und, soweit zulässig, zur gezielten Ausspielung nutzen. IAB Open Measurement unterstützt unabhängige Messungen. Soweit das EU-Datenschutzrecht anwendbar ist, sind VolgoTap, BidMachine und Liftoff für ihre jeweilige Verarbeitung eigenständig verantwortlich. Unter Android kannst du die Werbe-ID in den Einstellungen verwalten. Wenn du Tracking unter iOS ablehnst, ist kein Zugriff auf die IDFA möglich.",
+   "Wir nutzen verschlüsselte Verbindungen zu unseren Dienstleistern und beschränken den Zugriff auf Verwaltungsoberflächen und Supportanfragen. Partner müssen die weitergegebenen Informationen gleichwertig schützen. Widerrufst du deine Einwilligung in die Analyse, endet die Erhebung neuer freiwilliger Analysedaten. Die Löschung bereits erhobener Daten kannst du separat per E-Mail bei uns beantragen. Wir benötigen gegebenenfalls weitere Angaben, um deine Daten zu finden.",
+   "Diese Website speichert deine Sprachwahl im verwendeten Browser. Lösche die Websitedaten, um die Auswahl zurückzusetzen. Der Hostinganbieter GitHub Pages protokolliert IP-Adressen zu Sicherheitszwecken."
+  ]
+ },
+ "fr-FR": {
+  "language": "Langue",
+  "optOut": "Refuser la publicité ciblée",
+  "details": [
+   "VolgoTap publie TileCreek (com.volgotap.tilecreek) sur iPhone, iPad et Android. Nous ne proposons pas de sauvegarde du jeu dans le cloud. Les données locales comprennent les objets débloqués et la progression dans les défis du jour. Supprimer l’application efface ses données locales. Si vous désinstallez l’application en choisissant de conserver ses données, celles-ci peuvent rester sur l’appareil. Une sauvegarde de l’appareil peut les restaurer.",
+   "Unity Analytics reçoit les identifiants d’installation et de session, l’adresse IP, le modèle de l’appareil, le système d’exploitation, la version de l’application et des informations sur le déroulement du jeu, par exemple le début d’un niveau ou une victoire. Les profils des joueurs et les indicateurs associés peuvent être conservés jusqu’à leur suppression. Lorsqu’il est activé, le service de diagnostic distinct du moteur Unity peut recueillir des identifiants d’installation et des rapports de plantage. Unity conserve en général les données personnelles de diagnostic pendant 90 jours. AppMetrica utilise des données relatives à l’installation, aux sessions, à l’appareil, à la publicité et au réseau, ainsi que l’événement signalant la réussite du niveau 3 de la campagne, pour mesurer l’acquisition de joueurs. Yandex Direct peut recevoir les installations et conversions attribuées à des publicités.",
+   "Appodeal, ses réseaux publicitaires et ses partenaires de mesure peuvent traiter les interactions avec les annonces et les rapports de plantage ou de performance pour les publicités avec récompense et les publicités interstitielles. Les réseaux varient selon la plateforme. Liftoff et ses partenaires peuvent utiliser des identifiants pour mesurer les publicités et, lorsque cela est autorisé, les cibler. IAB Open Measurement permet une mesure indépendante. Lorsque le droit de l’Union européenne s’applique, VolgoTap, BidMachine et Liftoff agissent chacun en qualité de responsable de traitement indépendant pour ses propres traitements. Vous pouvez gérer l’identifiant publicitaire dans les paramètres Android. Sous iOS, le refus du suivi empêche l’accès à l’IDFA.",
+   "Nous utilisons des connexions chiffrées avec nos prestataires et limitons l’accès aux tableaux de bord et aux demandes d’assistance. Nos partenaires doivent assurer une protection équivalente des informations qui leur sont communiquées. Le retrait de votre consentement met fin à la collecte de nouvelles données d’analyse facultatives. Pour demander la suppression des informations déjà recueillies, écrivez-nous séparément par e-mail. Nous pourrons avoir besoin de précisions pour retrouver vos données.",
+   "Ce site enregistre votre choix de langue dans le navigateur que vous utilisez. Effacez les données du site pour réinitialiser ce choix. GitHub Pages héberge le site et consigne les adresses IP à des fins de sécurité."
+  ]
+ },
+ "es-ES": {
+  "language": "Idioma",
+  "optOut": "Rechazar la publicidad dirigida",
+  "details": [
+   "VolgoTap publica TileCreek (com.volgotap.tilecreek) para iPhone, iPad y Android. No ofrecemos partidas guardadas en la nube. Los datos locales incluyen los objetos desbloqueados y el progreso en los retos diarios. Al eliminar la aplicación, se borran sus datos locales. Si la desinstalas conservando los datos, estos pueden permanecer en el dispositivo. Las copias de seguridad del dispositivo pueden restaurarlos.",
+   "Unity Analytics recibe los identificadores de instalación y de sesión, la dirección IP, el modelo del dispositivo, el sistema operativo, la versión de la aplicación y datos de actividad en el juego, como el inicio de un nivel o una victoria. Los perfiles de los jugadores y sus métricas pueden conservarse hasta que se eliminen. Si se activan los diagnósticos del motor Unity, que funcionan por separado, pueden incluir identificadores de instalación e informes de cierres inesperados. Unity suele conservar los datos personales de diagnóstico durante 90 días. AppMetrica utiliza datos de instalación, sesión, dispositivo, publicidad y red, así como el evento que indica que se ha completado el nivel 3 de la campaña, para medir la captación de jugadores. Yandex Direct puede recibir datos de instalaciones y conversiones atribuidas a anuncios.",
+   "Appodeal, sus redes publicitarias y sus socios de medición pueden tratar datos de interacción con anuncios e informes sobre cierres inesperados o rendimiento en relación con los anuncios con recompensa e intersticiales. Las redes varían según la plataforma. Liftoff y sus socios pueden utilizar identificadores para medir los anuncios y, cuando esté permitido, dirigirlos a públicos concretos. IAB Open Measurement permite la medición independiente. Cuando resulte aplicable la normativa de la UE, VolgoTap, BidMachine y Liftoff actúan como responsables independientes de sus respectivos tratamientos de datos. Puedes gestionar el identificador de publicidad en los ajustes de Android. En iOS, denegar el rastreo impide acceder al IDFA.",
+   "Utilizamos conexiones cifradas con nuestros proveedores de servicios y restringimos el acceso a los paneles de control y a las consultas de asistencia. Los socios deben ofrecer una protección equivalente a la información que se comparte con ellos. Si retiras el consentimiento para el análisis, dejaremos de recopilar nuevos datos de análisis opcionales. Para solicitar que eliminemos la información recopilada anteriormente, envíanos una solicitud por separado por correo electrónico. Es posible que necesitemos más detalles para localizar tus datos.",
+   "Este sitio guarda tu elección de idioma en el navegador que estás usando. Borra los datos del sitio para restablecerla. GitHub Pages aloja el sitio y registra direcciones IP por motivos de seguridad."
+  ]
+ },
+ "es-MX": {
+  "language": "Idioma",
+  "optOut": "Rechazar la publicidad dirigida",
+  "details": [
+   "VolgoTap publica TileCreek (com.volgotap.tilecreek) para iPhone, iPad y Android. No ofrecemos guardado del juego en la nube. Los datos locales incluyen los objetos desbloqueados y el progreso en los desafíos diarios. Al eliminar la aplicación, se borran sus datos locales. Si la desinstalas conservando los datos, estos pueden permanecer en el dispositivo. Las copias de seguridad del dispositivo pueden restaurarlos.",
+   "Unity Analytics recibe los identificadores de instalación y de sesión, la dirección IP, el modelo del dispositivo, el sistema operativo, la versión de la aplicación y datos de actividad en el juego, como el inicio de un nivel o una victoria. Los perfiles de los jugadores y sus métricas pueden conservarse hasta que se eliminen. Si se activan los diagnósticos del motor Unity, que funcionan por separado, pueden incluir identificadores de instalación e informes de cierres inesperados. Unity suele conservar los datos personales de diagnóstico durante 90 días. AppMetrica utiliza datos de instalación, sesión, dispositivo, publicidad y red, así como el evento que indica que se ha completado el nivel 3 de la campaña, para medir la adquisición de jugadores. Yandex Direct puede recibir datos de instalaciones y conversiones atribuidas a anuncios.",
+   "Appodeal, sus redes publicitarias y sus socios de medición pueden tratar datos de interacción con anuncios e informes sobre cierres inesperados o rendimiento en relación con los anuncios con recompensa e intersticiales. Las redes varían según la plataforma. Liftoff y sus socios pueden utilizar identificadores para medir los anuncios y, cuando esté permitido, dirigirlos a públicos concretos. IAB Open Measurement permite la medición independiente. Cuando resulte aplicable la normativa de la UE, VolgoTap, BidMachine y Liftoff actúan como responsables independientes de sus respectivos tratamientos de datos. Puedes administrar el identificador de publicidad en la configuración de Android. En iOS, denegar el rastreo impide acceder al IDFA.",
+   "Utilizamos conexiones cifradas con nuestros proveedores de servicios y restringimos el acceso a los paneles de control y a las consultas de soporte. Los socios deben ofrecer una protección equivalente a la información que se comparte con ellos. Si retiras el consentimiento para el análisis, dejaremos de recopilar nuevos datos de análisis opcionales. Para solicitar que eliminemos la información recopilada con anterioridad, envíanos una solicitud por separado por correo electrónico. Es posible que necesitemos más detalles para localizar tus datos.",
+   "Este sitio guarda tu elección de idioma en el navegador que estás usando. Borra los datos del sitio para restablecerla. GitHub Pages aloja el sitio y registra direcciones IP por motivos de seguridad."
+  ]
+ },
+ "pt-BR": {
+  "language": "Idioma",
+  "optOut": "Recusar publicidade direcionada",
+  "details": [
+   "A VolgoTap publica o TileCreek (com.volgotap.tilecreek) para iPhone, iPad e Android. Não oferecemos salvamento do jogo na nuvem. Os dados locais incluem os itens desbloqueados e o progresso nos desafios diários. Excluir o aplicativo apaga seus dados locais. Remover o aplicativo com a opção de manter os dados pode preservá-los. Um backup do aparelho pode restaurá-los.",
+   "O Unity Analytics recebe identificadores de instalação e sessão, endereço IP, modelo do aparelho, sistema operacional, versão do aplicativo e informações sobre a atividade no jogo, como o início de uma fase ou uma vitória. Os perfis de jogadores e as métricas podem ser mantidos até sua exclusão. O diagnóstico do motor Unity funciona separadamente e, se estiver ativado, pode incluir identificadores de instalação e relatórios de falhas. A Unity normalmente mantém dados pessoais de diagnóstico por 90 dias. O AppMetrica usa dados de instalação, sessão, aparelho, publicidade e rede, além do evento que registra a conclusão da fase 3 da campanha, para medir a aquisição de jogadores. O Yandex Direct pode receber dados de instalações e conversões atribuídas a anúncios.",
+   "A Appodeal, suas redes de anúncios e seus parceiros de medição podem tratar dados sobre interações com anúncios e relatórios de falhas ou desempenho relativos a anúncios premiados e intersticiais. As redes variam conforme a plataforma. A Liftoff e seus parceiros podem usar identificadores para medir o desempenho dos anúncios e, quando permitido, direcioná-los a públicos específicos. O IAB Open Measurement permite a medição independente. Quando a legislação de proteção de dados da União Europeia for aplicável, VolgoTap, BidMachine e Liftoff atuam como controladoras independentes dos dados que cada uma trata. Você pode gerenciar o identificador de publicidade nas configurações do Android. No iOS, recusar o rastreamento impede o acesso ao IDFA.",
+   "Usamos conexões criptografadas com os prestadores de serviços e limitamos o acesso aos painéis de controle e às solicitações de suporte. Os parceiros devem oferecer proteção equivalente às informações compartilhadas. A revogação do consentimento para análise interrompe a coleta de novos dados de análise opcionais. Para solicitar a exclusão de informações já coletadas, envie um pedido separado por e-mail. Podemos precisar de mais detalhes para localizar seus dados.",
+   "Este site salva o idioma escolhido no navegador que você está usando. Para redefinir a escolha, limpe os dados do site. O GitHub Pages hospeda o site e registra endereços IP para fins de segurança."
+  ]
+ },
+ "pl": {
+  "language": "Język",
+  "optOut": "Zrezygnuj z reklam kierowanych",
+  "details": [
+   "VolgoTap wydaje TileCreek (com.volgotap.tilecreek) na iPhone’a, iPada i urządzenia z Androidem. Nie zapisujemy stanu gry w chmurze. Dane lokalne obejmują odblokowane przedmioty i postępy w codziennych wyzwaniach. Usunięcie aplikacji usuwa jej lokalne dane. Odinstalowanie jej z zachowaniem danych może pozostawić je na urządzeniu. Kopia zapasowa urządzenia może je przywrócić.",
+   "Unity Analytics otrzymuje identyfikatory instalacji i sesji, adres IP, model urządzenia, system operacyjny, wersję aplikacji oraz dane o aktywności w grze, takie jak rozpoczęcie poziomu lub wygrana. Profile graczy i wskaźniki mogą być przechowywane do czasu ich usunięcia. Osobna funkcja diagnostyczna silnika Unity, jeśli jest włączona, może zbierać identyfikatory instalacji i raporty o awariach. Unity zazwyczaj przechowuje dane osobowe z diagnostyki przez 90 dni. AppMetrica wykorzystuje dane dotyczące instalacji, sesji, urządzenia, reklam i sieci oraz zdarzenie ukończenia poziomu 3 kampanii, aby mierzyć skuteczność pozyskiwania graczy. Yandex Direct może otrzymywać dane o instalacjach i konwersjach przypisanych reklamom.",
+   "Appodeal, jego sieci reklamowe i partnerzy pomiarowi mogą przetwarzać dane o interakcjach z reklamami oraz raporty o awariach lub wydajności w związku z reklamami z nagrodą i reklamami pełnoekranowymi wyświetlanymi w przerwach. Zestaw sieci zależy od platformy. Liftoff i jego partnerzy mogą używać identyfikatorów do pomiaru reklam oraz, tam, gdzie jest to dozwolone, do kierowania ich do określonych odbiorców. IAB Open Measurement umożliwia niezależny pomiar. Gdy zastosowanie ma unijne prawo ochrony danych, VolgoTap, BidMachine i Liftoff są niezależnymi administratorami w zakresie danych przetwarzanych przez każdy z tych podmiotów. Identyfikatorem reklamowym możesz zarządzać w ustawieniach Androida. W iOS odmowa zgody na śledzenie uniemożliwia dostęp do IDFA.",
+   "Korzystamy z szyfrowanych połączeń z usługodawcami i ograniczamy dostęp do paneli administracyjnych oraz zgłoszeń do pomocy technicznej. Partnerzy muszą zapewnić równoważną ochronę przekazywanych im informacji. Wycofanie zgody na analitykę zatrzymuje zbieranie nowych danych na potrzeby opcjonalnych analiz. Aby usunąć informacje zebrane wcześniej, wyślij nam osobną prośbę e-mailem. Możemy potrzebować dodatkowych informacji, aby odnaleźć Twoje dane.",
+   "Ta witryna zapamiętuje wybrany język w tej przeglądarce. Aby zresetować wybór, wyczyść dane witryny. Witrynę obsługuje GitHub Pages, który rejestruje adresy IP w celach bezpieczeństwa."
+  ]
+ },
+ "tr": {
+  "language": "Dil",
+  "optOut": "Hedefli reklamları reddet",
+  "details": [
+   "VolgoTap, TileCreek’i (com.volgotap.tilecreek) iPhone, iPad ve Android için yayımlar. Buluta oyun kaydı hizmeti sunmuyoruz. Yerel veriler, açtığın öğeleri ve günlük görevdeki ilerlemeni içerir. Uygulamayı silmek yerel verilerini de siler. Uygulamayı verilerini saklayarak kaldırırsan bu veriler cihazda kalabilir. Cihaz yedekleri verileri geri yükleyebilir.",
+   "Unity Analytics; kurulum ve oturum kimliklerini, IP adresini, cihaz modelini, işletim sistemini, uygulama sürümünü ve bölüme başlama veya bölümü kazanma gibi oyun etkinliklerini alır. Oyuncu profilleri ve ölçümler silinene kadar saklanabilir. Unity oyun motorunun ayrı tanılama özelliği etkinse kurulum kimlikleri ve çökme raporları içerebilir. Unity, kişisel tanılama verilerini normalde 90 gün saklar. AppMetrica, oyuncu kazanımını ölçmek için kurulum, oturum, cihaz, reklam ve ağ verilerini ve ana oyunda 3. bölümün tamamlanması olayını kullanır. Reklamlarla ilişkilendirilen kurulum ve dönüşüm bilgileri Yandex Direct’e iletilebilir.",
+   "Appodeal, reklam ağları ve ölçüm ortakları, ödüllü reklamlar ve geçiş reklamları için reklam etkileşimlerini ve çökme veya performans raporlarını işleyebilir. Ağlar platforma göre değişir. Liftoff ve ortakları, tanımlayıcıları reklamları ölçmek ve izin verilen yerlerde reklam hedeflemesi yapmak için kullanabilir. IAB Open Measurement bağımsız ölçümü destekler. Avrupa Birliği’nde ilgili hükümlerin geçerli olduğu durumlarda VolgoTap, BidMachine ve Liftoff, her biri kendi veri işleme faaliyetleri bakımından bağımsız veri sorumlusudur. Reklam kimliğini Android ayarlarından yönetebilirsin. iOS’te takip izni vermemen IDFA’ya erişimi engeller.",
+   "Hizmet sağlayıcılarla şifreli bağlantılar kurar, yönetim panellerine ve destek sistemlerine erişimi sınırlarız. Ortaklarımız paylaşılan bilgileri eşdeğer bir standartta korumak zorundadır. Analiz iznini geri çektiğinde isteğe bağlı analiz için yeni veri toplanması durur. Daha önce toplanmış bilgilerin silinmesi için bize ayrıca e-posta gönderebilirsin. Verilerini bulmak için senden bazı ayrıntılar istememiz gerekebilir.",
+   "Bu site, dil seçimini bu tarayıcıya kaydeder. Seçimi sıfırlamak için site verilerini temizle. Siteyi barındıran GitHub Pages güvenlik amacıyla IP adreslerini kaydeder."
+  ]
+ },
+ "ja": {
+  "language": "言語",
+  "optOut": "ターゲティング広告を拒否する",
+  "details": [
+   "VolgoTap は、iPhone、iPad、Android 向けに TileCreek（com.volgotap.tilecreek）を配信しています。クラウドセーブは提供していません。端末に保存されるデータには、解放したアイテムやデイリーチャレンジの進行状況が含まれます。アプリを削除すると、端末上のアプリのデータも削除されます。「アプリを取り除く」操作ではデータが残る場合があります。また、端末のバックアップからデータが復元される場合があります。",
+   "Unity Analytics は、インストールとセッションの識別子、IP アドレス、端末の機種、OS、アプリのバージョン、レベルの開始やクリアなどのプレイ情報を受け取ります。プレイヤーのプロフィールや指標は、削除されるまで保持される場合があります。これとは別に、Unity エンジンの診断機能が有効な場合、診断データにインストール ID やクラッシュレポートが含まれることがあります。Unity は通常、個人に関する診断データを90日間保持します。AppMetrica は、インストール、セッション、端末、広告、ネットワークのデータと、キャンペーンモードのレベル3をクリアしたことを示すイベントを使って、プレイヤー獲得の効果を測定します。広告の成果として計上されたインストールやコンバージョンの情報が Yandex Direct に送られる場合があります。",
+   "Appodeal とその広告ネットワークおよび測定パートナーは、リワード広告とインタースティシャル広告について、広告への反応や、クラッシュまたはパフォーマンスに関するレポートを処理する場合があります。利用するネットワークはプラットフォームによって異なります。Liftoff とそのパートナーは、広告効果の測定に識別子を使用する場合があり、許可されている場合はターゲティングにも使用することがあります。IAB Open Measurement は、独立した第三者による測定を支援します。EU で該当する場合、VolgoTap、BidMachine、Liftoff は、それぞれが行うデータ処理について独立した管理者となります。Android の広告 ID は端末の設定で管理できます。iOS でトラッキングを拒否すると、IDFA へのアクセスはできなくなります。",
+   "当社はサービス提供事業者との通信を暗号化し、管理画面やサポートシステムへのアクセスを制限しています。パートナーには、共有した情報を同等の基準で保護する義務があります。分析への同意を撤回すると、任意の分析のための新たなデータ収集は停止します。すでに収集された情報の削除をご希望の場合は、別途メールでご連絡ください。対象データを特定するため、追加情報をお願いする場合があります。",
+   "このサイトでは、選択した言語をお使いのブラウザに保存します。選択をリセットするには、サイトデータを消去してください。このサイトのホスティングを行う GitHub Pages は、セキュリティのために IP アドレスを記録します。"
+  ]
+ },
+ "ko": {
+  "language": "언어",
+  "optOut": "타기팅 광고 거부",
+  "details": [
+   "VolgoTap은 iPhone, iPad 및 Android용 TileCreek(com.volgotap.tilecreek)을 배포합니다. 클라우드 저장 서비스는 제공하지 않습니다. 기기에 저장되는 데이터에는 잠금 해제한 아이템과 일일 도전 진행 상황이 포함됩니다. 앱을 삭제하면 앱의 로컬 데이터도 삭제됩니다. 데이터를 유지하는 방식으로 앱을 정리하면 기기에 데이터가 남을 수 있습니다. 기기 백업으로 데이터가 복원될 수도 있습니다.",
+   "Unity Analytics는 설치 및 세션 식별자, IP 주소, 기기 모델, 운영체제, 앱 버전, 레벨 시작 및 클리어 등의 게임 활동 정보를 받습니다. 플레이어 프로필과 지표는 삭제될 때까지 보관될 수 있습니다. 이와 별개로 Unity 엔진의 진단 기능이 활성화되어 있으면 설치 ID와 비정상 종료 보고서가 진단 데이터에 포함될 수 있습니다. Unity는 일반적으로 진단 데이터 중 개인정보를 90일 동안 보관합니다. AppMetrica는 설치, 세션, 기기, 광고 및 네트워크 데이터와 캠페인 모드의 레벨 3 완료 이벤트를 사용해 신규 플레이어 유입 성과를 측정합니다. 각 광고의 성과로 집계된 설치 및 전환 정보가 Yandex Direct에 전달될 수 있습니다.",
+   "Appodeal과 그 광고 네트워크 및 측정 파트너는 보상형 광고와 전면 광고에 대한 이용자의 반응, 비정상 종료 또는 성능 보고서를 처리할 수 있습니다. 광고 네트워크는 플랫폼에 따라 다릅니다. Liftoff와 그 파트너는 식별자를 광고 효과 측정에 사용할 수 있으며, 허용되는 경우에는 광고 타기팅에도 사용할 수 있습니다. IAB Open Measurement는 독립적인 광고 측정을 지원합니다. 유럽연합에서 관련 규정이 적용되는 경우 VolgoTap, BidMachine 및 Liftoff는 각자 수행하는 데이터 처리에 대해 독립적인 개인정보처리자입니다. Android 설정에서 광고 ID를 관리할 수 있습니다. iOS에서 추적을 거부하면 IDFA에 접근할 수 없습니다.",
+   "당사는 서비스 제공업체와 암호화된 연결을 사용하고 대시보드와 고객 지원 시스템에 대한 접근을 제한합니다. 파트너는 공유받은 정보를 동등한 기준으로 보호해야 합니다. 분석 동의를 철회하면 선택적 분석을 위한 새로운 데이터 수집이 중단됩니다. 이미 수집된 정보의 삭제를 원하시면 별도로 이메일을 보내 주세요. 해당 데이터를 찾기 위해 추가 정보가 필요할 수 있습니다.",
+   "이 웹사이트는 선택한 언어를 현재 브라우저에 저장합니다. 언어 선택을 초기화하려면 사이트 데이터를 지워 주세요. 이 사이트를 호스팅하는 GitHub Pages는 보안을 위해 IP 주소를 기록합니다."
+  ]
+ },
+ "zh-Hans": {
+  "language": "语言",
+  "optOut": "退出定向广告",
+  "details": [
+   "VolgoTap 面向 iPhone、iPad 和 Android 设备发行 TileCreek（com.volgotap.tilecreek）。我们不提供云存档服务。本地数据包括已解锁的物品和每日挑战进度。删除应用会移除它在设备上的本地数据。如果选择卸载应用并保留其数据，数据可能仍留在设备上。设备备份也可能恢复这些数据。",
+   "Unity Analytics 会接收安装和会话标识符、IP 地址、设备型号、操作系统、应用版本，以及开始或通过关卡等游戏活动信息。玩家资料和统计指标可能一直保留到被删除为止。如果启用 Unity 引擎单独提供的诊断功能，诊断数据可能包含安装标识符和崩溃报告。Unity 通常将诊断中的个人数据保留 90 天。AppMetrica 使用安装、会话、设备、广告和网络数据，以及完成战役模式第 3 关的事件，来衡量获取新玩家的效果。Yandex Direct 可能收到归因于广告的安装和转化数据。",
+   "对于激励广告和插屏广告，Appodeal、其广告网络及衡量合作伙伴可能会处理与广告互动有关的数据，以及崩溃或性能报告。不同平台使用的广告网络可能不同。Liftoff 及其合作伙伴可能使用标识符衡量广告效果，并在获准时用于定向投放。IAB Open Measurement 支持独立的广告衡量。在欧盟，凡相关规定适用，VolgoTap、BidMachine 和 Liftoff 均为独立的数据控制者，各自对自身的数据处理活动负责。你可以在 Android 设置中管理广告标识符。在 iOS 上，拒绝跟踪会阻止对 IDFA 的访问。",
+   "我们通过加密连接与服务提供商传输数据，并限制对管理面板和客服系统的访问。合作伙伴必须按照同等标准保护共享的信息。撤回分析同意后，我们会停止为可选分析收集新数据。若要删除此前收集的信息，请另行通过电子邮件向我们提出请求。我们可能需要更多信息来找到你的数据。",
+   "本网站会在当前浏览器中保存你的语言选择。清除网站数据即可重置这一选择。本网站由 GitHub Pages 托管，该服务出于安全目的记录 IP 地址。"
+  ]
+ },
+ "zh-Hant": {
+  "language": "語言",
+  "optOut": "退出定向廣告",
+  "details": [
+   "VolgoTap 為 iPhone、iPad 和 Android 裝置發行 TileCreek（com.volgotap.tilecreek）。我們不提供雲端存檔服務。本機資料包括已解鎖的物品和每日挑戰進度。刪除 App 也會移除其本機資料。如果選擇卸載 App 並保留其資料，資料可能仍會留在裝置上。裝置備份也可能還原這些資料。",
+   "Unity Analytics 會接收安裝和工作階段識別碼、IP 位址、裝置型號、作業系統、App 版本，以及開始關卡或過關等遊戲活動資訊。玩家個人檔案和統計指標可能會保留到刪除為止。如果啟用 Unity 引擎另外提供的診斷功能，診斷資料可能包含安裝識別碼和當機報告。Unity 通常會將診斷資料中的個人資料保留 90 天。AppMetrica 使用安裝、工作階段、裝置、廣告和網路資料，以及完成戰役模式第 3 關的事件，衡量吸引新玩家的成效。Yandex Direct 可能會收到歸因於廣告的安裝和轉換資料。",
+   "針對獎勵式廣告和插頁式廣告，Appodeal、其廣告聯播網和成效評估合作夥伴可能會處理廣告互動資料，以及當機或效能報告。使用的廣告聯播網因平台而異。Liftoff 及其合作夥伴可能會使用識別碼衡量廣告成效，並在獲准時用於投放定向廣告。IAB Open Measurement 支援獨立的廣告成效評估。在歐盟境內，如相關規定適用，VolgoTap、BidMachine 和 Liftoff 各自是獨立的資料控管者，分別負責自身的資料處理活動。你可以在 Android 設定中管理廣告識別碼。在 iOS 上，拒絕追蹤便無法存取 IDFA。",
+   "我們透過加密連線與服務供應商傳輸資料，並限制管理後台與客服系統的存取權限。合作夥伴必須依同等標準保護與其分享的資訊。撤回分析同意後，我們會停止為選用分析蒐集新資料。如要刪除先前蒐集的資訊，請另行寄電子郵件向我們提出要求。我們可能需要更多資訊才能找到你的資料。",
+   "本網站會將你的語言選擇儲存在目前使用的瀏覽器中。清除網站資料即可重設這項選擇。本網站由 GitHub Pages 代管，該服務會基於安全目的記錄 IP 位址。"
+  ]
+ },
+ "en-GB": {
+  "language": "Language",
+  "optOut": "Opt out of targeted advertising",
+  "details": [
+   "VolgoTap publishes TileCreek (com.volgotap.tilecreek) for iPhone, iPad and Android. We do not operate cloud saves. Local data includes unlocked items and daily progress. Deleting the app removes its local data. Offloading it can keep that data. Device backups may restore it.",
+   "Unity Analytics receives installation and session identifiers, IP address, model, OS, app version and game activity such as level starts and wins. Player profiles and metrics may remain until deletion. Separate Unity engine diagnostics, if enabled, can include installation IDs and crash reports. Unity normally keeps personal diagnostic data for 90 days. AppMetrica uses installation, session, device, advertising and network data and the campaign level 3 completion event to measure acquisition. Yandex Direct may receive attributed installs and conversions.",
+   "Appodeal, its networks and measurement partners may process ad interactions and crash or performance reports for rewarded and interstitial ads. Networks vary by platform. Liftoff and its partners may use identifiers to measure and, where permitted, target ads. IAB Open Measurement supports independent measurement. Where applicable in the EU, VolgoTap, BidMachine and Liftoff are independent controllers for their own processing. You can manage the advertising ID in Android settings. On iOS, denying tracking prevents access to the IDFA.",
+   "We use encrypted connections to service providers and restrict dashboard and support access. Partners must protect shared information to an equivalent standard. Withdrawing analytics consent stops new optional analytics collection. To request deletion of previously collected information, email us. We may need details to locate your data.",
+   "This website saves your language choice in this browser. Clear site data to reset it. GitHub Pages hosts the site and logs IP addresses for security."
+  ]
+ },
+ "en-AU": {
+  "language": "Language",
+  "optOut": "Opt out of targeted advertising",
+  "details": [
+   "VolgoTap publishes TileCreek (com.volgotap.tilecreek) for iPhone, iPad and Android. We do not operate cloud saves. Local data includes unlocked items and daily progress. Deleting the app removes its local data. Offloading it can keep that data. Device backups may restore it.",
+   "Unity Analytics receives installation and session identifiers, IP address, model, OS, app version and game activity such as level starts and wins. Player profiles and metrics may remain until deletion. Separate Unity engine diagnostics, if enabled, can include installation IDs and crash reports. Unity normally keeps personal diagnostic data for 90 days. AppMetrica uses installation, session, device, advertising and network data and the campaign level 3 completion event to measure acquisition. Yandex Direct may receive attributed installs and conversions.",
+   "Appodeal, its networks and measurement partners may process ad interactions and crash or performance reports for rewarded and interstitial ads. Networks vary by platform. Liftoff and its partners may use identifiers to measure and, where permitted, target ads. IAB Open Measurement supports independent measurement. Where applicable in the EU, VolgoTap, BidMachine and Liftoff are independent controllers for their own processing. You can manage the advertising ID in Android settings. On iOS, denying tracking prevents access to the IDFA.",
+   "We use encrypted connections to service providers and restrict dashboard and support access. Partners must protect shared information to an equivalent standard. Withdrawing analytics consent stops new optional analytics collection. To request deletion of previously collected information, email us. We may need details to locate your data.",
+   "This website saves your language choice in this browser. Clear site data to reset it. GitHub Pages hosts the site and logs IP addresses for security."
+  ]
+ },
+ "en-CA": {
+  "language": "Language",
+  "optOut": "Opt out of targeted advertising",
+  "details": [
+   "VolgoTap publishes TileCreek (com.volgotap.tilecreek) for iPhone, iPad and Android. We do not operate cloud saves. Local data includes unlocked items and daily progress. Deleting the app removes its local data. Offloading it can keep that data. Device backups may restore it.",
+   "Unity Analytics receives installation and session identifiers, IP address, model, OS, app version and game activity such as level starts and wins. Player profiles and metrics may remain until deletion. Separate Unity engine diagnostics, if enabled, can include installation IDs and crash reports. Unity normally keeps personal diagnostic data for 90 days. AppMetrica uses installation, session, device, advertising and network data and the campaign level 3 completion event to measure acquisition. Yandex Direct may receive attributed installs and conversions.",
+   "Appodeal, its networks and measurement partners may process ad interactions and crash or performance reports for rewarded and interstitial ads. Networks vary by platform. Liftoff and its partners may use identifiers to measure and, where permitted, target ads. IAB Open Measurement supports independent measurement. Where applicable in the EU, VolgoTap, BidMachine and Liftoff are independent controllers for their own processing. You can manage the advertising ID in Android settings. On iOS, denying tracking prevents access to the IDFA.",
+   "We use encrypted connections to service providers and restrict dashboard and support access. Partners must protect shared information to an equivalent standard. Withdrawing analytics consent stops new optional analytics collection. To request deletion of previously collected information, email us. We may need details to locate your data.",
+   "This website saves your language choice in this browser. Clear site data to reset it. GitHub Pages hosts the site and logs IP addresses for security."
+  ]
+ },
+ "fr-CA": {
+  "language": "Langue",
+  "optOut": "Refuser la publicité ciblée",
+  "details": [
+   "VolgoTap publie TileCreek (com.volgotap.tilecreek) sur iPhone, iPad et Android. Nous ne proposons pas de sauvegarde du jeu dans le nuage. Les données locales comprennent les objets débloqués et la progression dans les défis du jour. Supprimer l’application efface ses données locales. Si vous désinstallez l’application en choisissant de conserver ses données, celles-ci peuvent rester sur l’appareil. Une sauvegarde de l’appareil peut les restaurer.",
+   "Unity Analytics reçoit les identifiants d’installation et de session, l’adresse IP, le modèle de l’appareil, le système d’exploitation, la version de l’application et des renseignements sur le déroulement du jeu, par exemple le début d’un niveau ou une victoire. Les profils des joueurs et les indicateurs associés peuvent être conservés jusqu’à leur suppression. Lorsqu’il est activé, le service de diagnostic distinct du moteur Unity peut recueillir des identifiants d’installation et des rapports de plantage. Unity conserve en général les renseignements personnels de diagnostic pendant 90 jours. AppMetrica utilise des données relatives à l’installation, aux sessions, à l’appareil, à la publicité et au réseau, ainsi que l’événement signalant la réussite du niveau 3 de la campagne, pour mesurer l’acquisition de joueurs. Yandex Direct peut recevoir les installations et conversions attribuées à des publicités.",
+   "Appodeal, ses réseaux publicitaires et ses partenaires de mesure peuvent traiter les interactions avec les annonces et les rapports de plantage ou de performance pour les publicités avec récompense et les publicités interstitielles. Les réseaux varient selon la plateforme. Liftoff et ses partenaires peuvent utiliser des identifiants pour mesurer les publicités et, lorsque cela est autorisé, les cibler. IAB Open Measurement permet une mesure indépendante. Lorsque le droit de l’Union européenne s’applique, VolgoTap, BidMachine et Liftoff agissent chacun en qualité de responsable de traitement indépendant pour ses propres traitements. Vous pouvez gérer l’identifiant publicitaire dans les paramètres Android. Sous iOS, le refus du suivi empêche l’accès à l’IDFA.",
+   "Nous utilisons des connexions chiffrées avec nos prestataires et limitons l’accès aux tableaux de bord et aux demandes de soutien. Nos partenaires doivent assurer une protection équivalente des renseignements qui leur sont communiqués. Le retrait de votre consentement met fin à la collecte de nouvelles données d’analyse facultatives. Pour demander la suppression des renseignements déjà recueillis, écrivez-nous séparément par courriel. Nous pourrons avoir besoin de précisions pour retrouver vos données.",
+   "Ce site enregistre votre choix de langue dans le navigateur que vous utilisez. Effacez les données du site pour réinitialiser ce choix. GitHub Pages héberge le site et consigne les adresses IP à des fins de sécurité."
+  ]
+ },
+ "pt-PT": {
+  "language": "Idioma",
+  "optOut": "Recusar publicidade direcionada",
+  "details": [
+   "A VolgoTap publica o TileCreek (com.volgotap.tilecreek) para iPhone, iPad e Android. Não guardamos partidas na nuvem. Os dados locais incluem os itens desbloqueados e o progresso nos desafios diários. Apagar a aplicação elimina os respetivos dados locais. Remover a aplicação com a opção de manter os dados pode preservá-los. Uma cópia de segurança do dispositivo pode restaurá-los.",
+   "O Unity Analytics recebe identificadores de instalação e de sessão, o endereço IP, o modelo do dispositivo, o sistema operativo, a versão da aplicação e dados sobre a atividade no jogo, como o início de um nível ou uma vitória. Os perfis de jogador e as métricas podem ser conservados até serem eliminados. O diagnóstico do motor Unity funciona em separado e, se estiver ativo, pode incluir identificadores de instalação e relatórios de falhas. A Unity conserva normalmente os dados pessoais de diagnóstico durante 90 dias. O AppMetrica utiliza dados de instalação, sessão, dispositivo, publicidade e rede, bem como o evento que assinala a conclusão do nível 3 da campanha, para medir a captação de jogadores. O Yandex Direct pode receber dados sobre instalações e conversões atribuídas a anúncios.",
+   "A Appodeal, as suas redes publicitárias e os seus parceiros de medição podem tratar dados sobre interações com anúncios e relatórios de falhas ou de desempenho relativos a anúncios com recompensa e a anúncios intersticiais. As redes variam consoante a plataforma. A Liftoff e os seus parceiros podem utilizar identificadores para medir os anúncios e, quando permitido, direcioná-los para públicos específicos. O IAB Open Measurement permite a medição independente. Quando se aplica a legislação da União Europeia em matéria de proteção de dados, a VolgoTap, a BidMachine e a Liftoff atuam como responsáveis independentes pelo tratamento de dados que cada uma realiza. Podes gerir o identificador de publicidade nas definições do Android. No iOS, recusar o seguimento impede o acesso ao IDFA.",
+   "Utilizamos ligações cifradas com os prestadores de serviços e restringimos o acesso aos painéis de gestão e aos pedidos de apoio. Os parceiros têm de garantir uma proteção equivalente das informações partilhadas. Se retirares o consentimento para a análise, a recolha de novos dados de análise facultativos é interrompida. Para pedires a eliminação de informações já recolhidas, envia-nos um pedido separado por correio eletrónico. Poderemos precisar de informações adicionais para localizar os teus dados.",
+   "Este site guarda a tua escolha de idioma no navegador que estás a utilizar. Apaga os dados do site para repor essa escolha. O GitHub Pages aloja o site e regista endereços IP por motivos de segurança."
+  ]
+ },
+ "it": {
+  "language": "Lingua",
+  "optOut": "Rifiuta la pubblicità mirata",
+  "details": [
+   "VolgoTap pubblica TileCreek (com.volgotap.tilecreek) per iPhone, iPad e Android. Non offriamo salvataggi nel cloud. I dati locali includono gli oggetti sbloccati e i progressi nelle sfide giornaliere. Eliminando l’app si cancellano anche i suoi dati locali. Rimuovere l’app mantenendone i dati può invece conservarli. Un backup del dispositivo può ripristinarli.",
+   "Unity Analytics riceve gli identificativi di installazione e di sessione, l’indirizzo IP, il modello del dispositivo, il sistema operativo, la versione dell’app e informazioni sull’attività di gioco, come l’inizio di un livello o una vittoria. I profili dei giocatori e le metriche possono essere conservati fino alla cancellazione. La diagnostica del motore Unity è separata e, se attiva, può includere identificativi di installazione e rapporti sugli arresti anomali. Unity conserva normalmente i dati personali di diagnostica per 90 giorni. Per misurare l’acquisizione dei giocatori, AppMetrica usa dati relativi a installazione, sessione, dispositivo, pubblicità e rete, oltre all’evento che segnala il completamento del livello 3 della campagna. Yandex Direct può ricevere dati sulle installazioni e sulle conversioni attribuite agli annunci.",
+   "Per gli annunci con ricompensa e gli annunci interstiziali, Appodeal, le sue reti pubblicitarie e i suoi partner di misurazione possono trattare dati sulle interazioni con gli annunci e rapporti sugli arresti anomali o sulle prestazioni. Le reti variano a seconda della piattaforma. Liftoff e i suoi partner possono usare identificativi per misurare gli annunci e, ove consentito, indirizzarli a un pubblico specifico. IAB Open Measurement consente misurazioni indipendenti. Ove sia applicabile la normativa dell’UE sulla protezione dei dati, VolgoTap, BidMachine e Liftoff agiscono come titolari autonomi per i trattamenti di rispettiva competenza. Puoi gestire l’identificativo pubblicitario nelle impostazioni di Android. Su iOS il rifiuto del tracciamento impedisce l’accesso all’IDFA.",
+   "Usiamo connessioni cifrate con i fornitori di servizi e limitiamo l’accesso ai pannelli di gestione e alle richieste di assistenza. I partner devono garantire una protezione equivalente per le informazioni condivise. La revoca del consenso all’analisi interrompe la raccolta di nuovi dati analitici facoltativi. Per chiedere la cancellazione delle informazioni già raccolte, inviaci una richiesta separata via e-mail. Potremmo aver bisogno di ulteriori dettagli per individuare i tuoi dati.",
+   "Questo sito memorizza la lingua scelta nel browser in uso. Per azzerare la scelta, cancella i dati del sito. Il sito è ospitato su GitHub Pages, che registra gli indirizzi IP per motivi di sicurezza."
+  ]
+ },
+ "nl-NL": {
+  "language": "Taal",
+  "optOut": "Afmelden voor gerichte advertenties",
+  "details": [
+   "VolgoTap brengt TileCreek (com.volgotap.tilecreek) uit voor iPhone, iPad en Android. We bieden geen opslag van spelvoortgang in de cloud. De lokale gegevens omvatten onder meer vrijgespeelde voorwerpen en je voortgang in dagelijkse uitdagingen. Als je de app verwijdert, worden de lokale gegevens gewist. Bij het opruimen van de app kunnen de lokale gegevens op je apparaat blijven staan. Een reservekopie van je apparaat kan ze terugzetten.",
+   "Unity Analytics ontvangt installatie- en sessie-ID’s, het IP-adres, het apparaatmodel, het besturingssysteem, de appversie en gegevens over je spelactiviteit, zoals het starten of winnen van een level. Spelersprofielen en meetgegevens kunnen bewaard blijven totdat ze worden verwijderd. De afzonderlijke diagnosefunctie van de Unity-engine kan, als die is ingeschakeld, installatie-ID’s en crashrapporten verzamelen. Unity bewaart persoonlijke diagnostische gegevens doorgaans 90 dagen. AppMetrica gebruikt installatie-, sessie-, apparaat-, advertentie- en netwerkgegevens, plus de melding dat level 3 van de campagne is voltooid, om te meten hoe nieuwe spelers het spel vinden. Yandex Direct kan gegevens ontvangen over installaties en conversies die aan advertenties zijn toegeschreven.",
+   "Voor advertenties met een beloning en interstitiële advertenties kunnen Appodeal, zijn advertentienetwerken en meetpartners gegevens over interacties met advertenties en rapporten over crashes of prestaties verwerken. De gebruikte netwerken verschillen per platform. Liftoff en zijn partners kunnen ID’s gebruiken om advertenties te meten en om ze, waar toegestaan, op doelgroepen te richten. IAB Open Measurement ondersteunt onafhankelijke metingen. Waar het EU-gegevensbeschermingsrecht van toepassing is, zijn VolgoTap, BidMachine en Liftoff elk zelfstandig verwerkingsverantwoordelijke voor hun eigen verwerking. Je kunt je advertentie-ID beheren in de Android-instellingen. Als je tracking weigert op iOS, is toegang tot de IDFA niet mogelijk.",
+   "We gebruiken versleutelde verbindingen met onze dienstverleners en beperken de toegang tot dashboards en ondersteuningsverzoeken. Partners moeten gedeelde gegevens een gelijkwaardig beschermingsniveau bieden. Als je je toestemming voor analyses intrekt, stopt de verzameling van nieuwe gegevens voor optionele analyses. Stuur ons een apart verzoek per e-mail als je eerder verzamelde gegevens wilt laten verwijderen. We hebben mogelijk meer informatie nodig om je gegevens te vinden.",
+   "Deze website onthoudt je taalkeuze in deze browser. Wis de sitegegevens om de keuze te resetten. GitHub Pages host de website en registreert IP-adressen voor beveiligingsdoeleinden."
+  ]
+ },
+ "uk": {
+  "language": "Мова",
+  "optOut": "Відмова від таргетованої реклами",
+  "details": [
+   "VolgoTap видає TileCreek (com.volgotap.tilecreek) для iPhone, iPad та Android. На пристрої зберігаються, зокрема, відкриті предмети й прогрес щоденних завдань. Видалення гри видаляє її локальні дані. Якщо вивантажити застосунок, дані можуть залишитися. Їх також можна відновити з резервної копії пристрою, якщо вони до неї потрапили. VolgoTap не має власного сервісу хмарного збереження.",
+   "Unity Analytics отримує ідентифікатори встановлення й сеансу, IP-адресу, модель пристрою, версії операційної системи та гри, а також відомості про дії в грі, наприклад про початок або успішне проходження рівня. Профілі гравців і пов’язані з ними показники можуть зберігатися до видалення. Якщо ввімкнено окрему діагностику Unity, звіти можуть містити ідентифікатори встановлення й відомості про збої. Unity зазвичай зберігає персональні дані діагностики протягом 90 днів. Для оцінювання джерел залучення гравців AppMetrica використовує дані про встановлення, сеанси, пристрій, рекламу й мережу та подію проходження третього рівня кампанії. Яндекс Директ може отримувати відомості про встановлення й конверсії, пов’язані з рекламою.",
+   "Appodeal, рекламні мережі та партнери з вимірювання ефективності можуть обробляти дані про взаємодію з рекламою, а також звіти про збої чи продуктивність під час показу реклами за винагороду й міжсторінкової реклами. Набір мереж залежить від платформи. Liftoff та її партнери можуть використовувати ідентифікатори для оцінювання ефективності реклами й, де це дозволено, для її таргетування. IAB Open Measurement дає змогу незалежно вимірювати показники реклами. Коли застосовуються норми ЄС, VolgoTap, BidMachine і Liftoff є самостійними контролерами персональних даних, кожен щодо власної обробки. На Android рекламним ідентифікатором можна керувати в налаштуваннях пристрою. На iOS відмова від відстеження блокує доступ до IDFA.",
+   "Ми передаємо дані постачальникам послуг через зашифровані з’єднання й обмежуємо доступ до службових панелей і звернень у підтримку. Партнери зобов’язані забезпечувати рівноцінний захист отриманих даних. Після відкликання згоди збирання нових даних для необов’язкової аналітики припиняється. Щоб попросити видалити раніше зібрані дані, напиши нам електронною поштою. Ми можемо уточнити відомості, потрібні для пошуку твоїх даних.",
+   "Сайт запам’ятовує вибрану мову в цьому браузері. Щоб скинути вибір, очисть дані сайту. Сайт розміщено на GitHub Pages. З міркувань безпеки цей сервіс записує IP-адреси відвідувачів."
+  ]
+ },
+ "ca": {
+  "language": "Llengua",
+  "optOut": "Rebutja la publicitat dirigida",
+  "details": [
+   "VolgoTap publica TileCreek (com.volgotap.tilecreek) per a iPhone, iPad i Android. No oferim desament de partides al núvol. Les dades locals inclouen els objectes desbloquejats i el progrés en els reptes diaris. Si elimines l’aplicació, se n’esborren les dades locals. Si la desinstal·les amb l’opció de conservar les dades, aquestes poden quedar al dispositiu. Una còpia de seguretat del dispositiu les pot restaurar.",
+   "Unity Analytics rep els identificadors d’instal·lació i de sessió, l’adreça IP, el model de dispositiu, el sistema operatiu, la versió de l’aplicació i dades de l’activitat al joc, com ara l’inici d’un nivell o una victòria. Els perfils dels jugadors i les mètriques es poden conservar fins que s’eliminin. El diagnòstic del motor Unity funciona per separat i, si està activat, pot incloure identificadors d’instal·lació i informes de tancaments inesperats. Unity sol conservar les dades personals de diagnòstic durant 90 dies. AppMetrica utilitza dades d’instal·lació, sessió, dispositiu, publicitat i xarxa, així com l’esdeveniment que indica que s’ha completat el nivell 3 de la campanya, per mesurar la captació de jugadors. Yandex Direct pot rebre dades d’instal·lacions i conversions atribuïdes a anuncis.",
+   "Per als anuncis amb recompensa i els anuncis intersticials, Appodeal, les seves xarxes publicitàries i els seus socis de mesurament poden tractar les interaccions amb els anuncis i els informes de tancaments inesperats o de rendiment. Les xarxes varien segons la plataforma. Liftoff i els seus socis poden utilitzar identificadors per mesurar el rendiment de la publicitat i, quan estigui permès, adreçar-la a públics concrets. IAB Open Measurement permet el mesurament independent. Quan sigui aplicable la normativa de la UE, VolgoTap, BidMachine i Liftoff actuen com a responsables independents dels tractaments de dades respectius. Pots gestionar l’identificador de publicitat a la configuració d’Android. A iOS, denegar el seguiment impedeix l’accés a l’IDFA.",
+   "Utilitzem connexions xifrades amb els proveïdors de serveis i restringim l’accés als taulers de control i a les sol·licituds d’assistència. Els socis han d’oferir una protecció equivalent a la informació compartida. Si retires el consentiment per a l’analítica, s’atura la recollida de noves dades per a les anàlisis opcionals. Per demanar que s’eliminin les dades ja recollides, envia’ns una sol·licitud separada per correu electrònic. Podem necessitar més informació per localitzar les teves dades.",
+   "Aquest web desa la llengua que has triat al navegador que estàs utilitzant. Esborra les dades del lloc per restablir la tria. GitHub Pages allotja el web i registra adreces IP per motius de seguretat."
+  ]
+ },
+ "cs": {
+  "language": "Jazyk",
+  "optOut": "Odmítnout cílenou reklamu",
+  "details": [
+   "VolgoTap vydává TileCreek (com.volgotap.tilecreek) pro iPhone, iPad a Android. Ukládání hry do cloudu nenabízíme. Místní data zahrnují odemčené předměty i postup v denních výzvách. Smazáním aplikace se smažou také její místní data. Při odložení aplikace mohou data v zařízení zůstat. Ze zálohy zařízení je lze obnovit.",
+   "Unity Analytics dostává identifikátory instalace a relace, IP adresu, model zařízení, operační systém, verzi aplikace a údaje o průběhu hry, například o zahájení úrovně nebo výhře. Hráčské profily a metriky mohou zůstat uložené až do smazání. Samostatná diagnostika herního enginu Unity může, pokud je zapnutá, zahrnovat identifikátory instalace a hlášení o pádech. Osobní údaje z diagnostiky Unity obvykle uchovává 90 dní. AppMetrica k měření získávání nových hráčů využívá údaje o instalaci, relaci, zařízení, reklamě a síti spolu s událostí dokončení 3. úrovně kampaně. Yandex Direct může dostávat údaje o instalacích a konverzích přiřazených k reklamám.",
+   "V souvislosti s reklamami za odměnu a reklamami zobrazovanými v přestávkách mohou Appodeal, jeho reklamní sítě a partneři pro měření zpracovávat údaje o interakcích s reklamami a hlášení o pádech či výkonu. Používané sítě se liší podle platformy. Liftoff a jeho partneři mohou používat identifikátory k měření reklamy a tam, kde je to povoleno, k jejímu cílení. IAB Open Measurement podporuje nezávislé měření. Pokud se uplatní právo EU na ochranu osobních údajů, vystupují VolgoTap, BidMachine a Liftoff jako samostatní správci, každý pro vlastní zpracování. Reklamní identifikátor můžeš spravovat v nastavení Androidu. Pokud v iOS odmítneš sledování, nebude možný přístup k IDFA.",
+   "Ke službám našich poskytovatelů se připojujeme šifrovaně. Omezujeme přístup ke správcovským rozhraním i k požadavkům zaslaným podpoře. Partneři musí předávaným informacím poskytovat rovnocennou ochranu. Pokud odvoláš souhlas s analýzou, přestaneme shromažďovat nové údaje pro volitelnou analytiku. O smazání dříve získaných informací nás požádej zvlášť e-mailem. K dohledání tvých údajů můžeme potřebovat další podrobnosti.",
+   "Tento web ukládá tvou volbu jazyka do tohoto prohlížeče. Pokud ji chceš zrušit, vymaž data webu. Web hostuje služba GitHub Pages, která z bezpečnostních důvodů zaznamenává IP adresy."
+  ]
+ },
+ "sk": {
+  "language": "Jazyk",
+  "optOut": "Odmietnuť cielenú reklamu",
+  "details": [
+   "VolgoTap vydáva TileCreek (com.volgotap.tilecreek) pre iPhone, iPad a Android. Ukladanie hry do cloudu neprevádzkujeme. Medzi miestne údaje patria odomknuté predmety aj postup v denných výzvach. Vymazaním aplikácie sa vymažú aj jej miestne údaje. Pri odinštalovaní aplikácie so zachovaním údajov môžu zostať v zariadení. Zo zálohy zariadenia sa môžu obnoviť.",
+   "Unity Analytics dostáva identifikátory inštalácie a relácie, IP adresu, model zariadenia, operačný systém, verziu aplikácie a údaje o priebehu hry, napríklad o začatí úrovne či výhre. Profily hráčov a metriky sa môžu uchovávať až do vymazania. Samostatná diagnostika herného enginu Unity môže zahŕňať identifikátory inštalácie a hlásenia o pádoch, ak je zapnutá. Unity bežne uchováva osobné údaje z diagnostiky 90 dní. Na meranie získavania nových hráčov používa AppMetrica údaje o inštalácii, relácii, zariadení, reklame a sieti, ako aj udalosť dokončenia 3. úrovne kampane. Yandex Direct môže dostávať údaje o inštaláciách a konverziách pripísaných reklamám.",
+   "Appodeal, jeho reklamné siete a partneri zabezpečujúci meranie môžu pri reklamách za odmenu a reklamách zobrazovaných počas prestávok spracúvať údaje o interakciách s reklamami a hlásenia o pádoch alebo výkone. Používané siete sa líšia podľa platformy. Liftoff a jeho partneri môžu používať identifikátory na meranie reklamy a tam, kde je to povolené, aj na jej cielenie. IAB Open Measurement podporuje nezávislé meranie. Ak sa uplatňuje právo EÚ na ochranu údajov, VolgoTap, BidMachine a Liftoff sú samostatnými prevádzkovateľmi, každý vo vzťahu k vlastnému spracúvaniu. Reklamný identifikátor môžeš spravovať v nastaveniach Androidu. Ak v iOS odmietneš sledovanie, prístup k IDFA nebude možný.",
+   "Pri spojení s poskytovateľmi služieb používame šifrovanie a obmedzujeme prístup k správcovským rozhraniam aj k žiadostiam zaslaným podpore. Partneri musia poskytnúť zdieľaným informáciám rovnocennú ochranu. Po odvolaní súhlasu s analytikou sa prestanú zhromažďovať nové údaje na účely voliteľnej analytiky. Ak chceš požiadať o vymazanie už zhromaždených informácií, pošli nám samostatnú žiadosť e-mailom. Na vyhľadanie tvojich údajov môžeme potrebovať ďalšie informácie.",
+   "Táto stránka uloží tvoju voľbu jazyka v tomto prehliadači. Ak ju chceš zrušiť, vymaž údaje stránky. Stránku hostí služba GitHub Pages, ktorá z bezpečnostných dôvodov zaznamenáva IP adresy."
+  ]
+ },
+ "hr": {
+  "language": "Jezik",
+  "optOut": "Isključivanje ciljanog oglašavanja",
+  "details": [
+   "VolgoTap izdaje TileCreek (com.volgotap.tilecreek) za iPhone, iPad i Android. Ne nudimo spremanje napretka u oblaku. Na uređaju se, među ostalim, čuvaju otključani predmeti i napredak u dnevnim izazovima. Brisanjem aplikacije brišu se njezini lokalni podaci. Ako ukloniš samo aplikaciju uz zadržavanje podataka, oni mogu ostati na uređaju. Podaci se mogu vratiti i iz sigurnosne kopije uređaja.",
+   "Unity Analytics prima identifikatore instalacije i sesije, IP adresu, model uređaja, verzije operacijskog sustava i igre te podatke o radnjama u igri, primjerice o pokretanju ili uspješnom završetku razine. Profili igrača i pokazatelji mogu se čuvati do brisanja. Zasebna dijagnostika sustava Unity, ako je uključena, može sadržavati identifikatore instalacije i izvješća o rušenju aplikacije. Unity obično čuva osobne dijagnostičke podatke 90 dana. AppMetrica mjeri kako igrači dolaze do igre na temelju podataka o instalaciji, sesiji, uređaju, oglašavanju i mreži te događaja koji označava završetak treće razine kampanje. Yandex Direct može primiti podatke o instalacijama i konverzijama pripisanima oglasima.",
+   "Appodeal, njegove oglasne mreže i partneri za mjerenje mogu obrađivati podatke o interakcijama s oglasima te izvješća o rušenju ili radu aplikacije pri prikazu nagradnih i međuprostornih oglasa. Mreže se razlikuju ovisno o platformi. Liftoff i njegovi partneri mogu upotrebljavati identifikatore za mjerenje učinka oglasa te za ciljano oglašavanje gdje je to dopušteno. IAB Open Measurement omogućuje neovisno mjerenje oglasa. Kad se primjenjuju propisi EU-a, VolgoTap, BidMachine i Liftoff zasebni su voditelji obrade, svatko za podatke koje sam obrađuje. Na Androidu možeš upravljati oglasnim identifikatorom u postavkama uređaja. Ako na iOS-u odbiješ praćenje, pristup identifikatoru IDFA je onemogućen.",
+   "Podatke pružateljima usluga prenosimo putem šifriranih veza i ograničavamo pristup upravljačkim pločama i porukama podršci. Partneri moraju osigurati jednaku razinu zaštite podataka koje primaju. Povlačenjem privole prestaje prikupljanje novih podataka za neobaveznu analitiku. Za brisanje prethodno prikupljenih podataka pošalji nam poruku e-poštom. Možemo zatražiti pojedinosti potrebne da pronađemo tvoje podatke.",
+   "Ova stranica pamti odabrani jezik u ovom pregledniku. Za poništavanje odabira izbriši podatke stranice. Stranicu ugošćuje GitHub Pages, koji radi sigurnosti bilježi IP adrese posjetitelja."
+  ]
+ },
+ "sl-SI": {
+  "language": "Jezik",
+  "optOut": "Odjava od ciljnega oglaševanja",
+  "details": [
+   "VolgoTap izdaja igro TileCreek (com.volgotap.tilecreek) za iPhone, iPad in Android. Shranjevanja napredka v oblaku ne ponujamo. V napravi se med drugim hranijo odklenjeni predmeti in napredek pri dnevnih izzivih. Če aplikacijo izbrišeš, se izbrišejo tudi njeni lokalni podatki. Če jo odstraniš z možnostjo ohranitve podatkov, lahko podatki ostanejo v napravi. Obnoviti jih je mogoče tudi iz varnostne kopije naprave.",
+   "Unity Analytics prejema identifikatorje namestitve in seje, naslov IP, model naprave, različici operacijskega sistema in igre ter podatke o igranju, kot sta začetek in uspešen zaključek stopnje. Profili igralcev in kazalniki se lahko hranijo do izbrisa. Če je ločena diagnostika pogona Unity vklopljena, lahko vključuje identifikatorje namestitve in poročila o sesutjih. Unity osebne diagnostične podatke običajno hrani 90 dni. AppMetrica meri, od kod prihajajo igralci, na podlagi podatkov o namestitvi, sejah, napravi, oglaševanju in omrežju ter dogodka ob dokončanju tretje stopnje kampanje. Yandex Direct lahko prejme podatke o namestitvah in konverzijah, pripisanih oglasom.",
+   "Appodeal, njegova oglasna omrežja in partnerji za merjenje lahko pri oglasih za nagrado in celozaslonskih vmesnih oglasih obdelujejo podatke o interakcijah z oglasi in poročila o sesutjih ali delovanju aplikacije. Nabor omrežij je odvisen od platforme. Liftoff in njegovi partnerji lahko uporabljajo identifikatorje za merjenje učinkovitosti oglasov in, kjer je dovoljeno, za ciljno oglaševanje. IAB Open Measurement omogoča neodvisno merjenje. Kadar se uporabljajo predpisi EU, so VolgoTap, BidMachine in Liftoff samostojni upravljavci osebnih podatkov, vsak za svojo obdelavo. V Androidu lahko oglaševalski identifikator upravljaš v nastavitvah naprave. Če v sistemu iOS ne dovoliš sledenja, je dostop do identifikatorja IDFA onemogočen.",
+   "Za prenos podatkov ponudnikom storitev uporabljamo šifrirane povezave. Dostop do nadzornih plošč in prošenj za podporo omejujemo. Partnerji morajo prejetim podatkom zagotoviti enakovredno varstvo. Če prekličeš privolitev, se zbiranje novih podatkov za neobvezno analitiko ustavi. Za izbris prej zbranih podatkov nam piši po e-pošti. Morda bomo potrebovali še kakšen podatek, da bomo našli tvoje podatke.",
+   "Spletno mesto si v tem brskalniku zapomni izbrani jezik. Če želiš ponastaviti izbiro, izbriši podatke spletnega mesta. Spletno mesto gostuje na platformi GitHub Pages, ki zaradi varnosti beleži naslove IP obiskovalcev."
+  ]
+ },
+ "da": {
+  "language": "Sprog",
+  "optOut": "Fravalg af målrettede annoncer",
+  "details": [
+   "VolgoTap udgiver TileCreek (com.volgotap.tilecreek) til iPhone, iPad og Android. Vi tilbyder ikke lagring af spilfremskridt i skyen. Lokale data omfatter blandt andet oplåste genstande og fremskridt i dagens udfordring. Sletter du appen, slettes dens lokale data. Fjerner du selve appen med en funktion, der bevarer dens data, kan de blive på enheden. En sikkerhedskopi af enheden kan også gendanne dem.",
+   "Unity Analytics modtager installations- og sessions-id’er, IP-adresse, enhedsmodel, version af styresystem og spil samt oplysninger om spilaktivitet, f.eks. at en bane startes eller gennemføres. Spillerprofiler og nøgletal kan blive opbevaret, indtil de slettes. Hvis Unitys separate motordiagnostik er slået til, kan den omfatte installations-id’er og rapporter om nedbrud. Unity opbevarer normalt personoplysninger fra diagnostik i 90 dage. AppMetrica bruger oplysninger om installationer, sessioner, enheder, annoncering og netværk samt hændelsen for gennemførelse af kampagnens bane 3 til at måle, hvor nye spillere kommer fra. Yandex Direct kan modtage oplysninger om installationer og konverteringer, der tilskrives annoncer.",
+   "Appodeal, dets annoncenetværk og målepartnere kan behandle oplysninger om interaktion med annoncer samt rapporter om nedbrud eller ydeevne i forbindelse med belønningsannoncer og annoncer mellem spilskærme. Netværkene varierer fra platform til platform. Liftoff og dets partnere kan bruge identifikatorer til at måle annoncer og, hvor det er tilladt, målrette dem. IAB Open Measurement muliggør uafhængig måling. Når EU-reglerne finder anvendelse, er VolgoTap, BidMachine og Liftoff hver især selvstændigt dataansvarlige for deres egen behandling af oplysninger. Du kan administrere dit annonce-id i Androids indstillinger. Hvis du afviser sporing i iOS, kan annonce-id’et IDFA ikke tilgås.",
+   "Vi bruger krypterede forbindelser til vores tjenesteudbydere og begrænser adgangen til kontrolpaneler og supporthenvendelser. Vores partnere skal give de oplysninger, vi deler, en tilsvarende beskyttelse. Hvis du trækker dit samtykke tilbage, stopper indsamlingen af nye data til valgfri analyse. Send os en e-mail, hvis du ønsker at få slettet tidligere indsamlede oplysninger. Vi kan bede om oplysninger, der er nødvendige for at finde dine data.",
+   "Webstedet husker dit sprogvalg i denne browser. Du kan nulstille valget ved at slette webstedets data. Webstedet ligger på GitHub Pages, som logger IP-adresser af sikkerhedshensyn."
+  ]
+ },
+ "sv": {
+  "language": "Språk",
+  "optOut": "Välj bort riktad reklam",
+  "details": [
+   "VolgoTap ger ut TileCreek (com.volgotap.tilecreek) för iPhone, iPad och Android. Vi erbjuder inte molnlagring av spelframsteg. Bland det som sparas på enheten finns upplåsta föremål och framsteg i dagliga utmaningar. När du raderar appen raderas dess lokala data. Om du i stället avlastar appen kan dessa data finnas kvar. De kan också återställas från en säkerhetskopia av enheten.",
+   "Unity Analytics tar emot installations- och sessions-id, IP-adress, enhetsmodell, operativsystemets och spelets versioner samt uppgifter om vad som händer i spelet, till exempel när en bana påbörjas eller klaras av. Spelarprofiler och mätvärden kan sparas tills de raderas. Om Unitys separata motordiagnostik är aktiverad kan den omfatta installations-id och kraschrapporter. Unity sparar normalt personuppgifter från diagnostiken i 90 dagar. AppMetrica använder uppgifter om installationer, sessioner, enheter, annonsering och nätverk samt händelsen för avklarad bana 3 i kampanjen för att mäta hur spelare hittar till spelet. Yandex Direct kan få uppgifter om installationer och konverteringar som tillskrivs annonser.",
+   "Appodeal, dess annonsnätverk och mätpartner kan behandla uppgifter om interaktioner med annonser samt krasch- och prestandarapporter för belöningsannonser och helskärmsannonser mellan spelvyer. Nätverken varierar mellan plattformarna. Liftoff och dess partner kan använda identifierare för att mäta annonser och, där det är tillåtet, rikta dem till olika målgrupper. IAB Open Measurement möjliggör oberoende mätning. När EU:s regler är tillämpliga är VolgoTap, BidMachine och Liftoff var för sig självständigt personuppgiftsansvariga för sin egen behandling. Du kan hantera ditt annons-id i Androids inställningar. Om du nekar spårning i iOS blockeras åtkomsten till annonsidentifieraren IDFA.",
+   "Vi använder krypterade anslutningar till våra tjänsteleverantörer och begränsar åtkomsten till administrativa paneler och supportärenden. Våra partner måste ge uppgifterna vi delar ett likvärdigt skydd. Om du återkallar ditt samtycke upphör insamlingen av nya uppgifter för den frivilliga analysen. Mejla oss om du vill få tidigare insamlade uppgifter raderade. Vi kan behöva ytterligare uppgifter för att hitta dina data.",
+   "Webbplatsen sparar ditt språkval i den här webbläsaren. Radera webbplatsdata för att återställa valet. Webbplatsen ligger på GitHub Pages, som loggar IP-adresser av säkerhetsskäl."
+  ]
+ },
+ "no": {
+  "language": "Språk",
+  "optOut": "Velg bort målrettet reklame",
+  "details": [
+   "VolgoTap utgir TileCreek (com.volgotap.tilecreek) for iPhone, iPad og Android. Vi tilbyr ikke lagring av spillfremdrift i skyen. Lokale data omfatter blant annet opplåste gjenstander og fremdrift i daglige utfordringer. Hvis du sletter appen, slettes også de lokale dataene. Hvis du fjerner selve appen med en funksjon som beholder dataene, kan de bli værende på enheten. En sikkerhetskopi av enheten kan også gjenopprette dem.",
+   "Unity Analytics mottar installasjons- og økt-ID-er, IP-adresse, enhetsmodell, operativsystem- og spillversjon og informasjon om spillaktivitet, som at et nivå startes eller fullføres. Spillerprofiler og måltall kan bli lagret til de slettes. Hvis Unitys separate motordiagnostikk er aktivert, kan den inneholde installasjons-ID-er og krasjrapporter. Unity lagrer vanligvis personopplysninger fra diagnostikk i 90 dager. AppMetrica bruker data om installasjoner, økter, enheter, annonsering og nettverk, samt hendelsen for fullført nivå 3 i kampanjen, til å måle hvor nye spillere kommer fra. Yandex Direct kan motta opplysninger om installasjoner og konverteringer som tilskrives annonser.",
+   "Appodeal, annonsenettverkene deres og målepartnerne kan behandle data om annonseinteraksjoner og rapporter om krasj eller ytelse i forbindelse med belønningsannonser og helskjermsannonser mellom spillvisninger. Nettverkene varierer mellom plattformene. Liftoff og partnerne deres kan bruke identifikatorer til å måle annonser og, der det er tillatt, målrette dem. IAB Open Measurement gjør uavhengig måling mulig. Når EUs regler gjelder, er VolgoTap, BidMachine og Liftoff selvstendige behandlingsansvarlige, hver for sin egen behandling av opplysninger. Du kan administrere annonse-ID-en i Android-innstillingene. Hvis du ikke tillater sporing i iOS, blokkeres tilgangen til annonse-ID-en IDFA.",
+   "Vi bruker krypterte forbindelser til tjenesteleverandørene våre og begrenser tilgangen til kontrollpaneler og supporthenvendelser. Partnerne våre må gi opplysningene vi deler tilsvarende beskyttelse. Hvis du trekker tilbake samtykket, stanser innsamlingen av nye data til valgfri analyse. Send oss en e-post hvis du vil at tidligere innsamlede opplysninger skal slettes. Vi kan be om opplysninger som er nødvendige for å finne dataene dine.",
+   "Nettstedet husker språkvalget ditt i denne nettleseren. Slett nettstedsdata for å nullstille valget. Nettstedet ligger på GitHub Pages, som logger IP-adresser av sikkerhetshensyn."
+  ]
+ },
+ "fi": {
+  "language": "Kieli",
+  "optOut": "Kohdennetun mainonnan käytöstä poistaminen",
+  "details": [
+   "VolgoTap julkaisee TileCreek-pelin (com.volgotap.tilecreek) iPhonelle, iPadille ja Androidille. Emme tarjoa pilvitallennusta. Laitteeseen tallennetaan muun muassa avatut esineet ja edistyminen päivittäisissä haasteissa. Kun poistat sovelluksen, sen paikalliset tiedot poistuvat. Jos poistat vain itse sovelluksen ja jätät sen tiedot laitteeseen, tiedot voivat säilyä. Ne voidaan palauttaa myös laitteen varmuuskopiosta.",
+   "Unity Analytics saa asennus- ja istuntotunnisteet, IP-osoitteen, laitemallin, käyttöjärjestelmän ja pelin versiot sekä tietoja pelitapahtumista, kuten kentän aloittamisesta tai läpäisemisestä. Pelaajaprofiilit ja tunnusluvut voivat säilyä, kunnes ne poistetaan. Jos Unity-pelimoottorin erillinen diagnostiikka on käytössä, sen tietoihin voi sisältyä asennustunnisteita ja kaatumisraportteja. Unity säilyttää diagnostiikan henkilötietoja yleensä 90 päivää. AppMetrica käyttää asennus-, istunto-, laite-, mainonta- ja verkkotietoja sekä kampanjan kolmannen kentän läpäisystä kertovaa tapahtumaa sen mittaamiseen, mistä pelaajat löytävät pelin. Yandex Direct voi saada tietoja mainontaan yhdistetyistä asennuksista ja konversioista.",
+   "Appodeal, sen mainosverkostot ja mittauskumppanit voivat käsitellä tietoja mainosten käytöstä sekä kaatumis- ja suorituskykyraportteja palkkion antavien mainosten ja pelinäkymien välissä näkyvien mainosten yhteydessä. Verkostot vaihtelevat alustan mukaan. Liftoff ja sen kumppanit voivat käyttää tunnisteita mainosten tehon mittaamiseen ja mainonnan kohdentamiseen siellä, missä se on sallittua. IAB Open Measurement mahdollistaa riippumattoman mittauksen. Kun EU:n tietosuojasääntöjä sovelletaan, VolgoTap, BidMachine ja Liftoff toimivat kukin itsenäisenä rekisterinpitäjänä oman tietojenkäsittelynsä osalta. Androidissa voit hallita mainostunnistetta laitteen asetuksissa. Jos kiellät seurannan iOS:ssä, IDFA-mainostunnistetta ei voi käyttää.",
+   "Käytämme salattuja yhteyksiä palveluntarjoajiimme ja rajoitamme pääsyä hallintapaneeleihin ja tukipyyntöihin. Kumppaneidemme on suojattava niille luovutetut tiedot vastaavalla tavalla. Jos perut suostumuksesi, uusien tietojen kerääminen valinnaista analytiikkaa varten päättyy. Jos haluat pyytää aiemmin kerättyjen tietojen poistamista, lähetä meille sähköpostia. Saatamme tarvita lisätietoja, jotta löydämme tietosi.",
+   "Sivusto tallentaa kielivalintasi tähän selaimeen. Voit nollata valinnan tyhjentämällä sivuston tiedot. Sivustoa ylläpidetään GitHub Pages -palvelussa, joka kirjaa kävijöiden IP-osoitteet turvallisuussyistä."
+  ]
+ },
+ "hu": {
+  "language": "Nyelv",
+  "optOut": "A célzott hirdetések elutasítása",
+  "details": [
+   "A VolgoTap iPhone-ra, iPadre és Androidra adja ki a TileCreeket (com.volgotap.tilecreek). Nem üzemeltetünk felhőalapú játékmentést. A helyi adatok közé tartoznak a feloldott elemek és a napi kihívásban elért eredményeid. Ha törlöd az alkalmazást, a helyi adatai is törlődnek. Ha az alkalmazást az adatai megtartásával távolítod el, az adatok a készüléken maradhatnak. A készülék biztonsági mentéséből is helyreállhatnak.",
+   "A Unity Analytics megkapja a telepítési és munkamenet-azonosítókat, az IP-címet, az eszköz típusát, az operációs rendszert, az alkalmazás verzióját és a játéktevékenység adatait, például a pályák elkezdését és sikeres teljesítését. A játékosprofilok és a mérőszámok a törlésükig megmaradhatnak. A Unity játékmotor külön diagnosztikai funkciójának adatai telepítési azonosítókat és összeomlási jelentéseket is tartalmazhatnak, ha a funkció be van kapcsolva. A Unity a diagnosztika során kezelt személyes adatokat általában 90 napig őrzi meg. Az AppMetrica a telepítési, munkamenet-, eszköz-, hirdetési és hálózati adatokat, valamint a játékkampány 3. pályájának teljesítését jelző eseményt használja az új játékosok megszerzésének méréséhez. A Yandex Direct adatokat kaphat a hirdetésekhez rendelt telepítésekről és egyéb konverziókról.",
+   "Az Appodeal, hirdetési hálózatai és mérési partnerei a jutalomért megtekinthető és az átvezető hirdetésekhez kapcsolódóan kezelhetik a hirdetésekkel végzett műveletek adatait, valamint az összeomlási vagy teljesítményjelentéseket. A hirdetési hálózatok platformonként eltérnek. A Liftoff és partnerei azonosítókat használhatnak a hirdetések eredményességének mérésére és – ahol ez megengedett – a hirdetések célzására. Az IAB Open Measurement a független mérést támogatja. Az Európai Unióban, ahol ez alkalmazandó, a VolgoTap, a BidMachine és a Liftoff a saját adatkezelési tevékenysége tekintetében önálló adatkezelő. A hirdetési azonosítót az Android beállításaiban kezelheted. iOS-en a követés elutasítása megakadályozza az IDFA elérését.",
+   "Titkosított kapcsolaton kommunikálunk a szolgáltatókkal, és korlátozzuk a hozzáférést a kezelőfelületekhez és az ügyfélszolgálati rendszerekhez. Partnereinknek a velük megosztott információk számára egyenértékű védelmet kell biztosítaniuk. Ha visszavonod az elemzéshez adott hozzájárulásodat, az önkéntes elemzéshez nem gyűjtünk új adatokat. A korábban gyűjtött információk törlését külön, e-mailben kérheted tőlünk. Az adataid megtalálásához további információkra lehet szükségünk.",
+   "Ez a webhely ebben a böngészőben tárolja a nyelvválasztásodat. A választás visszaállításához töröld a webhely adatait. A webhelyet a GitHub Pages szolgálja ki, és biztonsági okokból naplózza az IP-címeket."
+  ]
+ },
+ "ro": {
+  "language": "Limbă",
+  "optOut": "Renunțare la publicitatea direcționată",
+  "details": [
+   "VolgoTap publică TileCreek (com.volgotap.tilecreek) pentru iPhone, iPad și Android. Nu oferim salvări în cloud. Datele locale includ obiectele deblocate și progresul în provocările zilnice. Dacă ștergi aplicația, se șterg și datele ei locale. Dacă alegi să elimini doar aplicația și să îi păstrezi datele, acestea pot rămâne pe dispozitiv. Ele pot fi restaurate și dintr-o copie de siguranță a dispozitivului.",
+   "Unity Analytics primește identificatorii de instalare și de sesiune, adresa IP, modelul dispozitivului, versiunile sistemului de operare și jocului, precum și informații despre activitatea din joc, de exemplu începerea sau finalizarea unui nivel. Profilurile și indicatorii jucătorilor pot fi păstrați până la ștergere. Dacă funcția separată de diagnosticare a motorului Unity este activată, rapoartele pot include identificatori de instalare și informații despre blocarea aplicației. Unity păstrează de regulă datele de diagnosticare cu caracter personal timp de 90 de zile. Pentru a evalua cum ajung jucătorii la joc, AppMetrica folosește date despre instalare, sesiuni, dispozitiv, publicitate și rețea, precum și evenimentul care indică finalizarea nivelului 3 al campaniei. Yandex Direct poate primi date despre instalările și conversiile atribuite reclamelor.",
+   "Appodeal, rețelele sale publicitare și partenerii de măsurare pot prelucra date despre interacțiunile cu reclamele și rapoarte de blocare sau de performanță în legătură cu reclamele cu recompensă și cele interstițiale. Rețelele diferă în funcție de platformă. Liftoff și partenerii săi pot folosi identificatori pentru măsurarea eficienței reclamelor și, acolo unde este permis, pentru direcționarea acestora. IAB Open Measurement permite măsurarea independentă. Când se aplică normele UE, VolgoTap, BidMachine și Liftoff acționează ca operatori independenți de date cu caracter personal, fiecare pentru propria prelucrare. Pe Android îți poți gestiona identificatorul publicitar în setările dispozitivului. Pe iOS, refuzul urmăririi blochează accesul la IDFA.",
+   "Folosim conexiuni criptate pentru transferurile către furnizorii de servicii și limităm accesul la panourile de administrare și la solicitările de asistență. Partenerii trebuie să ofere o protecție echivalentă informațiilor primite de la noi. Retragerea consimțământului oprește colectarea de date noi pentru analiza opțională. Scrie-ne prin e-mail dacă vrei să ceri ștergerea datelor colectate anterior. Îți putem cere informațiile necesare pentru a identifica datele tale.",
+   "Site-ul reține limba aleasă în acest browser. Pentru a reseta alegerea, șterge datele site-ului. Site-ul este găzduit de GitHub Pages, care înregistrează adresele IP ale vizitatorilor în scopuri de securitate."
+  ]
+ },
+ "el": {
+  "language": "Γλώσσα",
+  "optOut": "Εξαίρεση από τις στοχευμένες διαφημίσεις",
+  "details": [
+   "Η VolgoTap κυκλοφορεί το TileCreek (com.volgotap.tilecreek) για iPhone, iPad και Android. Δεν παρέχουμε αποθήκευση της προόδου στο cloud. Τα τοπικά δεδομένα περιλαμβάνουν τα αντικείμενα που έχεις ξεκλειδώσει και την πρόοδό σου στην καθημερινή πρόκληση. Αν διαγράψεις την εφαρμογή, διαγράφονται και τα τοπικά δεδομένα της. Αν αφαιρέσεις την εφαρμογή επιλέγοντας να κρατήσεις τα δεδομένα της, αυτά μπορεί να παραμείνουν στη συσκευή. Μπορεί επίσης να επανέλθουν από αντίγραφο ασφαλείας της συσκευής.",
+   "Το Unity Analytics λαμβάνει αναγνωριστικά εγκατάστασης και συνεδρίας, τη διεύθυνση IP, το μοντέλο της συσκευής, το λειτουργικό σύστημα, την έκδοση της εφαρμογής και στοιχεία δραστηριότητας στο παιχνίδι, όπως η έναρξη και η επιτυχής ολοκλήρωση επιπέδων. Τα προφίλ παικτών και οι μετρήσεις μπορεί να διατηρούνται μέχρι να διαγραφούν. Τα ξεχωριστά διαγνωστικά στοιχεία της μηχανής Unity, εφόσον η σχετική λειτουργία είναι ενεργή, μπορεί να περιλαμβάνουν αναγνωριστικά εγκατάστασης και αναφορές κατάρρευσης. Η Unity συνήθως διατηρεί τα προσωπικά δεδομένα διαγνωστικού ελέγχου για 90 ημέρες. Το AppMetrica χρησιμοποιεί δεδομένα εγκατάστασης, συνεδρίας, συσκευής, διαφήμισης και δικτύου, καθώς και το συμβάν ολοκλήρωσης του επιπέδου 3 της εκστρατείας του παιχνιδιού, για να μετρά την προσέλκυση νέων παικτών. Το Yandex Direct μπορεί να λαμβάνει στοιχεία για εγκαταστάσεις και μετατροπές που αποδίδονται σε διαφημίσεις.",
+   "Η Appodeal, τα διαφημιστικά της δίκτυα και οι συνεργάτες της στις μετρήσεις μπορεί να επεξεργάζονται αλληλεπιδράσεις με διαφημίσεις και αναφορές κατάρρευσης ή απόδοσης για διαφημίσεις με ανταμοιβή και ενδιάμεσες διαφημίσεις. Τα δίκτυα διαφέρουν ανά πλατφόρμα. Η Liftoff και οι συνεργάτες της μπορεί να χρησιμοποιούν αναγνωριστικά για τη μέτρηση των διαφημίσεων και, όπου επιτρέπεται, για τη στόχευσή τους. Το IAB Open Measurement υποστηρίζει ανεξάρτητες μετρήσεις. Όπου αυτό ισχύει στην Ευρωπαϊκή Ένωση, η VolgoTap, η BidMachine και η Liftoff είναι ανεξάρτητοι υπεύθυνοι επεξεργασίας, καθεμία για τις δικές της πράξεις επεξεργασίας. Μπορείς να διαχειριστείς το αναγνωριστικό διαφήμισης στις ρυθμίσεις του Android. Στο iOS, αν αρνηθείς την παρακολούθηση, δεν επιτρέπεται η πρόσβαση στο IDFA.",
+   "Χρησιμοποιούμε κρυπτογραφημένες συνδέσεις με τους παρόχους υπηρεσιών και περιορίζουμε την πρόσβαση στους πίνακες ελέγχου και στα συστήματα υποστήριξης. Οι συνεργάτες οφείλουν να προστατεύουν τις πληροφορίες που κοινοποιούνται με ισοδύναμο επίπεδο προστασίας. Αν ανακαλέσεις τη συγκατάθεσή σου για ανάλυση, σταματά η συλλογή νέων δεδομένων για προαιρετική ανάλυση. Για να ζητήσεις τη διαγραφή πληροφοριών που έχουν ήδη συλλεχθεί, στείλε μας ξεχωριστό αίτημα μέσω email. Ενδέχεται να χρειαστούμε πρόσθετα στοιχεία για να εντοπίσουμε τα δεδομένα σου.",
+   "Ο ιστότοπος αποθηκεύει την επιλογή γλώσσας σε αυτό το πρόγραμμα περιήγησης. Για να την επαναφέρεις, διέγραψε τα δεδομένα του ιστοτόπου. Ο ιστότοπος φιλοξενείται στο GitHub Pages, το οποίο καταγράφει διευθύνσεις IP για λόγους ασφαλείας."
+  ]
+ },
+ "ar-SA": {
+  "language": "اللغة",
+  "optOut": "إلغاء الاشتراك في الإعلانات الموجّهة",
+  "details": [
+   "تنشر VolgoTap لعبة TileCreek ‏(com.volgotap.tilecreek) لأجهزة iPhone وiPad وAndroid. لا نوفر خدمة لحفظ اللعبة في السحابة. تشمل البيانات المحلية العناصر التي فتحتها وتقدّمك في التحدي اليومي. يؤدي حذف التطبيق إلى إزالة بياناته المحلية، أما إلغاء تحميله مع الاحتفاظ ببياناته فقد يُبقيها على الجهاز. وقد تستعيدها من نسخة احتياطية للجهاز.",
+   "تتلقى Unity Analytics معرّفات التثبيت والجلسة وعنوان IP وطراز الجهاز ونظام التشغيل وإصدار التطبيق وبيانات عن نشاط اللعب، مثل بدء المستويات والفوز بها. قد تبقى ملفات اللاعبين ومؤشرات الأداء محفوظة إلى أن تُحذف. وإذا فُعّلت ميزة التشخيص المنفصلة في محرّك Unity، فقد تشمل بياناتها معرّفات التثبيت وتقارير الأعطال. تحتفظ Unity عادةً ببيانات التشخيص الشخصية لمدة ٩٠ يومًا. تستخدم AppMetrica بيانات التثبيت والجلسات والأجهزة والإعلانات والشبكة، إلى جانب حدث إكمال المستوى الثالث من الحملة، لقياس مدى نجاح الحملات في جذب لاعبين جدد. وقد تتلقى Yandex Direct بيانات التثبيت والتحويلات المنسوبة إلى الإعلانات.",
+   "قد تعالج Appodeal وشبكاتها وشركاؤها في القياس بيانات التفاعل مع الإعلانات وتقارير الأعطال أو الأداء المتعلقة بالإعلانات بمكافأة والإعلانات البينية. وتختلف الشبكات بحسب المنصة. قد تستخدم Liftoff وشركاؤها المعرّفات لقياس أداء الإعلانات، ولاستهداف الجمهور حيث يُسمح بذلك. تتيح تقنية IAB Open Measurement إجراء قياس مستقل. حيثما ينطبق ذلك في الاتحاد الأوروبي، تُعدّ كل من VolgoTap وBidMachine وLiftoff جهة تحكّم مستقلة في عمليات معالجة البيانات التي تجريها بنفسها. يمكنك إدارة معرّف الإعلانات من إعدادات Android. وعلى iOS، يمنع رفض التتبع الوصول إلى معرّف الإعلانات IDFA.",
+   "نستخدم اتصالات مشفّرة للتواصل مع مقدّمي الخدمات، ونقيّد الوصول إلى لوحات المتابعة وأنظمة الدعم. يجب على الشركاء حماية المعلومات التي نشاركها معهم بمستوى حماية مكافئ. يؤدي سحب موافقتك على التحليلات إلى إيقاف جمع بيانات تحليلية اختيارية جديدة. لطلب حذف معلومات جُمعت سابقًا، أرسل إلينا بريدًا إلكترونيًا. وقد نحتاج إلى تفاصيل تساعدنا في العثور على بياناتك.",
+   "يحفظ هذا الموقع اختيارك للغة في هذا المتصفح. لإعادة ضبط الاختيار، امسح بيانات الموقع. تستضيف GitHub Pages الموقع وتسجّل عناوين IP لأغراض أمنية."
+  ]
+ },
+ "he": {
+  "language": "שפה",
+  "optOut": "ביטול פרסום ממוקד",
+  "details": [
+   "VolgoTap מפרסמת את TileCreek ‏(com.volgotap.tilecreek) ל־iPhone, ל־iPad ולמכשירי Android. איננו מפעילים שירות לשמירת המשחק בענן. הנתונים המקומיים כוללים פריטים שפתחתם ואת ההתקדמות שלכם באתגר היומי. מחיקת היישום מוחקת את הנתונים המקומיים שלו. הסרת היישום תוך שמירת נתוניו עשויה להשאיר אותם במכשיר. גיבויי המכשיר עשויים לשחזר אותם.",
+   "שירות Unity Analytics מקבל מזהי התקנה והפעלה, כתובת IP, דגם מכשיר, מערכת הפעלה, גרסת היישום ונתונים על פעילות במשחק, כגון התחלת שלב והשלמתו בהצלחה. פרופילי שחקנים ומדדים עשויים להישמר עד למחיקתם. מנגנון האבחון הנפרד של מנוע Unity, אם הופעל, עשוי לכלול מזהי התקנה ודוחות קריסה. בדרך כלל Unity שומרת נתוני אבחון אישיים למשך 90 יום. AppMetrica משתמשת בנתוני התקנה, הפעלה, מכשיר, פרסום ורשת וכן באירוע השלמת שלב 3 במערכה כדי למדוד את יעילות הגיוס של שחקנים חדשים. Yandex Direct עשוי לקבל נתונים על התקנות והמרות שיוחסו למודעות.",
+   "Appodeal, רשתות הפרסום שלה ושותפי המדידה שלה עשויים לעבד נתונים על אינטראקציות עם מודעות ודוחות קריסה או ביצועים בהקשר של מודעות המעניקות תגמול ומודעות מעבר. הרשתות משתנות לפי הפלטפורמה. Liftoff ושותפיה עשויים להשתמש במזהים למדידת פרסומות, ובמקומות שבהם הדבר מותר גם למיקוד פרסומות. תקן IAB Open Measurement מאפשר מדידה עצמאית. במקרים שבהם הדבר חל באיחוד האירופי, כל אחת מהחברות VolgoTap, BidMachine ו־Liftoff היא בעלת שליטה עצמאית ביחס לעיבוד הנתונים שהיא מבצעת. אפשר לנהל את מזהה הפרסום בהגדרות Android. ב־iOS, סירוב למעקב מונע גישה למזהה הפרסום IDFA.",
+   "אנחנו משתמשים בחיבורים מוצפנים לספקי השירות ומגבילים את הגישה ללוחות הבקרה ולמערכות התמיכה. השותפים מחויבים להגן על המידע המשותף ברמת הגנה מקבילה. ביטול ההסכמה לניתוח נתונים מפסיק איסוף של נתוני ניתוח אופציונליים חדשים. כדי לבקש מחיקה של מידע שנאסף קודם לכן, שלחו לנו בקשה נפרדת בדוא״ל. ייתכן שנזדקק לפרטים כדי לאתר את הנתונים שלכם.",
+   "האתר שומר את בחירת השפה בדפדפן הזה. כדי לאפס אותה, יש לנקות את נתוני האתר. שירות GitHub Pages מארח את האתר ומתעד כתובות IP לצורכי אבטחה."
+  ]
+ },
+ "id": {
+  "language": "Bahasa",
+  "optOut": "Tolak iklan bertarget",
+  "details": [
+   "VolgoTap menerbitkan TileCreek (com.volgotap.tilecreek) untuk iPhone, iPad, dan Android. Kami tidak menyediakan penyimpanan progres di cloud. Data lokal mencakup item yang telah kamu buka dan progres tantangan harianmu. Menghapus aplikasi akan menghapus data lokalnya. Jika aplikasi dilepas tanpa menghapus datanya, data itu bisa tetap ada. Cadangan perangkat juga dapat memulihkannya.",
+   "Unity Analytics menerima ID instalasi dan sesi, alamat IP, model perangkat, sistem operasi, versi aplikasi, serta aktivitas dalam game seperti memulai dan menuntaskan level. Profil pemain dan metrik dapat tersimpan sampai dihapus. Fitur diagnostik terpisah pada mesin Unity, jika diaktifkan, dapat mencakup ID instalasi dan laporan crash. Unity biasanya menyimpan data diagnostik pribadi selama 90 hari. AppMetrica menggunakan data instalasi, sesi, perangkat, periklanan, dan jaringan serta peristiwa penyelesaian level 3 dalam kampanye game untuk mengukur perolehan pemain baru. Yandex Direct dapat menerima data instalasi dan konversi yang diatribusikan ke iklan.",
+   "Appodeal, jaringan iklannya, dan mitra pengukurannya dapat memproses interaksi dengan iklan serta laporan crash atau kinerja untuk iklan berhadiah dan iklan interstisial. Jaringan yang digunakan berbeda menurut platform. Liftoff dan mitranya dapat menggunakan pengenal untuk mengukur iklan dan, jika diizinkan, menargetkan iklan. IAB Open Measurement mendukung pengukuran independen. Jika ketentuan terkait berlaku di Uni Eropa, VolgoTap, BidMachine, dan Liftoff masing-masing bertindak sebagai pengendali data independen atas pemrosesan yang dilakukannya sendiri. Kamu dapat mengelola ID iklan di pengaturan Android. Di iOS, menolak pelacakan akan mencegah akses ke IDFA.",
+   "Kami menggunakan koneksi terenkripsi ke penyedia layanan dan membatasi akses ke dasbor serta sistem bantuan. Mitra wajib melindungi informasi yang dibagikan dengan standar perlindungan yang setara. Pencabutan persetujuan analitik menghentikan pengumpulan data analitik opsional yang baru. Untuk meminta penghapusan informasi yang sudah dikumpulkan, kirim permintaan terpisah kepada kami melalui email. Kami mungkin memerlukan keterangan tambahan untuk menemukan datamu.",
+   "Situs ini menyimpan pilihan bahasamu di peramban ini. Hapus data situs untuk menyetel ulang pilihan itu. GitHub Pages menghosting situs ini dan mencatat alamat IP untuk keamanan."
+  ]
+ },
+ "ms": {
+  "language": "Bahasa",
+  "optOut": "Tolak iklan bersasar",
+  "details": [
+   "VolgoTap menerbitkan TileCreek (com.volgotap.tilecreek) untuk iPhone, iPad dan Android. Kami tidak menyediakan perkhidmatan untuk menyimpan kemajuan permainan di awan. Data setempat merangkumi item yang telah anda buka dan kemajuan cabaran harian anda. Memadamkan aplikasi turut memadamkan data setempatnya. Jika anda membuang aplikasi dengan memilih untuk mengekalkan datanya, data itu mungkin kekal pada peranti. Sandaran peranti juga mungkin memulihkannya.",
+   "Unity Analytics menerima ID pemasangan dan sesi, alamat IP, model peranti, sistem pengendalian, versi aplikasi serta aktiviti permainan seperti memulakan dan memenangi sesuatu tahap. Profil pemain dan metrik mungkin disimpan sehingga dipadamkan. Ciri diagnostik enjin Unity yang berasingan, jika didayakan, mungkin merangkumi ID pemasangan dan laporan ranap. Unity biasanya menyimpan data diagnostik peribadi selama 90 hari. AppMetrica menggunakan data pemasangan, sesi, peranti, pengiklanan dan rangkaian serta peristiwa penyelesaian tahap 3 dalam kempen permainan untuk mengukur pemerolehan pemain baharu. Yandex Direct mungkin menerima maklumat tentang pemasangan dan penukaran yang dikaitkan dengan iklan.",
+   "Appodeal, rangkaian iklannya dan rakan pengukurannya mungkin memproses interaksi dengan iklan serta laporan ranap atau prestasi bagi iklan berhadiah dan iklan selingan. Rangkaian yang digunakan berbeza mengikut platform. Liftoff dan rakannya mungkin menggunakan pengecam untuk mengukur prestasi iklan dan, jika dibenarkan, menyasarkan iklan. IAB Open Measurement menyokong pengukuran bebas. Apabila ketentuan berkenaan terpakai di Kesatuan Eropah, VolgoTap, BidMachine dan Liftoff masing-masing merupakan pengawal data bebas bagi pemprosesan yang dijalankannya sendiri. Anda boleh mengurus ID pengiklanan dalam tetapan Android. Pada iOS, penolakan penjejakan menghalang akses kepada IDFA.",
+   "Kami menggunakan sambungan yang disulitkan kepada penyedia perkhidmatan dan mengehadkan akses kepada papan pemuka serta sistem sokongan. Rakan kami mesti melindungi maklumat yang dikongsi mengikut piawaian perlindungan yang setara. Penarikan balik persetujuan terhadap analitik menghentikan pengumpulan data analitik pilihan yang baharu. Untuk meminta maklumat yang telah dikumpulkan dipadamkan, hantarkan permintaan berasingan melalui e-mel kepada kami. Kami mungkin memerlukan butiran lanjut untuk mencari data anda.",
+   "Laman ini menyimpan pilihan bahasa anda dalam pelayar ini. Kosongkan data laman untuk menetapkan semula pilihan tersebut. GitHub Pages mengehoskan laman ini dan merekodkan alamat IP untuk tujuan keselamatan."
+  ]
+ },
+ "vi": {
+  "language": "Ngôn ngữ",
+  "optOut": "Từ chối quảng cáo nhắm mục tiêu",
+  "details": [
+   "VolgoTap phát hành TileCreek (com.volgotap.tilecreek) cho iPhone, iPad và Android. Chúng tôi không cung cấp dịch vụ lưu tiến độ trên đám mây. Dữ liệu cục bộ bao gồm các vật phẩm bạn đã mở khóa và tiến độ thử thách hằng ngày. Xóa ứng dụng sẽ xóa dữ liệu cục bộ của ứng dụng. Nếu bạn gỡ bỏ ứng dụng nhưng giữ lại dữ liệu, dữ liệu đó có thể vẫn còn trên thiết bị. Bản sao lưu của thiết bị cũng có thể khôi phục dữ liệu.",
+   "Unity Analytics nhận mã định danh bản cài đặt và phiên chơi, địa chỉ IP, mẫu thiết bị, hệ điều hành, phiên bản ứng dụng và dữ liệu về hoạt động trong trò chơi, chẳng hạn như bắt đầu và thắng một màn. Hồ sơ người chơi và các chỉ số có thể được lưu cho đến khi bị xóa. Nếu được bật, tính năng chẩn đoán riêng của bộ máy Unity có thể thu thập mã định danh bản cài đặt và báo cáo sự cố khiến ứng dụng bị thoát đột ngột. Unity thường lưu dữ liệu chẩn đoán cá nhân trong 90 ngày. AppMetrica sử dụng dữ liệu về bản cài đặt, phiên chơi, thiết bị, quảng cáo và mạng, cùng sự kiện hoàn thành màn 3 trong chế độ chiến dịch, để đo lường hiệu quả thu hút người chơi mới. Yandex Direct có thể nhận dữ liệu về lượt cài đặt và lượt chuyển đổi được ghi nhận cho các quảng cáo.",
+   "Appodeal, các mạng quảng cáo và đối tác đo lường của họ có thể xử lý dữ liệu tương tác với quảng cáo cùng các báo cáo về sự cố hoặc hiệu năng đối với quảng cáo có thưởng và quảng cáo xen kẽ. Các mạng quảng cáo khác nhau tùy nền tảng. Liftoff và các đối tác có thể sử dụng mã định danh để đo lường quảng cáo và nhắm mục tiêu quảng cáo ở những nơi được phép. IAB Open Measurement hỗ trợ hoạt động đo lường độc lập. Trong trường hợp quy định liên quan được áp dụng tại Liên minh châu Âu, VolgoTap, BidMachine và Liftoff là các bên kiểm soát dữ liệu độc lập, mỗi bên chịu trách nhiệm về hoạt động xử lý của mình. Bạn có thể quản lý mã nhận dạng quảng cáo trong phần cài đặt Android. Trên iOS, việc từ chối theo dõi sẽ ngăn truy cập vào IDFA.",
+   "Chúng tôi dùng kết nối được mã hóa với các nhà cung cấp dịch vụ và giới hạn quyền truy cập vào bảng điều khiển cũng như hệ thống hỗ trợ. Các đối tác phải bảo vệ thông tin được chia sẻ theo tiêu chuẩn tương đương. Khi bạn rút lại sự đồng ý cho phép phân tích, chúng tôi ngừng thu thập dữ liệu phân tích tùy chọn mới. Để yêu cầu xóa thông tin đã thu thập, hãy gửi một yêu cầu riêng qua email cho chúng tôi. Chúng tôi có thể cần thêm thông tin để tìm đúng dữ liệu của bạn.",
+   "Trang web lưu ngôn ngữ bạn đã chọn trong trình duyệt này. Hãy xóa dữ liệu trang web để đặt lại lựa chọn đó. GitHub Pages cung cấp dịch vụ lưu trữ cho trang web và ghi lại địa chỉ IP vì mục đích bảo mật."
+  ]
+ },
+ "th": {
+  "language": "ภาษา",
+  "optOut": "ไม่รับโฆษณาแบบเจาะกลุ่มเป้าหมาย",
+  "details": [
+   "VolgoTap เป็นผู้เผยแพร่ TileCreek (com.volgotap.tilecreek) สำหรับ iPhone, iPad และ Android เราไม่มีบริการบันทึกความคืบหน้าบนคลาวด์ ข้อมูลที่เก็บในอุปกรณ์รวมถึงไอเทมที่ปลดล็อกแล้วและความคืบหน้าของภารกิจประจำวัน การลบแอปจะลบข้อมูลของแอปที่เก็บในอุปกรณ์ด้วย ส่วนการเอาเฉพาะตัวแอปออก (Offload App) อาจทำให้ข้อมูลนั้นยังคงอยู่ ข้อมูลสำรองของอุปกรณ์อาจใช้กู้คืนข้อมูลเหล่านี้ได้",
+   "Unity Analytics ได้รับรหัสประจำการติดตั้งและเซสชัน ที่อยู่ IP รุ่นอุปกรณ์ ระบบปฏิบัติการ เวอร์ชันแอป และข้อมูลกิจกรรมในเกม เช่น การเริ่มด่านและการเล่นชนะ โปรไฟล์และสถิติของผู้เล่นอาจคงอยู่จนกว่าจะถูกลบ หากเปิดใช้ระบบวินิจฉัยแยกต่างหากของเอนจิน Unity ข้อมูลที่ระบบนั้นเก็บอาจรวมถึงรหัสการติดตั้งและรายงานข้อขัดข้อง โดยปกติ Unity เก็บข้อมูลวินิจฉัยที่เป็นข้อมูลส่วนบุคคลไว้ 90 วัน ส่วน AppMetrica ใช้ข้อมูลการติดตั้ง เซสชัน อุปกรณ์ การโฆษณา และเครือข่าย รวมถึงเหตุการณ์การเล่นผ่านด่าน 3 ในโหมดแคมเปญ เพื่อวัดว่าผู้เล่นใหม่มาจากช่องทางใด Yandex Direct อาจได้รับข้อมูลการติดตั้งและคอนเวอร์ชันที่ระบุได้ว่ามาจากโฆษณาใด",
+   "สำหรับโฆษณาที่ให้รางวัลและโฆษณาคั่นระหว่างการเล่น Appodeal เครือข่ายโฆษณาของ Appodeal และพันธมิตรด้านการวัดผลอาจประมวลผลข้อมูลการโต้ตอบกับโฆษณาและรายงานข้อขัดข้องหรือประสิทธิภาพ เครือข่ายที่ใช้จะแตกต่างกันไปตามแพลตฟอร์ม Liftoff และพันธมิตรอาจใช้ตัวระบุเพื่อวัดผลโฆษณา และเพื่อแสดงโฆษณาแบบเจาะกลุ่มเป้าหมายเมื่อได้รับอนุญาต IAB Open Measurement รองรับการวัดผลโดยอิสระ ในสหภาพยุโรป เมื่อหลักเกณฑ์นี้มีผลบังคับใช้ VolgoTap, BidMachine และ Liftoff ต่างเป็นผู้ควบคุมข้อมูลอิสระสำหรับการประมวลผลในส่วนของตน คุณจัดการรหัสโฆษณาได้ในการตั้งค่าของ Android ส่วนบน iOS หากไม่อนุญาตให้ติดตาม จะไม่สามารถเข้าถึง IDFA ได้",
+   "เราเชื่อมต่อกับผู้ให้บริการผ่านการเชื่อมต่อที่เข้ารหัส และจำกัดสิทธิ์การเข้าถึงแดชบอร์ดและระบบช่วยเหลือ พันธมิตรต้องคุ้มครองข้อมูลที่ได้รับในมาตรฐานที่เทียบเท่ากัน เมื่อคุณถอนความยินยอม การเก็บข้อมูลวิเคราะห์ใหม่ในส่วนที่เป็นทางเลือกจะหยุดลง หากต้องการให้ลบข้อมูลที่เก็บไปแล้ว โปรดส่งคำขอแยกต่างหากทางอีเมล เราอาจต้องขอรายละเอียดเพิ่มเติมเพื่อค้นหาข้อมูลของคุณ",
+   "เว็บไซต์นี้บันทึกภาษาที่คุณเลือกไว้ในเบราว์เซอร์นี้ หากต้องการรีเซ็ตตัวเลือก ให้ล้างข้อมูลของเว็บไซต์นี้ในเบราว์เซอร์ เว็บไซต์โฮสต์อยู่บน GitHub Pages ซึ่งบันทึกที่อยู่ IP เพื่อความปลอดภัย"
+  ]
+ },
+ "hi": {
+  "language": "भाषा",
+  "optOut": "लक्षित विज्ञापन बंद करें",
+  "details": [
+   "VolgoTap iPhone, iPad और Android के लिए TileCreek (com.volgotap.tilecreek) प्रकाशित करता है। हम गेम की प्रगति क्लाउड में सहेजने की सेवा नहीं देते। आपके डिवाइस पर सहेजे गए डेटा में अनलॉक की गई चीज़ें और दैनिक चुनौती की प्रगति शामिल हैं। ऐप को डिलीट करने से उसका स्थानीय डेटा मिट जाता है। ऐप को ऑफ़लोड करने पर यह डेटा बचा रह सकता है। डिवाइस के बैकअप से इसे वापस पाया जा सकता है।",
+   "Unity Analytics को इंस्टॉलेशन और सत्र की आईडी, IP पता, डिवाइस मॉडल, ऑपरेटिंग सिस्टम, ऐप का संस्करण और खेल की गतिविधियों की जानकारी मिलती है, जैसे लेवल शुरू करना या जीतना। खिलाड़ियों की प्रोफ़ाइल और उनसे जुड़े आँकड़े हटाए जाने तक बने रह सकते हैं। Unity इंजन की अलग तकनीकी जाँच चालू हो तो उसमें इंस्टॉलेशन आईडी और क्रैश रिपोर्ट शामिल हो सकती हैं। Unity ऐसी जाँच का व्यक्तिगत डेटा आम तौर पर 90 दिन तक रखता है। नए खिलाड़ी किस माध्यम से आए, यह मापने के लिए AppMetrica इंस्टॉलेशन, सत्र, डिवाइस, विज्ञापन और नेटवर्क के डेटा के साथ अभियान का लेवल 3 पूरा होने का रिकॉर्ड इस्तेमाल करता है। किसी विज्ञापन से जुड़े इंस्टॉलेशन और अन्य नतीजों की जानकारी Yandex Direct को मिल सकती है।",
+   "Appodeal, उसके विज्ञापन नेटवर्क और मापन साझेदार उन विज्ञापनों के लिए गतिविधि का डेटा और क्रैश या प्रदर्शन की रिपोर्ट संसाधित कर सकते हैं जिन्हें देखने पर इनाम मिलता है या जो खेल में बीच-बीच में दिखाई देते हैं। नेटवर्क प्लेटफ़ॉर्म के अनुसार बदलते हैं। Liftoff और उसके साझेदार विज्ञापनों का असर मापने और जहाँ अनुमति हो वहाँ लक्षित विज्ञापन दिखाने के लिए पहचानकर्ताओं का इस्तेमाल कर सकते हैं। IAB Open Measurement विज्ञापनों के स्वतंत्र मापन में मदद करता है। यूरोपीय संघ में जहाँ लागू हो, VolgoTap, BidMachine और Liftoff अपने-अपने डेटा प्रसंस्करण के लिए स्वतंत्र डेटा नियंत्रक हैं। Android की सेटिंग्स में आप अपनी विज्ञापन आईडी प्रबंधित कर सकते हैं। iOS पर ट्रैकिंग की अनुमति न देने से IDFA तक पहुँच बंद हो जाती है।",
+   "सेवा प्रदाताओं से जुड़ने के लिए हम एन्क्रिप्टेड कनेक्शन का इस्तेमाल करते हैं। डैशबोर्ड और सहायता प्रणालियों तक पहुँच सीमित है। साझेदारों को साझा जानकारी को समान स्तर की सुरक्षा देनी होती है। ऐनलिटिक्स की सहमति वापस लेने पर नए वैकल्पिक विश्लेषण डेटा का संग्रह बंद हो जाता है। पहले से एकत्र जानकारी हटवाने के लिए हमें अलग से ईमेल करें। आपका डेटा ढूँढ़ने के लिए हमें आपसे कुछ विवरण माँगने पड़ सकते हैं।",
+   "यह वेबसाइट आपकी चुनी हुई भाषा इसी ब्राउज़र में सहेजती है। चयन रीसेट करने के लिए ब्राउज़र से इस साइट का डेटा मिटाएँ। वेबसाइट GitHub Pages पर होस्ट की गई है। GitHub Pages सुरक्षा के लिए IP पते दर्ज करता है।"
+  ]
+ },
+ "bn-BD": {
+  "language": "ভাষা",
+  "optOut": "লক্ষ্যভিত্তিক বিজ্ঞাপন বন্ধ করুন",
+  "details": [
+   "VolgoTap, iPhone, iPad ও Android-এর জন্য TileCreek (com.volgotap.tilecreek) প্রকাশ করে। গেমের অগ্রগতি ক্লাউডে সংরক্ষণের ব্যবস্থা আমরা চালাই না। ডিভাইসে সংরক্ষিত তথ্যের মধ্যে রয়েছে আনলক করা আইটেম ও দৈনিক চ্যালেঞ্জের অগ্রগতি। অ্যাপ মুছে ফেললে এর স্থানীয় ডেটাও মুছে যায়। শুধু অ্যাপটি অফলোড করলে সেই ডেটা থেকে যেতে পারে। ডিভাইসের ব্যাকআপ থেকে তা ফিরেও আসতে পারে।",
+   "Unity Analytics ইনস্টলেশন ও সেশনের শনাক্তকারী, আইপি ঠিকানা, ডিভাইসের মডেল, অপারেটিং সিস্টেম, অ্যাপের সংস্করণ এবং লেভেল শুরু করা বা জেতার মতো কার্যকলাপের তথ্য পায়। খেলোয়াড়ের প্রোফাইল ও সংশ্লিষ্ট পরিসংখ্যান মুছে ফেলার আগ পর্যন্ত থেকে যেতে পারে। Unity ইঞ্জিনের আলাদা ত্রুটি নির্ণয় ব্যবস্থা চালু থাকলে তাতে ইনস্টলেশন আইডি ও ক্র্যাশ রিপোর্ট অন্তর্ভুক্ত হতে পারে। Unity সাধারণত ত্রুটি নির্ণয়ের ব্যক্তিগত তথ্য ৯০ দিন রাখে। নতুন খেলোয়াড় কোন মাধ্যমে এসেছেন তা মাপতে AppMetrica ইনস্টলেশন, সেশন, ডিভাইস, বিজ্ঞাপন ও নেটওয়ার্ক সংক্রান্ত তথ্য এবং ক্যাম্পেইনের লেভেল ৩ শেষ করার রেকর্ড ব্যবহার করে। কোন বিজ্ঞাপনের ফল হিসেবে ইনস্টলেশন বা অন্য কাঙ্ক্ষিত কাজ ঘটেছে, সেই তথ্য Yandex Direct পেতে পারে।",
+   "পুরস্কার পেতে দেখা বিজ্ঞাপন বা খেলার ফাঁকে দেখানো বিজ্ঞাপনের জন্য Appodeal, এর বিজ্ঞাপন নেটওয়ার্ক ও পরিমাপ সহযোগীরা বিজ্ঞাপনে ব্যবহারকারীর কার্যকলাপের তথ্য এবং ক্র্যাশ বা কর্মক্ষমতার প্রতিবেদন প্রক্রিয়া করতে পারে। প্ল্যাটফর্মভেদে নেটওয়ার্ক আলাদা হয়। Liftoff ও এর সহযোগীরা বিজ্ঞাপনের কার্যকারিতা মাপতে এবং যেখানে অনুমোদিত সেখানে লক্ষ্যভিত্তিক বিজ্ঞাপন দেখাতে শনাক্তকারী ব্যবহার করতে পারে। IAB Open Measurement স্বাধীনভাবে বিজ্ঞাপনের কার্যকারিতা মাপার সুবিধা দেয়। ইউরোপীয় ইউনিয়নে যেখানে প্রযোজ্য, VolgoTap, BidMachine ও Liftoff নিজ নিজ তথ্য প্রক্রিয়াকরণের ক্ষেত্রে স্বাধীন তথ্য নিয়ন্ত্রক। Android-এর সেটিংসে বিজ্ঞাপনের আইডি পরিচালনা করা যায়। iOS-এ ট্র্যাকিংয়ের অনুমতি না দিলে IDFA ব্যবহার করা যায় না।",
+   "সেবা প্রদানকারীদের সঙ্গে যোগাযোগে আমরা এনক্রিপ্ট করা সংযোগ ব্যবহার করি। ড্যাশবোর্ড ও সহায়তা ব্যবস্থায় প্রবেশাধিকার সীমিত রাখি। যে তথ্য সহযোগীদের দেওয়া হয়, তাদেরও তা সমমানের সুরক্ষায় রাখতে হয়। বিশ্লেষণের সম্মতি প্রত্যাহার করলে নতুন ঐচ্ছিক বিশ্লেষণ তথ্য সংগ্রহ বন্ধ হয়। আগে সংগৃহীত তথ্য মুছতে চাইলে আলাদা করে আমাদের ইমেইল করুন। আপনার তথ্য খুঁজে পেতে আমরা কিছু বিবরণ চাইতে পারি।",
+   "এই ওয়েবসাইট আপনার বেছে নেওয়া ভাষা এই ব্রাউজারে সংরক্ষণ করে। পছন্দটি মুছে ফেলতে ব্রাউজার থেকে এই সাইটের ডেটা পরিষ্কার করুন। সাইটটি GitHub Pages-এ হোস্ট করা। নিরাপত্তার জন্য GitHub Pages আইপি ঠিকানা নথিভুক্ত করে।"
+  ]
+ },
+ "gu-IN": {
+  "language": "ભાષા",
+  "optOut": "લક્ષિત જાહેરાતો બંધ કરો",
+  "details": [
+   "VolgoTap iPhone, iPad અને Android માટે TileCreek (com.volgotap.tilecreek) પ્રકાશિત કરે છે. રમતની પ્રગતિ ક્લાઉડમાં સાચવવાની સેવા અમે ચલાવતા નથી. ઉપકરણ પરના ડેટામાં અનલૉક કરેલી વસ્તુઓ અને દૈનિક પડકારની પ્રગતિનો સમાવેશ થાય છે. ઍપ કાઢી નાખવાથી તેનો સ્થાનિક ડેટા પણ દૂર થાય છે. ઍપ ઑફલોડ કરવાથી ડેટા રહી શકે છે. ઉપકરણના બૅકઅપમાંથી તે પાછો પણ આવી શકે છે.",
+   "Unity Analyticsને ઇન્સ્ટોલેશન અને સત્રના ઓળખકર્તા, IP સરનામું, ઉપકરણનું મોડેલ, ઑપરેટિંગ સિસ્ટમ, ઍપનું વર્ઝન અને રમતની પ્રવૃત્તિની માહિતી મળે છે, જેમ કે લેવલ શરૂ કરવું કે જીતવું. ખેલાડીની પ્રોફાઇલ અને તેને લગતા આંકડા દૂર કરવામાં આવે ત્યાં સુધી રહી શકે છે. Unity એન્જિનની અલગ નિદાન સુવિધા ચાલુ હોય તો તેમાં ઇન્સ્ટોલેશન આઈડી અને ક્રૅશ રિપોર્ટ હોઈ શકે છે. Unity સામાન્ય રીતે નિદાન માટેની વ્યક્તિગત માહિતી ૯૦ દિવસ રાખે છે. નવા ખેલાડીઓ કયા માધ્યમથી આવ્યા તે માપવા AppMetrica ઇન્સ્ટોલેશન, સત્ર, ઉપકરણ, જાહેરાત અને નેટવર્કના ડેટા સાથે અભિયાનનું લેવલ ૩ પૂરું કર્યાનો રેકૉર્ડ વાપરે છે. કઈ જાહેરાતને ઇન્સ્ટોલેશન અને અન્ય પરિણામોનો શ્રેય મળ્યો તેની માહિતી Yandex Directને મળી શકે છે.",
+   "ઇનામ મેળવવા માટે જોવાતી અથવા રમતની વચ્ચે દેખાતી જાહેરાતો માટે Appodeal, તેનાં જાહેરાત નેટવર્ક અને માપન ભાગીદારો જાહેરાત સાથેની ક્રિયાપ્રતિક્રિયા અને ક્રૅશ કે કામગીરીના અહેવાલો પર પ્રક્રિયા કરી શકે છે. નેટવર્ક પ્લૅટફૉર્મ પ્રમાણે બદલાય છે. Liftoff અને તેના ભાગીદારો જાહેરાતોની અસર માપવા અને જ્યાં મંજૂરી હોય ત્યાં લક્ષિત જાહેરાતો બતાવવા ઓળખકર્તા વાપરી શકે છે. IAB Open Measurement સ્વતંત્ર માપનની સુવિધા આપે છે. યુરોપિયન યુનિયનમાં જ્યાં લાગુ પડતું હોય ત્યાં VolgoTap, BidMachine અને Liftoff પોતપોતાની ડેટા પ્રક્રિયા માટે સ્વતંત્ર ડેટા નિયંત્રકો છે. Androidની સેટિંગ્સમાં તમે જાહેરાત આઈડીનું સંચાલન કરી શકો છો. iOS પર ટ્રૅકિંગની મંજૂરી ન આપો તો IDFA મેળવી શકાતો નથી.",
+   "અમે સેવા પ્રદાતાઓ સાથે એન્ક્રિપ્ટ કરેલાં જોડાણો વાપરીએ છીએ અને ડૅશબોર્ડ તથા સહાય પ્રણાલીઓનો પ્રવેશ મર્યાદિત રાખીએ છીએ. ભાગીદારોએ તેમની સાથે વહેંચાયેલી માહિતીને સમકક્ષ સુરક્ષા આપવી જરૂરી છે. વિશ્લેષણ માટેની સંમતિ પાછી ખેંચવાથી નવો વૈકલ્પિક વિશ્લેષણ ડેટા એકત્ર કરવાનું બંધ થાય છે. પહેલાં એકત્ર કરેલો ડેટા કઢાવવા અમને અલગથી ઈમેલ કરો. તમારો ડેટા શોધવા માટે અમારે અમુક વિગતો પૂછવાની જરૂર પડી શકે છે.",
+   "આ વેબસાઇટ તમે પસંદ કરેલી ભાષા આ બ્રાઉઝરમાં સાચવે છે. પસંદગી રીસેટ કરવા માટે બ્રાઉઝરમાંથી આ સાઇટનો ડેટા કાઢી નાખો. વેબસાઇટ GitHub Pages પર હોસ્ટ થાય છે. GitHub Pages સુરક્ષા માટે IP સરનામાં નોંધે છે."
+  ]
+ },
+ "mr-IN": {
+  "language": "भाषा",
+  "optOut": "लक्ष्यित जाहिराती बंद करा",
+  "details": [
+   "VolgoTap iPhone, iPad आणि Android साठी TileCreek (com.volgotap.tilecreek) प्रकाशित करते. खेळाची प्रगती क्लाउडवर जतन करण्याची सेवा आम्ही चालवत नाही. उपकरणावर जतन केलेल्या डेटामध्ये तुम्ही अनलॉक केलेल्या वस्तू आणि दैनंदिन आव्हानातील प्रगती यांचा समावेश होतो. ॲप हटवल्यास त्याचा स्थानिक डेटा मिटतो. ॲप ऑफलोड केल्यास तो डेटा राहू शकतो. उपकरणाच्या बॅकअपमधून तो पुन्हा मिळू शकतो.",
+   "Unity Analytics ला इन्स्टॉलेशन आणि सत्रांचे ओळखक्रमांक, IP पत्ता, उपकरणाचे मॉडेल, ऑपरेटिंग सिस्टीम, ॲपची आवृत्ती आणि पातळी सुरू करणे किंवा जिंकणे यांसारख्या खेळातील कृतींची माहिती मिळते. खेळाडूंची प्रोफाइल आणि संबंधित आकडेवारी हटवेपर्यंत राहू शकते. Unity इंजिनची स्वतंत्र निदान सुविधा चालू असल्यास त्यात इन्स्टॉलेशन आयडी आणि क्रॅश अहवाल असू शकतात. Unity निदानासाठी वापरलेला वैयक्तिक डेटा सर्वसाधारणपणे ९० दिवस ठेवते. नवीन खेळाडू कोणत्या माध्यमातून आले हे मोजण्यासाठी AppMetrica इन्स्टॉलेशन, सत्र, उपकरण, जाहिरात आणि नेटवर्कविषयीचा डेटा तसेच मोहिमेतील तिसरी पातळी पूर्ण झाल्याची नोंद वापरते. विशिष्ट जाहिरातीच्या परिणामाशी जोडलेल्या इन्स्टॉलेशनची आणि इतर अपेक्षित कृतींची माहिती Yandex Direct ला मिळू शकते.",
+   "बक्षीस मिळवण्यासाठी पाहिलेल्या किंवा खेळाच्या मध्यंतरात दाखवल्या जाणाऱ्या जाहिरातींसाठी Appodeal, त्याची जाहिरात नेटवर्क आणि मापन भागीदार जाहिरातींशी झालेल्या परस्परक्रियांचा डेटा तसेच क्रॅश किंवा कार्यक्षमतेचे अहवाल यांवर प्रक्रिया करू शकतात. प्लॅटफॉर्मनुसार नेटवर्क बदलतात. Liftoff आणि त्याचे भागीदार जाहिरातींचा परिणाम मोजण्यासाठी आणि परवानगी असेल तेथे लक्ष्यित जाहिराती दाखवण्यासाठी ओळखक्रमांक वापरू शकतात. IAB Open Measurement स्वतंत्रपणे मोजमाप करण्याची सुविधा देते. युरोपीय संघात जेथे लागू असेल तेथे VolgoTap, BidMachine आणि Liftoff हे आपापल्या डेटा प्रक्रियेसाठी स्वतंत्र डेटा नियंत्रक आहेत. Android च्या सेटिंग्जमध्ये तुम्ही जाहिरात आयडी व्यवस्थापित करू शकता. iOS वर ट्रॅकिंगला नकार दिल्यास IDFA मिळवता येत नाही.",
+   "सेवा प्रदात्यांशी संपर्कासाठी आम्ही एन्क्रिप्ट केलेल्या जोडण्या वापरतो. डॅशबोर्ड आणि सहाय्य यंत्रणेत प्रवेश मर्यादित ठेवतो. भागीदारांना दिलेल्या माहितीचे त्यांनी समतुल्य मानकानुसार संरक्षण करणे आवश्यक आहे. विश्लेषणासाठीची संमती मागे घेतल्यास नवीन ऐच्छिक विश्लेषण डेटा गोळा करणे थांबते. आधी गोळा केलेली माहिती हटवून घेण्यासाठी आम्हाला स्वतंत्रपणे ईमेल करा. तुमचा डेटा शोधण्यासाठी आम्हाला तुमच्याकडून काही तपशील मागावे लागू शकतात.",
+   "ही वेबसाइट तुम्ही निवडलेली भाषा या ब्राउझरमध्ये जतन करते. निवड रीसेट करण्यासाठी ब्राउझरमधून या साइटचा डेटा हटवा. वेबसाइटचे होस्टिंग GitHub Pages करते. सुरक्षेसाठी GitHub Pages IP पत्त्यांची नोंद ठेवते."
+  ]
+ },
+ "pa-IN": {
+  "language": "ਭਾਸ਼ਾ",
+  "optOut": "ਨਿਸ਼ਾਨਾਬੱਧ ਇਸ਼ਤਿਹਾਰ ਬੰਦ ਕਰੋ",
+  "details": [
+   "VolgoTap, iPhone, iPad ਅਤੇ Android ਲਈ TileCreek (com.volgotap.tilecreek) ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਦੀ ਹੈ। ਅਸੀਂ ਖੇਡ ਦੀ ਤਰੱਕੀ ਕਲਾਊਡ ਵਿੱਚ ਸੰਭਾਲਣ ਦੀ ਸੇਵਾ ਨਹੀਂ ਚਲਾਉਂਦੇ। ਡਿਵਾਈਸ ’ਤੇ ਰੱਖੇ ਡਾਟੇ ਵਿੱਚ ਅਨਲੌਕ ਕੀਤੀਆਂ ਚੀਜ਼ਾਂ ਅਤੇ ਰੋਜ਼ਾਨਾ ਚੁਣੌਤੀ ਦੀ ਤਰੱਕੀ ਸ਼ਾਮਲ ਹਨ। ਐਪ ਮਿਟਾਉਣ ਨਾਲ ਇਸ ਦਾ ਸਥਾਨਕ ਡਾਟਾ ਵੀ ਮਿਟ ਜਾਂਦਾ ਹੈ। ਜੇ ਐਪ ਸਿਰਫ਼ ਆਫ਼ਲੋਡ ਕੀਤੀ ਜਾਵੇ ਤਾਂ ਡਾਟਾ ਰਹਿ ਸਕਦਾ ਹੈ। ਡਿਵਾਈਸ ਦੇ ਬੈਕਅੱਪ ਤੋਂ ਇਹ ਵਾਪਸ ਵੀ ਆ ਸਕਦਾ ਹੈ।",
+   "Unity Analytics ਨੂੰ ਇੰਸਟਾਲੇਸ਼ਨ ਅਤੇ ਸੈਸ਼ਨ ਦੇ ਪਛਾਣ ਕੋਡ, IP ਪਤਾ, ਡਿਵਾਈਸ ਦਾ ਮਾਡਲ, ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ, ਐਪ ਦਾ ਵਰਜਨ ਅਤੇ ਖੇਡ ਵਿੱਚ ਕੀਤੀਆਂ ਕਾਰਵਾਈਆਂ ਦੀ ਜਾਣਕਾਰੀ ਮਿਲਦੀ ਹੈ, ਜਿਵੇਂ ਕਿ ਕੋਈ ਪੱਧਰ ਸ਼ੁਰੂ ਕਰਨਾ ਜਾਂ ਜਿੱਤਣਾ। ਖਿਡਾਰੀਆਂ ਦੇ ਪ੍ਰੋਫਾਈਲ ਅਤੇ ਅੰਕੜੇ ਮਿਟਾਏ ਜਾਣ ਤੱਕ ਰਹਿ ਸਕਦੇ ਹਨ। ਜੇ Unity ਇੰਜਣ ਦੀ ਵੱਖਰੀ ਤਕਨੀਕੀ ਜਾਂਚ ਚਾਲੂ ਹੋਵੇ ਤਾਂ ਉਸ ਵਿੱਚ ਇੰਸਟਾਲੇਸ਼ਨ ਆਈਡੀ ਅਤੇ ਕਰੈਸ਼ ਰਿਪੋਰਟਾਂ ਸ਼ਾਮਲ ਹੋ ਸਕਦੀਆਂ ਹਨ। Unity ਆਮ ਤੌਰ ’ਤੇ ਜਾਂਚ ਨਾਲ ਸਬੰਧਤ ਨਿੱਜੀ ਡਾਟਾ 90 ਦਿਨਾਂ ਲਈ ਰੱਖਦੀ ਹੈ। ਨਵੇਂ ਖਿਡਾਰੀ ਕਿਹੜੇ ਸਰੋਤ ਤੋਂ ਆਏ ਹਨ, ਇਹ ਮਾਪਣ ਲਈ AppMetrica ਇੰਸਟਾਲੇਸ਼ਨ, ਸੈਸ਼ਨ, ਡਿਵਾਈਸ, ਇਸ਼ਤਿਹਾਰ ਅਤੇ ਨੈੱਟਵਰਕ ਦਾ ਡਾਟਾ ਅਤੇ ਮੁਹਿੰਮ ਦਾ ਪੱਧਰ 3 ਪੂਰਾ ਹੋਣ ਦੀ ਘਟਨਾ ਵਰਤਦੀ ਹੈ। ਕਿਹੜੇ ਇਸ਼ਤਿਹਾਰ ਸਦਕਾ ਇੰਸਟਾਲੇਸ਼ਨ ਜਾਂ ਹੋਰ ਲੋੜੀਂਦੀ ਕਾਰਵਾਈ ਹੋਈ, ਇਹ ਜਾਣਕਾਰੀ Yandex Direct ਨੂੰ ਮਿਲ ਸਕਦੀ ਹੈ।",
+   "ਇਨਾਮ ਲਈ ਦੇਖੇ ਜਾਣ ਵਾਲੇ ਜਾਂ ਖੇਡ ਦੇ ਵਕਫ਼ਿਆਂ ਦੌਰਾਨ ਵਿਖਾਏ ਜਾਣ ਵਾਲੇ ਇਸ਼ਤਿਹਾਰਾਂ ਲਈ Appodeal, ਇਸ ਦੇ ਇਸ਼ਤਿਹਾਰ ਨੈੱਟਵਰਕ ਅਤੇ ਮਾਪਣ ਵਾਲੇ ਭਾਈਵਾਲ ਇਸ਼ਤਿਹਾਰਾਂ ਨਾਲ ਹੋਈਆਂ ਕਿਰਿਆਵਾਂ ਦਾ ਡਾਟਾ ਅਤੇ ਕਰੈਸ਼ ਜਾਂ ਕਾਰਗੁਜ਼ਾਰੀ ਦੀਆਂ ਰਿਪੋਰਟਾਂ ਵਰਤ ਸਕਦੇ ਹਨ। ਪਲੇਟਫਾਰਮ ਮੁਤਾਬਕ ਨੈੱਟਵਰਕ ਵੱਖਰੇ ਹੁੰਦੇ ਹਨ। Liftoff ਅਤੇ ਇਸ ਦੇ ਭਾਈਵਾਲ ਇਸ਼ਤਿਹਾਰਾਂ ਦਾ ਅਸਰ ਮਾਪਣ ਅਤੇ ਜਿੱਥੇ ਇਜਾਜ਼ਤ ਹੋਵੇ ਉੱਥੇ ਨਿਸ਼ਾਨਾਬੱਧ ਇਸ਼ਤਿਹਾਰ ਦਿਖਾਉਣ ਲਈ ਪਛਾਣ ਕੋਡ ਵਰਤ ਸਕਦੇ ਹਨ। IAB Open Measurement ਸੁਤੰਤਰ ਮਾਪ ਦੀ ਸਹੂਲਤ ਦਿੰਦਾ ਹੈ। ਯੂਰਪੀ ਸੰਘ ਵਿੱਚ ਜਿੱਥੇ ਲਾਗੂ ਹੋਵੇ, VolgoTap, BidMachine ਅਤੇ Liftoff ਆਪੋ-ਆਪਣੀ ਡਾਟਾ ਪ੍ਰਕਿਰਿਆ ਲਈ ਸੁਤੰਤਰ ਡਾਟਾ ਨਿਯੰਤਰਕ ਹਨ। Android ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਤੁਸੀਂ ਇਸ਼ਤਿਹਾਰ ਆਈਡੀ ਦਾ ਪ੍ਰਬੰਧ ਕਰ ਸਕਦੇ ਹੋ। iOS ’ਤੇ ਟਰੈਕਿੰਗ ਦੀ ਇਜਾਜ਼ਤ ਨਾ ਦੇਣ ਨਾਲ IDFA ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ ਮਿਲਦੀ।",
+   "ਅਸੀਂ ਸੇਵਾ ਪ੍ਰਦਾਤਾਵਾਂ ਨਾਲ ਇੰਕ੍ਰਿਪਟ ਕੀਤੇ ਕਨੈਕਸ਼ਨ ਵਰਤਦੇ ਹਾਂ। ਡੈਸ਼ਬੋਰਡ ਅਤੇ ਸਹਾਇਤਾ ਪ੍ਰਣਾਲੀਆਂ ਤੱਕ ਪਹੁੰਚ ਸੀਮਤ ਰੱਖਦੇ ਹਾਂ। ਭਾਈਵਾਲਾਂ ਲਈ ਸਾਂਝੀ ਕੀਤੀ ਜਾਣਕਾਰੀ ਨੂੰ ਬਰਾਬਰ ਪੱਧਰ ਦੀ ਸੁਰੱਖਿਆ ਦੇਣੀ ਲਾਜ਼ਮੀ ਹੈ। ਵਿਸ਼ਲੇਸ਼ਣ ਦੀ ਸਹਿਮਤੀ ਵਾਪਸ ਲੈਣ ’ਤੇ ਨਵਾਂ ਵਿਕਲਪਿਕ ਵਿਸ਼ਲੇਸ਼ਣ ਡਾਟਾ ਇਕੱਠਾ ਕਰਨਾ ਬੰਦ ਹੋ ਜਾਂਦਾ ਹੈ। ਪਹਿਲਾਂ ਇਕੱਠੀ ਕੀਤੀ ਜਾਣਕਾਰੀ ਮਿਟਾਉਣ ਲਈ ਸਾਨੂੰ ਵੱਖਰੇ ਤੌਰ ’ਤੇ ਈਮੇਲ ਕਰੋ। ਤੁਹਾਡਾ ਡਾਟਾ ਲੱਭਣ ਲਈ ਅਸੀਂ ਤੁਹਾਡੇ ਕੋਲੋਂ ਕੁਝ ਵੇਰਵੇ ਮੰਗ ਸਕਦੇ ਹਾਂ।",
+   "ਇਹ ਵੈੱਬਸਾਈਟ ਤੁਹਾਡੇ ਵੱਲੋਂ ਚੁਣੀ ਭਾਸ਼ਾ ਇਸ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਸੰਭਾਲਦੀ ਹੈ। ਚੋਣ ਰੀਸੈੱਟ ਕਰਨ ਲਈ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚੋਂ ਇਸ ਸਾਈਟ ਦਾ ਡਾਟਾ ਮਿਟਾਓ। ਸਾਈਟ GitHub Pages ’ਤੇ ਹੋਸਟ ਕੀਤੀ ਗਈ ਹੈ। GitHub Pages ਸੁਰੱਖਿਆ ਲਈ IP ਪਤੇ ਦਰਜ ਕਰਦਾ ਹੈ।"
+  ]
+ },
+ "ur-PK": {
+  "language": "زبان",
+  "optOut": "ہدفی اشتہارات بند کریں",
+  "details": [
+   "VolgoTap iPhone، iPad اور Android کے لیے TileCreek (com.volgotap.tilecreek) شائع کرتی ہے۔ ہم گیم کی پیش رفت کلاؤڈ میں محفوظ کرنے کی سہولت نہیں چلاتے۔ ڈیوائس پر محفوظ ڈیٹا میں کھولی گئی اشیا اور روزانہ کے چیلنج کی پیش رفت شامل ہیں۔ ایپ حذف کرنے سے اس کا مقامی ڈیٹا بھی مٹ جاتا ہے۔ ایپ کو صرف آف لوڈ کرنے پر یہ ڈیٹا باقی رہ سکتا ہے۔ ڈیوائس کے بیک اپ سے اسے بحال کیا جا سکتا ہے۔",
+   "Unity Analytics کو انسٹالیشن اور سیشن کی شناختی علامات، IP پتہ، ڈیوائس کا ماڈل، آپریٹنگ سسٹم، ایپ کا ورژن اور کھیل کی سرگرمیوں کی معلومات ملتی ہیں، مثلاً کوئی لیول شروع کرنا یا جیتنا۔ کھلاڑیوں کے پروفائل اور متعلقہ اعداد و شمار حذف کیے جانے تک برقرار رہ سکتے ہیں۔ Unity انجن کا الگ تشخیصی نظام فعال ہو تو اس میں انسٹالیشن آئی ڈی اور کریش رپورٹس شامل ہو سکتی ہیں۔ Unity عام طور پر ذاتی تشخیصی ڈیٹا ۹۰ دن تک رکھتی ہے۔ یہ جاننے کے لیے کہ نئے کھلاڑی کس ذریعے سے آئے، AppMetrica انسٹالیشن، سیشن، ڈیوائس، اشتہارات اور نیٹ ورک کا ڈیٹا اور مہم کے لیول ۳ کی تکمیل کا ریکارڈ استعمال کرتی ہے۔ کسی اشتہار سے منسوب انسٹالیشنز اور دوسری مطلوبہ کارروائیوں کی معلومات Yandex Direct کو مل سکتی ہیں۔",
+   "ایسے اشتہارات کے لیے جو انعام حاصل کرنے کے لیے دیکھے جاتے ہیں یا کھیل کے وقفوں میں دکھائے جاتے ہیں، Appodeal، اس کے اشتہاری نیٹ ورک اور پیمائش کے شراکت دار اشتہارات پر صارف کے ردعمل کا ڈیٹا اور کریش یا کارکردگی کی رپورٹس پر کارروائی کر سکتے ہیں۔ نیٹ ورک پلیٹ فارم کے لحاظ سے مختلف ہوتے ہیں۔ Liftoff اور اس کے شراکت دار اشتہارات کا اثر ناپنے اور جہاں اجازت ہو وہاں ہدفی اشتہارات دکھانے کے لیے شناختی علامات استعمال کر سکتے ہیں۔ IAB Open Measurement آزادانہ پیمائش کی سہولت دیتا ہے۔ یورپی یونین میں جہاں اس کا اطلاق ہوتا ہے، VolgoTap، BidMachine اور Liftoff اپنے اپنے طور پر ڈیٹا کی پروسیسنگ کے لیے الگ اور خودمختار ڈیٹا کنٹرولر ہیں۔ Android کی ترتیبات میں آپ اشتہاری آئی ڈی کا انتظام کر سکتے ہیں۔ iOS پر ٹریکنگ کی اجازت نہ دینے سے IDFA تک رسائی نہیں ملتی۔",
+   "ہم خدمات فراہم کرنے والوں سے رابطے کے لیے خفیہ کاری والے کنکشن استعمال کرتے ہیں۔ ڈیش بورڈ اور معاونت کے نظام تک رسائی محدود رکھتے ہیں۔ شراکت داروں پر لازم ہے کہ وہ ان کے ساتھ شیئر کی گئی معلومات کو مساوی درجے کا تحفظ دیں۔ تجزیے کی رضامندی واپس لینے پر مزید اختیاری تجزیاتی ڈیٹا جمع کرنا بند ہو جاتا ہے۔ پہلے سے جمع کی گئی معلومات حذف کرانے کے لیے ہمیں الگ سے ای میل کریں۔ آپ کا ڈیٹا تلاش کرنے کے لیے ہم آپ سے کچھ تفصیلات مانگ سکتے ہیں۔",
+   "یہ ویب سائٹ آپ کی منتخب کردہ زبان اسی براؤزر میں محفوظ کرتی ہے۔ اپنی پسند کی زبان کی ترتیب مٹانے کے لیے براؤزر سے اس سائٹ کا ڈیٹا صاف کریں۔ ویب سائٹ کی میزبانی GitHub Pages کرتا ہے، جو سکیورٹی کے لیے IP پتے ریکارڈ کرتا ہے۔"
+  ]
+ },
+ "kn-IN": {
+  "language": "ಭಾಷೆ",
+  "optOut": "ನಿಮ್ಮನ್ನು ಗುರಿಯಾಗಿಸುವ ಜಾಹೀರಾತುಗಳನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ",
+  "details": [
+   "VolgoTap ಸಂಸ್ಥೆಯು iPhone, iPad ಮತ್ತು Android ಗಾಗಿ TileCreek (com.volgotap.tilecreek) ಅನ್ನು ಪ್ರಕಟಿಸುತ್ತದೆ. ಆಟದ ಪ್ರಗತಿಯನ್ನು ಕ್ಲೌಡ್‌ನಲ್ಲಿ ಉಳಿಸುವ ಸೇವೆಯನ್ನು ನಾವು ನಡೆಸುವುದಿಲ್ಲ. ನೀವು ಅನ್‌ಲಾಕ್ ಮಾಡಿದ ವಸ್ತುಗಳು ಮತ್ತು ದೈನಂದಿನ ಸವಾಲಿನ ಪ್ರಗತಿ ಸಾಧನದಲ್ಲಿ ಉಳಿಯುತ್ತವೆ. ಆ್ಯಪ್ ಅನ್ನು ಅಳಿಸಿದರೆ ಅದರ ಸ್ಥಳೀಯ ಡೇಟಾ ಅಳಿಯುತ್ತದೆ. ಆ್ಯಪ್ ಅನ್ನು ಆಫ್‌ಲೋಡ್ ಮಾಡಿದರೆ ಈ ಡೇಟಾ ಉಳಿಯಬಹುದು. ಸಾಧನದ ಬ್ಯಾಕಪ್‌ನಿಂದ ಅದನ್ನು ಮರುಪಡೆಯಲು ಸಾಧ್ಯವಾಗಬಹುದು.",
+   "Unity Analytics ಗೆ ಇನ್‌ಸ್ಟಾಲೇಶನ್ ಮತ್ತು ಸೆಷನ್‌ಗಳ ಗುರುತು ಸಂಖ್ಯೆ, IP ವಿಳಾಸ, ಸಾಧನದ ಮಾದರಿ, ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಂ, ಆ್ಯಪ್‌ನ ಆವೃತ್ತಿ ಮತ್ತು ಹಂತಗಳನ್ನು ಪ್ರಾರಂಭಿಸುವುದು ಅಥವಾ ಗೆಲ್ಲುವುದು ಮುಂತಾದ ಆಟದ ಚಟುವಟಿಕೆಗಳ ಮಾಹಿತಿ ಸಿಗುತ್ತದೆ. ಆಟಗಾರರ ಪ್ರೊಫೈಲ್‌ಗಳು ಮತ್ತು ಅಂಕಿಅಂಶಗಳು ಅಳಿಸುವವರೆಗೆ ಉಳಿಯಬಹುದು. Unity ಎಂಜಿನ್‌ನ ಪ್ರತ್ಯೇಕ ದೋಷ ಪರಿಶೀಲನಾ ಸೌಲಭ್ಯವನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿದ್ದರೆ ಅದರಲ್ಲಿ ಇನ್‌ಸ್ಟಾಲೇಶನ್ ಐಡಿಗಳು ಮತ್ತು ಕ್ರ್ಯಾಶ್ ವರದಿಗಳು ಸೇರಿರಬಹುದು. ಇಂತಹ ಪರಿಶೀಲನೆಗೆ ಸಂಬಂಧಿಸಿದ ವೈಯಕ್ತಿಕ ಡೇಟಾವನ್ನು Unity ಸಾಮಾನ್ಯವಾಗಿ 90 ದಿನಗಳವರೆಗೆ ಇಟ್ಟುಕೊಳ್ಳುತ್ತದೆ. ಹೊಸ ಆಟಗಾರರು ಯಾವ ಮೂಲದಿಂದ ಬಂದರು ಎಂಬುದನ್ನು ಅಳೆಯಲು AppMetrica ಇನ್‌ಸ್ಟಾಲೇಶನ್, ಸೆಷನ್, ಸಾಧನ, ಜಾಹೀರಾತು ಮತ್ತು ನೆಟ್‌ವರ್ಕ್ ಡೇಟಾ ಹಾಗೂ ಅಭಿಯಾನದ ಮೂರನೇ ಹಂತ ಪೂರ್ಣಗೊಂಡ ದಾಖಲೆಯನ್ನು ಬಳಸುತ್ತದೆ. ನಿರ್ದಿಷ್ಟ ಜಾಹೀರಾತಿನಿಂದ ಆಗಿವೆ ಎಂದು ಗುರುತಿಸಲಾದ ಇನ್‌ಸ್ಟಾಲೇಶನ್‌ಗಳು ಮತ್ತು ಇತರ ಫಲಿತಾಂಶಗಳ ಮಾಹಿತಿ Yandex Direct ಗೆ ಸಿಗಬಹುದು.",
+   "ಬಹುಮಾನಕ್ಕಾಗಿ ನೋಡುವ ಅಥವಾ ಆಟದ ಬಿಡುವಿನಲ್ಲಿ ಕಾಣಿಸಿಕೊಳ್ಳುವ ಜಾಹೀರಾತುಗಳಿಗಾಗಿ Appodeal, ಅದರ ಜಾಹೀರಾತು ನೆಟ್‌ವರ್ಕ್‌ಗಳು ಮತ್ತು ಮಾಪನ ಪಾಲುದಾರರು ಬಳಕೆದಾರರು ಜಾಹೀರಾತಿನೊಂದಿಗೆ ಹೇಗೆ ಸಂವಹನ ನಡೆಸಿದರು ಎಂಬ ಮಾಹಿತಿ ಹಾಗೂ ಕ್ರ್ಯಾಶ್ ಅಥವಾ ಕಾರ್ಯಕ್ಷಮತೆಯ ವರದಿಗಳನ್ನು ಸಂಸ್ಕರಿಸಬಹುದು. ನೆಟ್‌ವರ್ಕ್‌ಗಳು ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ಗೆ ಅನುಗುಣವಾಗಿ ಬದಲಾಗುತ್ತವೆ. Liftoff ಮತ್ತು ಅದರ ಪಾಲುದಾರರು ಜಾಹೀರಾತಿನ ಪರಿಣಾಮವನ್ನು ಅಳೆಯಲು ಮತ್ತು ಅನುಮತಿ ಇರುವಲ್ಲಿ ನಿರ್ದಿಷ್ಟ ಬಳಕೆದಾರರನ್ನು ಗುರಿಯಾಗಿಸಿ ಜಾಹೀರಾತು ತೋರಿಸಲು ಗುರುತು ಸಂಖ್ಯೆಗಳನ್ನು ಬಳಸಬಹುದು. IAB Open Measurement ಸ್ವತಂತ್ರ ಮಾಪನಕ್ಕೆ ನೆರವಾಗುತ್ತದೆ. ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟದಲ್ಲಿ ಅನ್ವಯಿಸುವ ಸಂದರ್ಭಗಳಲ್ಲಿ VolgoTap, BidMachine ಮತ್ತು Liftoff ತಾವು ಪ್ರತ್ಯೇಕವಾಗಿ ನಡೆಸುವ ಡೇಟಾ ಸಂಸ್ಕರಣೆಗೆ ಸ್ವತಂತ್ರ ಡೇಟಾ ನಿಯಂತ್ರಕರಾಗಿವೆ. Android ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ನಿಮ್ಮ ಜಾಹೀರಾತು ಐಡಿಯನ್ನು ನಿರ್ವಹಿಸಬಹುದು. iOS ನಲ್ಲಿ ಟ್ರ್ಯಾಕಿಂಗ್ ಅನುಮತಿಯನ್ನು ನಿರಾಕರಿಸಿದರೆ IDFA ಪಡೆಯಲು ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ.",
+   "ಸೇವಾ ಪೂರೈಕೆದಾರರೊಂದಿಗೆ ಸಂಪರ್ಕಿಸಲು ನಾವು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿದ ಸಂಪರ್ಕಗಳನ್ನು ಬಳಸುತ್ತೇವೆ. ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ಮತ್ತು ನೆರವು ವ್ಯವಸ್ಥೆಗಳಿಗೆ ಪ್ರವೇಶವನ್ನು ನಿರ್ಬಂಧಿಸುತ್ತೇವೆ. ಪಾಲುದಾರರು ತಮ್ಮೊಂದಿಗೆ ಹಂಚಿಕೊಂಡ ಮಾಹಿತಿಗೆ ಸಮಾನ ಮಟ್ಟದ ರಕ್ಷಣೆ ನೀಡಬೇಕು. ವಿಶ್ಲೇಷಣೆಗಾಗಿ ನೀಡಿದ ಒಪ್ಪಿಗೆಯನ್ನು ಹಿಂಪಡೆದರೆ ಹೊಸ ಐಚ್ಛಿಕ ವಿಶ್ಲೇಷಣಾ ಡೇಟಾ ಸಂಗ್ರಹಿಸುವುದು ನಿಲ್ಲುತ್ತದೆ. ಈಗಾಗಲೇ ಸಂಗ್ರಹಿಸಿದ ಮಾಹಿತಿಯನ್ನು ಅಳಿಸಬೇಕಿದ್ದರೆ ನಮಗೆ ಪ್ರತ್ಯೇಕವಾಗಿ ಇಮೇಲ್ ಮಾಡಿ. ನಿಮ್ಮ ಡೇಟಾವನ್ನು ಪತ್ತೆಮಾಡಲು ನಾವು ಕೆಲವು ವಿವರಗಳನ್ನು ಕೇಳಬೇಕಾಗಬಹುದು.",
+   "ಈ ವೆಬ್‌ಸೈಟ್ ನೀವು ಆಯ್ದ ಭಾಷೆಯನ್ನು ಇದೇ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಉಳಿಸುತ್ತದೆ. ಆಯ್ಕೆಯನ್ನು ಮರುಹೊಂದಿಸಲು ಬ್ರೌಸರ್‌ನಿಂದ ಈ ಸೈಟ್‌ನ ಡೇಟಾವನ್ನು ಅಳಿಸಿ. ಸೈಟ್ ಅನ್ನು GitHub Pages ಹೋಸ್ಟ್ ಮಾಡುತ್ತದೆ. ಭದ್ರತೆಗಾಗಿ GitHub Pages IP ವಿಳಾಸಗಳನ್ನು ದಾಖಲಿಸುತ್ತದೆ."
+  ]
+ },
+ "ml-IN": {
+  "language": "ഭാഷ",
+  "optOut": "നിങ്ങളെ ലക്ഷ്യമിട്ടുള്ള പരസ്യങ്ങൾ ഒഴിവാക്കുക",
+  "details": [
+   "iPhone, iPad, Android എന്നിവയ്ക്കായി TileCreek (com.volgotap.tilecreek) പ്രസിദ്ധീകരിക്കുന്നത് VolgoTap ആണ്. കളിയിലെ പുരോഗതി ക്ലൗഡിൽ സംരക്ഷിക്കുന്ന സേവനം ഞങ്ങൾ നടത്തുന്നില്ല. അൺലോക്ക് ചെയ്ത ഇനങ്ങളും ദൈനംദിന വെല്ലുവിളിയിലെ പുരോഗതിയും ഉപകരണത്തിൽ സൂക്ഷിക്കുന്ന ഡാറ്റയിൽ ഉൾപ്പെടുന്നു. ആപ്പ് ഡിലീറ്റ് ചെയ്താൽ ഉപകരണത്തിലെ ആപ്പിന്റെ ഡാറ്റയും നീങ്ങും. ആപ്പ് ഓഫ്‌ലോഡ് ചെയ്യുമ്പോൾ ഈ ഡാറ്റ നിലനിന്നേക്കാം. ഉപകരണത്തിന്റെ ബാക്കപ്പിൽ നിന്ന് ഇത് വീണ്ടെടുക്കാനും കഴിഞ്ഞേക്കാം.",
+   "ഇൻസ്റ്റലേഷന്റെയും സെഷന്റെയും തിരിച്ചറിയൽ വിവരങ്ങൾ, IP വിലാസം, ഉപകരണത്തിന്റെ മോഡൽ, ഓപ്പറേറ്റിങ് സിസ്റ്റം, ആപ്പിന്റെ പതിപ്പ്, ലെവലുകൾ തുടങ്ങുന്നതും ജയിക്കുന്നതും പോലുള്ള കളിയിലെ പ്രവർത്തനങ്ങൾ എന്നിവയുടെ വിവരം Unity Analytics-ന് ലഭിക്കുന്നു. കളിക്കാരുടെ പ്രൊഫൈലുകളും കളിയെ സംബന്ധിച്ച കണക്കുകളും നീക്കം ചെയ്യുന്നതുവരെ നിലനിന്നേക്കാം. Unity എൻജിന്റെ പ്രത്യേക തകരാർ പരിശോധനാ സംവിധാനം പ്രവർത്തനക്ഷമമാക്കിയിട്ടുണ്ടെങ്കിൽ അതിൽ ഇൻസ്റ്റലേഷൻ ഐഡികളും ക്രാഷ് റിപ്പോർട്ടുകളും ഉൾപ്പെട്ടേക്കാം. പരിശോധനയുമായി ബന്ധപ്പെട്ട വ്യക്തിഗത ഡാറ്റ സാധാരണയായി Unity 90 ദിവസം സൂക്ഷിക്കുന്നു. പുതിയ കളിക്കാർ ഏത് മാർഗത്തിലൂടെ എത്തി എന്ന് അളക്കാൻ AppMetrica ഇൻസ്റ്റലേഷൻ, സെഷൻ, ഉപകരണം, പരസ്യം, നെറ്റ്‌വർക്ക് എന്നിവയുടെ വിവരങ്ങളും കാമ്പെയ്‌നിലെ ലെവൽ 3 പൂർത്തിയാക്കിയതിന്റെ രേഖയും ഉപയോഗിക്കുന്നു. ഏതെങ്കിലും പരസ്യത്തിന്റെ ഫലമായി കണക്കാക്കുന്ന ഇൻസ്റ്റലേഷനുകളുടെയും മറ്റ് ലക്ഷ്യപൂർത്തീകരണങ്ങളുടെയും വിവരം Yandex Direct-ന് ലഭിച്ചേക്കാം.",
+   "പ്രതിഫലം ലഭിക്കാൻ കാണുന്ന പരസ്യങ്ങൾക്കും കളിയിലെ ഇടവേളകളിൽ കാണിക്കുന്ന പരസ്യങ്ങൾക്കും വേണ്ടി Appodeal, അതിന്റെ പരസ്യ ശൃംഖലകൾ, അളവെടുപ്പ് പങ്കാളികൾ എന്നിവർ പരസ്യവുമായി ഉപയോക്താക്കൾ എങ്ങനെ ഇടപെട്ടു എന്ന വിവരവും ക്രാഷ് റിപ്പോർട്ടുകളോ പ്രകടന റിപ്പോർട്ടുകളോ പ്രോസസ് ചെയ്തേക്കാം. പ്ലാറ്റ്‌ഫോം അനുസരിച്ച് ശൃംഖലകൾ മാറും. പരസ്യങ്ങളുടെ ഫലം അളക്കാനും അനുവാദമുള്ളിടത്ത് നിർദിഷ്ട ഉപയോക്താക്കളെ ലക്ഷ്യമിട്ട് പരസ്യങ്ങൾ കാണിക്കാനും Liftoff-ഉം പങ്കാളികളും തിരിച്ചറിയൽ കോഡുകൾ ഉപയോഗിച്ചേക്കാം. IAB Open Measurement സ്വതന്ത്ര അളവെടുപ്പിന് സഹായിക്കുന്നു. യൂറോപ്യൻ യൂണിയനിൽ ബാധകമായ സാഹചര്യങ്ങളിൽ, VolgoTap, BidMachine, Liftoff എന്നിവ ഓരോന്നും സ്വന്തം ഡാറ്റാ പ്രോസസിങ്ങിന്റെ കാര്യത്തിൽ സ്വതന്ത്ര ഡാറ്റാ കൺട്രോളർമാരാണ്. Android ക്രമീകരണങ്ങളിൽ നിങ്ങളുടെ പരസ്യ ഐഡി കൈകാര്യം ചെയ്യാം. iOS-ൽ ട്രാക്കിങ്ങിന് അനുമതി നിഷേധിച്ചാൽ IDFA ലഭിക്കില്ല.",
+   "സേവനദാതാക്കളുമായി ബന്ധപ്പെടാൻ ഞങ്ങൾ എൻക്രിപ്റ്റ് ചെയ്ത കണക്ഷനുകൾ ഉപയോഗിക്കുന്നു. ഡാഷ്‌ബോർഡിലേക്കും സഹായ സംവിധാനങ്ങളിലേക്കുമുള്ള പ്രവേശനം പരിമിതപ്പെടുത്തിയിട്ടുണ്ട്. പങ്കിട്ട വിവരങ്ങൾക്ക് പങ്കാളികളും തത്തുല്യ നിലവാരത്തിലുള്ള സംരക്ഷണം നൽകണം. വിശകലനത്തിനുള്ള സമ്മതം പിൻവലിച്ചാൽ പുതിയ ഐച്ഛിക വിശകലന ഡാറ്റയുടെ ശേഖരണം നിൽക്കും. നേരത്തേ ശേഖരിച്ച വിവരം നീക്കം ചെയ്യിക്കാൻ പ്രത്യേകം ഇമെയിൽ അയയ്ക്കുക. നിങ്ങളുടെ ഡാറ്റ കണ്ടെത്താൻ ഞങ്ങൾ ചില വിവരങ്ങൾ ചോദിച്ചേക്കാം.",
+   "ഈ വെബ്‌സൈറ്റ് നിങ്ങൾ തിരഞ്ഞെടുത്ത ഭാഷ ഈ ബ്രൗസറിൽ സൂക്ഷിക്കുന്നു. തിരഞ്ഞെടുപ്പ് പുനഃക്രമീകരിക്കാൻ ബ്രൗസറിൽ നിന്ന് ഈ സൈറ്റിന്റെ ഡാറ്റ മായ്ക്കുക. സൈറ്റ് ഹോസ്റ്റ് ചെയ്യുന്നത് GitHub Pages ആണ്. സുരക്ഷയ്ക്കായി GitHub Pages IP വിലാസങ്ങൾ രേഖപ്പെടുത്തുന്നു."
+  ]
+ },
+ "or-IN": {
+  "language": "ଭାଷା",
+  "optOut": "ଆପଣଙ୍କୁ ଲକ୍ଷ୍ୟ କରି ଦେଖାଯାଉଥିବା ବିଜ୍ଞାପନ ବନ୍ଦ କରନ୍ତୁ",
+  "details": [
+   "VolgoTap ପକ୍ଷରୁ iPhone, iPad ଓ Android ପାଇଁ TileCreek (com.volgotap.tilecreek) ପ୍ରକାଶିତ ହୁଏ। ଖେଳର ଅଗ୍ରଗତି କ୍ଲାଉଡ୍‌ରେ ସାଇତିବା ପାଇଁ ଆମେ କୌଣସି ସେବା ଚଳାଉ ନାହୁଁ। ଡିଭାଇସ୍‌ରେ ଥିବା ତଥ୍ୟ ମଧ୍ୟରେ ଅନଲକ୍ କରିଥିବା ଜିନିଷ ଓ ଦୈନିକ ଆହ୍ୱାନର ଅଗ୍ରଗତି ରହେ। ଆପ୍ ହଟାଇଲେ ଏହାର ସ୍ଥାନୀୟ ତଥ୍ୟ ମଧ୍ୟ ହଟିଯାଏ। ଆପ୍‌କୁ କେବଳ ଅଫ୍‌ଲୋଡ୍ କଲେ ତଥ୍ୟ ରହିପାରେ। ଡିଭାଇସ୍‌ର ବ୍ୟାକଅପ୍‌ରୁ ଏହା ପୁଣି ମିଳିପାରେ।",
+   "Unity Analytics ଇନଷ୍ଟଲେସନ୍ ଓ ସେସନ୍‌ର ପରିଚୟ ସଂକେତ, IP ଠିକଣା, ଡିଭାଇସ୍‌ର ମଡେଲ୍, ଅପରେଟିଂ ସିଷ୍ଟମ୍, ଆପ୍‌ର ସଂସ୍କରଣ ଏବଂ ସ୍ତର ଆରମ୍ଭ କରିବା ବା ଜିତିବା ଭଳି ଖେଳର କାର୍ଯ୍ୟକଳାପ ବିଷୟରେ ତଥ୍ୟ ପାଏ। ଖେଳାଳିଙ୍କ ପ୍ରୋଫାଇଲ୍ ଓ ପରିସଂଖ୍ୟାନ ହଟାଯିବା ପର୍ଯ୍ୟନ୍ତ ରହିପାରେ। Unity ଇଞ୍ଜିନ୍‌ର ସ୍ୱତନ୍ତ୍ର ତ୍ରୁଟି ଯାଞ୍ଚ ବ୍ୟବସ୍ଥା ଚାଲୁ ଥିଲେ ସେଥିରେ ଇନଷ୍ଟଲେସନ୍ ଆଇଡି ଓ କ୍ରାସ୍ ରିପୋର୍ଟ ରହିପାରେ। Unity ସାଧାରଣତଃ ଯାଞ୍ଚ ସମ୍ବନ୍ଧୀୟ ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ୯୦ ଦିନ ରଖେ। ନୂଆ ଖେଳାଳି କେଉଁ ମାଧ୍ୟମରୁ ଆସିଛନ୍ତି ତାହା ମାପିବାକୁ AppMetrica ଇନଷ୍ଟଲେସନ୍, ସେସନ୍, ଡିଭାଇସ୍, ବିଜ୍ଞାପନ ଓ ନେଟୱର୍କ ତଥ୍ୟ ସହ ଅଭିଯାନର ତୃତୀୟ ସ୍ତର ସମାପ୍ତ ହେବାର ରେକର୍ଡ ବ୍ୟବହାର କରେ। କେଉଁ ବିଜ୍ଞାପନ ଫଳରେ ଇନଷ୍ଟଲେସନ୍ ଓ ଅନ୍ୟ ଲକ୍ଷ୍ୟ ପୂରଣ ହେଲା, ସେହି ସୂଚନା Yandex Direct ପାଇପାରେ।",
+   "ପୁରସ୍କାର ପାଇଁ ଦେଖାଯାଉଥିବା ବା ଖେଳର ବିରତି ସମୟରେ ଦେଖାଯାଉଥିବା ବିଜ୍ଞାପନ ନିମନ୍ତେ Appodeal, ଏହାର ବିଜ୍ଞାପନ ନେଟୱର୍କ ଓ ମାପନ ସହଯୋଗୀମାନେ ବିଜ୍ଞାପନ ସହ ବ୍ୟବହାରକାରୀଙ୍କ କାର୍ଯ୍ୟକଳାପ ଏବଂ କ୍ରାସ୍ ବା କାର୍ଯ୍ୟଦକ୍ଷତା ରିପୋର୍ଟ ପ୍ରକ୍ରିୟାକରଣ କରିପାରନ୍ତି। ପ୍ଲାଟଫର୍ମ ଅନୁସାରେ ନେଟୱର୍କ ବଦଳେ। Liftoff ଓ ଏହାର ସହଯୋଗୀମାନେ ବିଜ୍ଞାପନର ପ୍ରଭାବ ମାପିବାକୁ ଓ ଯେଉଁଠି ଅନୁମତି ଅଛି ସେଠି ଲକ୍ଷ୍ୟଭିତ୍ତିକ ବିଜ୍ଞାପନ ଦେଖାଇବାକୁ ପରିଚୟ ସଂକେତ ବ୍ୟବହାର କରିପାରନ୍ତି। IAB Open Measurement ସ୍ୱାଧୀନ ମାପନରେ ସହାୟତା କରେ। ୟୁରୋପୀୟ ସଂଘରେ ଯେଉଁଠି ଏହା ପ୍ରଯୁଜ୍ୟ, VolgoTap, BidMachine ଓ Liftoff ନିଜ ନିଜ ତଥ୍ୟ ପ୍ରକ୍ରିୟାକରଣର ସ୍ୱାଧୀନ ନିୟନ୍ତ୍ରକ। Android ସେଟିଂସ୍‌ରେ ଆପଣ ବିଜ୍ଞାପନ ଆଇଡି ପରିଚାଳନା କରିପାରିବେ। iOS ରେ ଟ୍ରାକିଂ ଅନୁମତି ନ ଦେଲେ IDFA ମିଳେ ନାହିଁ।",
+   "ସେବା ପ୍ରଦାନକାରୀଙ୍କ ସହ ଯୋଗାଯୋଗ ପାଇଁ ଆମେ ଏନକ୍ରିପ୍ଟ ହୋଇଥିବା ସଂଯୋଗ ବ୍ୟବହାର କରୁ। ଡ୍ୟାସ୍‌ବୋର୍ଡ ଓ ସହାୟତା ବ୍ୟବସ୍ଥାକୁ ପ୍ରବେଶ ସୀମିତ ରଖୁ। ସହଯୋଗୀମାନେ ସେମାନଙ୍କ ସହ ଭାଗ କରାଯାଇଥିବା ତଥ୍ୟକୁ ସମାନ ସ୍ତରର ସୁରକ୍ଷା ଦେବା ଆବଶ୍ୟକ। ବିଶ୍ଳେଷଣ ପାଇଁ ଦେଇଥିବା ସମ୍ମତି ପ୍ରତ୍ୟାହାର କଲେ ନୂଆ ଇଚ୍ଛାଧୀନ ବିଶ୍ଳେଷଣ ତଥ୍ୟ ସଂଗ୍ରହ ବନ୍ଦ ହୁଏ। ଆଗରୁ ସଂଗୃହୀତ ତଥ୍ୟ ହଟାଇବାକୁ ଆମକୁ ଅଲଗା ଭାବେ ଇମେଲ୍ କରନ୍ତୁ। ଆପଣଙ୍କ ତଥ୍ୟ ଖୋଜିବା ପାଇଁ ଆମେ କିଛି ବିବରଣୀ ମାଗିପାରୁ।",
+   "ଏହି ୱେବସାଇଟ୍ ଆପଣ ବାଛିଥିବା ଭାଷାକୁ ଏହି ବ୍ରାଉଜରରେ ସାଇତି ରଖେ। ପସନ୍ଦ ପୁଣି ସେଟ୍ କରିବାକୁ ବ୍ରାଉଜରରୁ ଏହି ସାଇଟ୍‌ର ଡାଟା ହଟାନ୍ତୁ। ୱେବସାଇଟ୍‌ଟି GitHub Pages ରେ ହୋଷ୍ଟ ହୁଏ। ସୁରକ୍ଷା ପାଇଁ GitHub Pages IP ଠିକଣା ରେକର୍ଡ କରେ।"
+  ]
+ },
+ "ta-IN": {
+  "language": "மொழி",
+  "optOut": "உங்களைக் குறிவைக்கும் விளம்பரங்களைத் தவிர்க்கவும்",
+  "details": [
+   "iPhone, iPad மற்றும் Android சாதனங்களுக்காக TileCreek (com.volgotap.tilecreek) விளையாட்டை VolgoTap வெளியிடுகிறது. விளையாட்டின் முன்னேற்றத்தை மேகக்கணினியில் சேமிக்கும் சேவையை நாங்கள் வழங்குவதில்லை. நீங்கள் திறந்த பொருட்களும் தினசரி சவாலில் அடைந்த முன்னேற்றமும் சாதனத்தில் சேமிக்கப்படும் தரவில் அடங்கும். செயலியை நீக்கினால் அதன் உள்ளூர்த் தரவும் நீங்கும். செயலியை மட்டும் அகற்றினால் (Offload App) அதன் தரவு சாதனத்தில் இருக்கக்கூடும். சாதனத்தின் காப்புப்பிரதியிலிருந்து அந்தத் தரவை மீட்டெடுக்கவும் முடியலாம்.",
+   "நிறுவல் மற்றும் அமர்வு அடையாளங்காட்டிகள், IP முகவரி, சாதன மாடல், இயங்குதளம், செயலியின் பதிப்பு, நிலையைத் தொடங்குவது அல்லது வெல்வது போன்ற விளையாட்டுச் செயல்பாடுகள் பற்றிய தகவல்களை Unity Analytics பெறுகிறது. வீரர்களின் சுயவிவரங்களும் புள்ளிவிவரங்களும் நீக்கப்படும் வரை இருக்கக்கூடும். Unity இயந்திரத்தின் தனிக் கோளாறு கண்டறியும் வசதி இயக்கப்பட்டிருந்தால், அதன் பதிவுகளில் நிறுவல் அடையாளங்காட்டிகளும் செயலி திடீரென முடங்கியது பற்றிய அறிக்கைகளும் இடம்பெறலாம். இவ்வகைத் தனிப்பட்ட கண்டறிதல் தரவை Unity பொதுவாக 90 நாட்கள் வைத்திருக்கும். புதிய வீரர்கள் எந்த வழியாக வந்தார்கள் என்பதை அளவிட AppMetrica நிறுவல், அமர்வு, சாதனம், விளம்பரம், நெட்வொர்க் ஆகியவை பற்றிய தரவையும் கேம்பெயின் பயன்முறையின் மூன்றாம் நிலை நிறைவடைந்த நிகழ்வின் பதிவையும் பயன்படுத்துகிறது. குறிப்பிட்ட விளம்பரத்தின் விளைவாகக் கணக்கிடப்பட்ட நிறுவல்கள் மற்றும் பிற இலக்கு நிறைவேற்றங்கள் குறித்த தகவல் Yandex Direct-க்குக் கிடைக்கலாம்.",
+   "வெகுமதி பெறப் பார்க்கும் விளம்பரங்களுக்கும் விளையாட்டு இடைவேளைகளில் தோன்றும் விளம்பரங்களுக்கும் Appodeal, அதன் விளம்பர நெட்வொர்க்குகள் மற்றும் அளவீட்டுக் கூட்டாளர்கள், பயனர்கள் விளம்பரங்களுடன் மேற்கொள்ளும் செயல்கள் பற்றிய தரவையும் முடக்கம் அல்லது செயல்திறன் பற்றிய அறிக்கைகளையும் செயலாக்கலாம். தளத்துக்கு ஏற்ப நெட்வொர்க்குகள் மாறும். விளம்பரங்களின் செயல்திறனை அளவிடவும் அனுமதியுள்ள இடங்களில் குறிப்பிட்ட பயனர்களைக் குறிவைத்து விளம்பரங்களைக் காட்டவும் Liftoff மற்றும் அதன் கூட்டாளர்கள் அடையாளங்காட்டிகளைப் பயன்படுத்தலாம். IAB Open Measurement சுயாதீன அளவீட்டை ஆதரிக்கிறது. ஐரோப்பிய ஒன்றியத்தில் பொருந்தும் இடங்களில் VolgoTap, BidMachine மற்றும் Liftoff ஆகியவை தாம் மேற்கொள்ளும் தரவுச் செயலாக்கத்திற்கு அவரவரே சுயாதீனத் தரவுக் கட்டுப்பாட்டாளர்கள். Android அமைப்புகளில் உங்கள் விளம்பர அடையாளங்காட்டியை நிர்வகிக்கலாம். iOS-இல் கண்காணிப்புக்கு அனுமதி மறுத்தால் IDFA-ஐ அணுக முடியாது.",
+   "சேவை வழங்குநர்களுடன் தொடர்புகொள்ள மறையாக்கம் செய்யப்பட்ட இணைப்புகளைப் பயன்படுத்துகிறோம். நிர்வாகத் திரை மற்றும் உதவி அமைப்புகளுக்கான அணுகலைக் கட்டுப்படுத்துகிறோம். கூட்டாளர்கள் தங்களுடன் பகிரப்பட்ட தகவலுக்குச் சமமான தரத்தில் பாதுகாப்பு வழங்க வேண்டும். பகுப்பாய்வுக்கான ஒப்புதலைத் திரும்பப் பெற்றால் புதிய விருப்பத்தேர்வுப் பகுப்பாய்வுத் தரவு சேகரிக்கப்படுவது நின்றுவிடும். ஏற்கெனவே சேகரித்த தகவலை நீக்கக் கோரி எங்களுக்குத் தனியாக மின்னஞ்சல் அனுப்பவும். உங்கள் தரவைக் கண்டுபிடிக்கச் சில விவரங்களை நாங்கள் கேட்க வேண்டியிருக்கலாம்.",
+   "இந்த இணையதளம் நீங்கள் தேர்ந்தெடுத்த மொழியை இந்த உலாவியில் சேமிக்கிறது. தேர்வை மீட்டமைக்க உலாவியிலிருந்து இந்தத் தளத்தின் தரவை அழிக்கவும். இந்தத் தளத்தை GitHub Pages வழங்குகிறது. பாதுகாப்புக்காக GitHub Pages IP முகவரிகளைப் பதிவு செய்கிறது."
+  ]
+ },
+ "te-IN": {
+  "language": "భాష",
+  "optOut": "మిమ్మల్ని లక్ష్యంగా చేసుకునే ప్రకటనలను ఆపివేయండి",
+  "details": [
+   "iPhone, iPad మరియు Android కోసం TileCreek (com.volgotap.tilecreek)ను VolgoTap ప్రచురిస్తుంది. ఆట పురోగతిని క్లౌడ్‌లో భద్రపరిచే సేవను మేము నిర్వహించము. మీరు అన్‌లాక్ చేసిన వస్తువులు, రోజువారీ సవాలులో సాధించిన పురోగతి పరికరంలో నిల్వ ఉండే డేటాలో భాగం. యాప్‌ను తొలగిస్తే దాని స్థానిక డేటా తొలగిపోతుంది. యాప్‌ను ఆఫ్‌లోడ్ చేస్తే ఆ డేటా పరికరంలోనే మిగలవచ్చు. పరికరం బ్యాకప్ నుంచి ఆ డేటాను తిరిగి పొందే అవకాశం ఉంది.",
+   "ఇన్‌స్టాలేషన్ మరియు సెషన్ గుర్తింపులు, IP చిరునామా, పరికరం మోడల్, ఆపరేటింగ్ సిస్టమ్, యాప్ వెర్షన్, స్థాయిలను ప్రారంభించడం లేదా గెలవడం వంటి ఆట కార్యకలాపాల సమాచారం Unity Analyticsకు అందుతుంది. ఆటగాళ్ల ప్రొఫైళ్లు, సంబంధిత గణాంకాలు తొలగించే వరకు ఉండవచ్చు. Unity ఇంజిన్‌లో ప్రత్యేక లోప నిర్ధారణ సౌకర్యాన్ని ప్రారంభించి ఉంటే, ఆ డేటాలో ఇన్‌స్టాలేషన్ ఐడీలు, క్రాష్ నివేదికలు ఉండవచ్చు. లోప నిర్ధారణకు సంబంధించిన వ్యక్తిగత డేటాను Unity సాధారణంగా 90 రోజులు ఉంచుతుంది. కొత్త ఆటగాళ్లు ఏ మార్గంలో వచ్చారో అంచనా వేసేందుకు AppMetrica ఇన్‌స్టాలేషన్, సెషన్, పరికరం, ప్రకటనలు, నెట్‌వర్క్‌కు సంబంధించిన డేటాను, క్యాంపెయిన్‌లో మూడో స్థాయి పూర్తయిన రికార్డును ఉపయోగిస్తుంది. ఏ ప్రకటన ద్వారా ఇన్‌స్టాలేషన్ లేదా మరో నిర్దేశిత చర్య జరిగిందో తెలిపే సమాచారం Yandex Directకు అందవచ్చు.",
+   "బహుమతి కోసం చూసే ప్రకటనలు లేదా ఆటలో విరామాల మధ్య కనిపించే ప్రకటనల కోసం Appodeal, దాని ప్రకటనల నెట్‌వర్క్‌లు, కొలతల భాగస్వాములు, వినియోగదారులు ప్రకటనలతో ఎలాంటి పరస్పర చర్యలు జరిపారన్న సమాచారం, క్రాష్ లేదా పనితీరు నివేదికలను ప్రాసెస్ చేయవచ్చు. ప్లాట్‌ఫారమ్‌ను బట్టి నెట్‌వర్క్‌లు మారుతాయి. ప్రకటనల ప్రభావాన్ని కొలవడానికి, అనుమతి ఉన్న చోట నిర్దిష్ట వినియోగదారులను లక్ష్యంగా చేసుకొని ప్రకటనలు చూపించడానికి Liftoff మరియు దాని భాగస్వాములు గుర్తింపు సంకేతాలను ఉపయోగించవచ్చు. IAB Open Measurement స్వతంత్ర కొలతలకు తోడ్పడుతుంది. ఐరోపా సమాఖ్యలో వర్తించే సందర్భాల్లో VolgoTap, BidMachine, Liftoff తమతమ డేటా ప్రాసెసింగ్‌కు స్వతంత్ర డేటా నియంత్రకులుగా వ్యవహరిస్తాయి. Android సెట్టింగ్‌లలో మీ ప్రకటనల ఐడీని నిర్వహించవచ్చు. iOSలో ట్రాకింగ్‌కు అనుమతి నిరాకరిస్తే IDFAను పొందలేరు.",
+   "సేవా ప్రదాతలతో సంప్రదింపులకు ఎన్‌క్రిప్ట్ చేసిన కనెక్షన్‌లను ఉపయోగిస్తాము. డ్యాష్‌బోర్డ్, సహాయ వ్యవస్థలకు ప్రాప్యతను పరిమితం చేస్తాము. భాగస్వాములు తమతో పంచుకున్న సమాచారానికి సమాన స్థాయి రక్షణ కల్పించాలి. విశ్లేషణకు ఇచ్చిన సమ్మతిని వెనక్కి తీసుకుంటే కొత్త ఐచ్ఛిక విశ్లేషణ డేటాను సేకరించడం ఆగుతుంది. ఇదివరకే సేకరించిన సమాచారాన్ని తొలగించాలని విడిగా మాకు ఇమెయిల్ చేయండి. మీ డేటాను గుర్తించడానికి మేము కొన్ని వివరాలు అడగవలసి రావచ్చు.",
+   "మీరు ఎంచుకున్న భాషను ఈ వెబ్‌సైట్ ఈ బ్రౌజర్‌లో నిల్వ చేస్తుంది. ఆ ఎంపికను రీసెట్ చేయడానికి బ్రౌజర్‌లో ఈ సైట్ డేటాను తొలగించండి. ఈ సైట్‌ను GitHub Pages హోస్ట్ చేస్తుంది. భద్రత కోసం GitHub Pages IP చిరునామాలను నమోదు చేస్తుంది."
+  ]
+ }
 };
 const archive={
  "en": "<h2 id=\"policy-en\">TileCreek Privacy Policy</h2>\n      <p>Last updated <time datetime=\"2026-12-05\">December 5, 2026</time></p>\n      <p>VolgoTap publishes TileCreek, an Android puzzle game (package com.volgotap.tilecreek). This policy applies to the version distributed through Google Play. For privacy questions and requests, email <a href=\"mailto:volgotap@gmail.com\">volgotap@gmail.com</a>.</p>\n\n      <h2>Game data on your device</h2>\n      <p>TileCreek does not require an account. The game saves your level progress, unlocked items, daily challenge progress, and preferences on your device. It uses your device language to suggest a display language and your local date and time zone to determine the daily challenge. VolgoTap does not operate a cloud save service for these files. Your Android backup settings may allow the operating system to back up or restore app data.</p>\n\n      <h2>Game analytics</h2>\n      <p>When you agree to game analytics, Unity Analytics processes information on our behalf. This includes a randomly generated installation identifier, session identifiers, IP address, device and app information such as model, operating system and app version, and activity such as starting the game or beginning or completing a level. We use this information to understand how players use TileCreek, improve levels and features, and investigate performance issues.</p>\n      <p>With your consent, TileCreek uses Yandex AppMetrica to measure which ads lead to installs and how many of those players complete campaign level 3. AppMetrica receives installation and session data, app and device information, IP address, installation identifiers, the Android advertising ID when available, and the level 3 completion event. For attributed installs, Yandex Direct can receive install and conversion information to measure ads. You can turn off this optional analytics in the game’s privacy settings. <a href=\"https://yandex.com/legal/confidential/en/\">Yandex privacy policy</a>.</p>\n      <p>If Unity engine diagnostics are enabled in your build, Unity also receives an installation identifier and technical reports such as crash or error information to help us improve stability. Engine diagnostics and optional game analytics are separate. <a href=\"https://unity.com/legal/game-player-and-app-user-privacy-policy\">Unity’s player privacy policy</a>.</p>\n\n      <h2>Advertising</h2>\n      <p>TileCreek uses Appodeal to show ads. Appodeal and the advertising networks and measurement providers it connects to may process your IP address, advertising ID and similar device identifiers, device and network information, ad impressions and clicks, and technical diagnostics. An IP address may indicate your approximate region. These providers use data to deliver ads, measure their performance, prevent fraud, and personalize ads where permitted and consistent with your choices. <a href=\"https://appodeal.com/privacy-policy/\">Appodeal’s privacy policy</a>.</p>\n      <p>Appodeal may share the advertising data described above with networks such as <a href=\"https://legal.applovin.com/privacy/\">AppLovin</a>, <a href=\"https://www.bidmachine.com/privacy-policy\">BidMachine</a>, <a href=\"https://unity.com/legal/game-player-and-app-user-privacy-policy\">Unity Ads</a>, <a href=\"https://liftoff.ai/privacy-policy/\">Liftoff Monetize</a> and <a href=\"https://yandex.com/legal/confidential/en/\">Yandex Advertising Network</a>, and with their advertising and measurement partners, for the purposes described above.</p>\n      <p>When the game requests Yandex ads, the Yandex Mobile Ads SDK may use device identifiers, such as the advertising ID when available, to select and deliver ads and measure their performance. The SDK includes AppMetrica components that support ad measurement.</p>\n      <p>For more information about AppLovin’s collection and use of your information visit: <a href=\"https://legal.applovin.com/privacy/\">https://legal.applovin.com/privacy/</a>. Liftoff and its advertising partners use identifiers and other tracking technologies to collect, use and share this advertising data for ad measurement and, where permitted, ad targeting. See <a href=\"https://vungle.com/opt-out/\">Liftoff’s instructions for opting out of targeted advertising</a>. Third-party measurement partners may collect and process personal data through IAB Open Measurement to measure ads and provide related services. Where EU data protection law applies, VolgoTap, BidMachine and Liftoff act as independent controllers for their respective processing of advertising data.</p>\n\n      <h2>Support and security</h2>\n      <p>If you email us, we receive your email address and the information you choose to include. We use it to answer your request or investigate a problem. We limit access to support messages and service dashboards to people who need it to operate or support TileCreek. We use encrypted connections for app data sent to our service providers.</p>\n\n      <h2>Retention, deletion and your choices</h2>\n      <p>Local game data stays on your device until you clear it through Android settings or uninstall the game. Manage any copies in system backups through your device or backup account settings. We keep support messages for as long as needed to resolve your request and meet applicable legal obligations.</p>\n      <p>Unity Analytics retains raw events for 13 months. Player-level metrics and profiles may remain until deleted. If engine diagnostics are enabled, Unity retains personal diagnostics data for 90 days by default. Appodeal and its partners apply their own retention practices to advertising data. <a href=\"https://docs.unity.com/en-us/analytics/FAQ\">Unity Analytics retention</a> · <a href=\"https://docs.unity.com/en-us/cloud/developer-data/privacy-overview\">Unity Diagnostics retention</a>.</p>\n      <p>Use the privacy settings in TileCreek to turn off optional analytics or manage available ad choices. You can also manage your advertising ID in Android settings. Turning off analytics stops new analytics collection. To request deletion of previously collected analytics or ask about access to, correction of, or deletion of your information, email <a href=\"mailto:volgotap@gmail.com\">volgotap@gmail.com</a>. We may ask for information necessary to identify the relevant data.</p>",
